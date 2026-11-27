@@ -1,0 +1,95 @@
+{% extends "base.html.j2" %}
+{% block content %}
+{#- The page works before its script does: the totals, the breakdown and the
+    table of every Town Hall are all written here by the build, for the newest
+    Town Hall. The script only recomputes them when a control changes. #}
+{%- if not page.hero_title %}<p class="lede">{{ page.summary }}</p>{% endif %}
+
+<form class="calc" id="calc" aria-label="Upgrade cost calculator" onsubmit="return false">
+  <div class="calc-row">
+    <label class="calc-field"><span>Town Hall</span>
+      <select id="calc-th">
+        {%- for th in range(2, page.calc.max_th + 1) %}
+        <option value="{{ th }}"{% if th == page.calc.max_th %} selected{% endif %}>Town Hall {{ th }}</option>
+        {%- endfor %}
+      </select></label>
+    <label class="calc-field"><span>Count</span>
+      <select id="calc-mode">
+        <option value="level" selected>Only what is new at this Town Hall</option>
+        <option value="scratch">Everything from Town Hall 1 up</option>
+      </select></label>
+    <label class="calc-field"><span>Builders</span>
+      <select id="calc-builders">
+        {%- for b in range(1, 7) %}
+        <option value="{{ b }}"{% if b == 5 %} selected{% endif %}>{{ b }}</option>
+        {%- endfor %}
+      </select></label>
+  </div>
+  <fieldset class="calc-groups">
+    <legend>Include</legend>
+    {%- for g in page.calc.groups %}
+    <label><input type="checkbox" name="g" value="{{ g.key }}" checked> {{ g.label }}</label>
+    {%- endfor %}
+  </fieldset>
+</form>
+
+<dl class="factbar calc-out" id="calc-out" aria-live="polite">
+  <div><dt>Gold</dt><dd id="o-gold">{{ page.default.gold }}</dd></div>
+  <div><dt>Elixir</dt><dd id="o-elixir">{{ page.default.elixir }}</dd></div>
+  <div><dt>Dark Elixir</dt><dd id="o-dark">{{ page.default.dark }}</dd></div>
+  <div><dt>Builder time</dt><dd id="o-builder">{{ page.default.builder }}</dd></div>
+  <div><dt id="o-crew-label">With 5 builders, at least</dt><dd id="o-crew">{{ page.default.crew }}</dd></div>
+  <div><dt>Laboratory time</dt><dd id="o-lab">{{ page.default.lab }}</dd></div>
+</dl>
+<p class="calc-note" id="calc-scope">{{ page.default.scope }}</p>
+
+<h2 id="breakdown">Where it goes</h2>
+<div class="tablewrap">
+<table id="calc-table">
+<caption id="calc-caption">{{ page.default.caption }}</caption>
+<thead><tr><th>Upgrade</th><th>Group</th><th>Gold</th><th>Elixir</th><th>Dark Elixir</th><th>Time</th></tr></thead>
+<tbody>
+{%- for row in page.default.rows %}
+<tr><td><a href="{{ rel }}{{ row.href }}">{{ row.name }}</a></td><td>{{ row.group }}</td><td>{{ row.gold }}</td><td>{{ row.elixir }}</td><td>{{ row.dark }}</td><td>{{ row.time }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+
+<h2 id="every-town-hall">The bill for every Town Hall</h2>
+<p>What each Town Hall adds, counting everything on the list above: the upgrade to the Town Hall itself, every new building and trap, every new level of the ones you already have, heroes and laboratory research. Read from game build {{ page.build }}.</p>
+<div class="tablewrap full">
+<table>
+<caption>Cost of everything new at each Town Hall, Home Village</caption>
+<thead><tr><th>Town Hall</th><th>Gold</th><th>Of which walls</th><th>Elixir</th><th>Dark Elixir</th><th>Builder time</th><th>Laboratory time</th></tr></thead>
+<tbody>
+{%- for row in page.ladder %}
+<tr><td><a href="{{ rel }}{{ row.href }}">Town Hall {{ row.th }}</a></td><td>{{ row.gold }}</td><td>{{ row.walls }}</td><td>{{ row.elixir }}</td><td>{{ row.dark }}</td><td>{{ row.builder }}</td><td>{{ row.lab }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+
+<h2 id="method">How it is counted</h2>
+<ul>
+  <li><b>Every level, times every copy.</b> A Town Hall's bill is each level that Town Hall allows, multiplied by how many of that building or trap it lets you place. Both numbers come from the same level tables the wiki pages show, so every row here can be checked against its own page.</li>
+  <li><b>Builder time is work, not waiting.</b> It is the sum of every upgrade timer. The figure for your number of builders divides that evenly, which is the best case: real queues leave builders idle while you save up.</li>
+  <li><b>Laboratory time runs separately.</b> Research does not use a builder, so it is shown on its own and not added to builder time.</li>
+  <li><b>Walls are priced in Gold.</b> The game also accepts Elixir for higher wall levels; the total is the same either way.</li>
+  <li><b>Nothing is discounted.</b> No Gold Pass, no event reductions, no Hammers or Books. This is the full price.</li>
+  {%- if page.calc.skipped %}
+  <li><b>Left out because the game files do not price them cleanly:</b> {{ page.calc.skipped|join('; ') }}. Pets and hero equipment are also not counted: pets are gated by the Pet House rather than the Town Hall, and equipment is paid for in ore.</li>
+  {%- endif %}
+</ul>
+
+{%- if page.faq %}
+<h2 id="faq">Frequently asked</h2>
+{%- for f in page.faq %}
+<h3>{{ f.q }}</h3>
+<p>{{ f.a }}</p>
+{%- endfor %}
+{%- endif %}
+
+<script type="application/json" id="calc-data">{{ page.calc_json }}</script>
+<script defer src="{{ rel }}assets/calculator.js"></script>
+{% endblock %}

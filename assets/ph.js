@@ -29,6 +29,10 @@
     : path.indexOf("/tutorials/") === 0 ? "tutorials"
     : path.indexOf("/guides/") === 0 ? "guides"
     : path.indexOf("/news/") === 0 ? "news"
+    : path.indexOf("/blog/") === 0 ? "blog"
+    : path.indexOf("/patch-notes/") === 0 ? "patch-notes"
+    : path.indexOf("/dev-notes/") === 0 ? "dev-notes"
+    : path.indexOf("/tools/") === 0 ? "tools"
     : path.indexOf("/thanks") === 0 ? "thanks" : "other";
   posthog.register({ site_section: section });
 
@@ -37,10 +41,22 @@
     var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
     if (!a) return;
     var href = a.getAttribute("href") || "";
+    // The band under a wiki page and the calculator: did it send anyone on?
+    var cta = a.getAttribute("data-cta");
+    if (cta) posthog.capture("cta_click", { cta: cta, page: path, target: href });
     if (href.indexOf("/v1/checkout") !== -1) {
       var product = (href.match(/product=([a-z]+)/) || [])[1] || "main";
       try { localStorage.setItem("gf_checkout_product", product); } catch (e) {}
       posthog.capture("checkout_click", { product: product, button_text: (a.textContent || "").trim(), page: path });
+      // Hand the visitor's anonymous id to checkout, so the licence server can
+      // report the sale against this visit. The browser never reports a sale
+      // itself: blockers and closed tabs made that count zero.
+      try {
+        var id = posthog.get_distinct_id && posthog.get_distinct_id();
+        if (id && /^[A-Za-z0-9_-]{8,64}$/.test(id) && href.indexOf("ph_id=") === -1) {
+          a.setAttribute("href", href + (href.indexOf("?") === -1 ? "?" : "&") + "ph_id=" + encodeURIComponent(id));
+        }
+      } catch (e) {}
     } else if (a.id === "dl-mac" || a.id === "dl-win" || /\.(dmg|exe)$/.test(href) || href.indexOf("/releases") !== -1) {
       var platform = a.id === "dl-mac" || /\.dmg$/.test(href) ? "mac" : a.id === "dl-win" || /\.exe$/.test(href) ? "windows" : "unknown";
       posthog.capture("download_click", { platform: platform, href: href, page: path });

@@ -19,6 +19,11 @@
    "section": "tutorials"
   },
   {
+   "label": "Calculator",
+   "href": "tools/upgrade-calculator/",
+   "section": "tools"
+  },
+  {
    "label": "Blog",
    "href": "blog/",
    "section": "blog"

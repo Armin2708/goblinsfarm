@@ -41,6 +41,8 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
+import calculator
+
 BUILD_DIR = Path(__file__).resolve().parent
 ROOT = BUILD_DIR.parent
 DATA_DIR = BUILD_DIR / "data"
@@ -114,7 +116,7 @@ TONES = {
     "capital_troops": "capital", "capital_spells": "capital",
     "capital_buildings": "capital", "capital_districts": "capital",
     "tutorials": "slate", "news": "slate", "blog": "slate",
-    "patchnotes": "ore", "devnotes": "slate", "wiki": "gold",
+    "patchnotes": "ore", "devnotes": "slate", "wiki": "gold", "tools": "gold",
 }
 
 # The order the rail lists sections in: the main village first and in the order
@@ -959,6 +961,134 @@ def sync_static_entity(root: Path, site: dict) -> int:
     return updated
 
 
+CALCULATOR_URL = "/tools/upgrade-calculator/"
+
+# What the bot can actually raid for. A page whose upgrades are paid in ore or
+# Capital Gold gets the plain line instead of a number the bot cannot help with.
+_FARMABLE = ("Gold", "Elixir", "Dark Elixir", "Builder Gold", "Builder Elixir")
+
+
+def bot_cta(page: dict) -> dict:
+    """The one place a wiki page mentions the product: a single band under the
+    article, never inside it. Where the page has a level table, the headline is
+    that table's own total, so the pitch is a fact the reader can check."""
+    headline = "Short on loot for the next upgrade?"
+    for table in page.get("tables") or []:
+        if _column(table, "cost") is None:
+            continue
+        money, _ = _totals(table)
+        parts = [f"{_fmt(amount)} {resource}" for resource, amount in money.items()
+                 if amount and resource in _FARMABLE]
+        if parts and len(parts) == len([a for a in money.values() if a]):
+            headline = f"Every level on this page adds up to {_join(parts)}."
+        break
+    return {
+        "headline": headline,
+        "body": "Goblins Farm is the farming bot from the people who keep this wiki. "
+                "It raids for Gold, Elixir and Dark Elixir while you are away, on "
+                "Windows and macOS.",
+        "href": "",
+        "label": "See how the bot works",
+        "where": "wiki",
+    }
+
+
+def calculator_page(site: dict, calc: dict, build: str) -> dict:
+    """Everything /tools/upgrade-calculator/ shows before its script runs: the
+    newest Town Hall's bill, its breakdown, and the table of every Town Hall."""
+    top = calc["max_th"]
+    labels = {g["key"]: g["label"] for g in calc["groups"]}
+
+    def money(value) -> str:
+        return f"{value:,}" if value else "\u2014"
+
+    newest = calculator.bill(calc, top)
+    newest_walls = calculator.bill(calc, top, ["walls"])
+    rows = []
+    for item in calc["items"]:
+        delta = [a - b for a, b in zip(item["c"][top - 1], item["c"][top - 2])]
+        if any(delta):
+            rows.append((delta, item))
+    # Same order the page's script uses, so nothing jumps when it takes over.
+    rows.sort(key=lambda r: (-(r[0][0] + r[0][1] + r[0][2] * 100), -r[0][3]))
+
+    ladder = []
+    for th in range(2, top + 1):
+        b = calculator.bill(calc, th)
+        ladder.append({
+            "th": th, "href": f"wiki/town-hall/town-hall-{th}.html",
+            "gold": money(b["Gold"]), "walls": money(calculator.bill(calc, th, ["walls"])["Gold"]),
+            "elixir": money(b["Elixir"]), "dark": money(b["Dark Elixir"]),
+            "builder": calculator.fmt_days(b["builder"]), "lab": calculator.fmt_days(b["lab"]),
+        })
+
+    scope = f"Everything new at Town Hall {top}, starting from a maxed Town Hall {top - 1}"
+    crew = calculator.fmt_days(-(-newest["builder"] // 5))
+    crumbs = [{"label": "Home", "href": ""}, {"label": "Upgrade cost calculator", "href": None}]
+    faq = [
+        {"q": f"How much does it cost to max Town Hall {top}?",
+         "a": f"Everything new at Town Hall {top} comes to {money(newest['Gold'])} Gold, "
+              f"{money(newest['Elixir'])} Elixir and {money(newest['Dark Elixir'])} Dark Elixir. "
+              f"{money(newest_walls['Gold'])} of that Gold is walls. This is the full price on "
+              f"game build {build}, with no Gold Pass or event discount."},
+        {"q": f"How long does it take to max Town Hall {top}?",
+         "a": f"The upgrade timers add up to {calculator.fmt_days(newest['builder'])} of builder "
+              f"time and {calculator.fmt_days(newest['lab'])} in the Laboratory. Five builders "
+              f"working without a gap would need at least {crew}; in practice it takes longer, "
+              f"because builders wait while you gather the loot."},
+        {"q": "Where do the numbers come from?",
+         "a": "From Supercell's own game files, the same level tables every page of this wiki "
+              "shows. Each row of the calculator links to the page it was read from, so any "
+              "figure can be checked."},
+    ]
+    summary = (f"Pick a Town Hall and see what maxing it costs in Gold, Elixir and Dark Elixir, "
+               f"and how much builder and Laboratory time it takes. Every number is read from "
+               f"game build {build} and links to the wiki page it came from.")
+    page = {
+        "url": CALCULATOR_URL,
+        "section": "tools",
+        "tone": "gold",
+        "wide": True,
+        "hero_title": True,
+        "nav_label": "Tools",
+        "h1": "Clash of Clans Upgrade Cost Calculator",
+        "head_title": f"Clash of Clans Upgrade Cost Calculator | {site['name']}",
+        "description": f"What it costs to max every Town Hall in Clash of Clans, up to Town Hall "
+                       f"{top}: Gold, Elixir, Dark Elixir, builder time and Laboratory time, "
+                       f"read from the game files.",
+        "summary": summary,
+        "crumbs": crumbs,
+        "faq": faq,
+        "build": build,
+        "calc": calc,
+        "calc_json": compact_json(calc).replace("</", "<\\/"),
+        "ladder": ladder,
+        "default": {
+            "gold": money(newest["Gold"]), "elixir": money(newest["Elixir"]),
+            "dark": money(newest["Dark Elixir"]),
+            "builder": calculator.fmt_days(newest["builder"]),
+            "lab": calculator.fmt_days(newest["lab"]), "crew": crew,
+            "scope": f"{scope}. {len(rows)} upgrades counted.",
+            "caption": f"{scope}, largest first",
+            "rows": [{"name": item["n"], "href": item["u"], "group": labels[item["g"]],
+                      "gold": money(d[0]), "elixir": money(d[1]), "dark": money(d[2]),
+                      "time": calculator.fmt_days(d[3])} for d, item in rows],
+        },
+        "cta": {
+            "headline": f"{money(newest['Gold'])} Gold is a lot of raids.",
+            "body": "Goblins Farm is the farming bot from the people who keep this wiki. It "
+                    "raids for Gold, Elixir and Dark Elixir while you are away, on Windows "
+                    "and macOS.",
+            "href": "",
+            "label": "See how the bot works",
+            "where": "calculator",
+        },
+    }
+    page["jsonld"] = [jsonld_breadcrumbs(site, crumbs), jsonld_article(site, page),
+                      jsonld_faq(faq)]
+    return page
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="report unresolved links and TODO cells")
@@ -1018,6 +1148,8 @@ def main() -> int:
     for post in patchnotes.get("entries", []):
         registry.add("patchnotes", post["slug"],
                      f"/patch-notes/{post['slug']}.html", post["name"])
+
+    registry.add("tools", "upgrade-calculator", CALCULATOR_URL, "Upgrade cost calculator")
 
     # The app's own release history, written by _build/devnotes.py from the
     # changelog that ships with it.
@@ -1081,9 +1213,11 @@ def main() -> int:
             ("nav_key", None), ("nav_label", None), ("tone", "slate"),
             ("hero_title", False), ("count", None), ("quick_wordy", False),
             ("groups_first", False), ("facts", None), ("feed", None), ("summary", ""),
-            ("gallery", None),
+            ("gallery", None), ("cta", None),
         ):
             page.setdefault(key, default)
+        if page["section"] == "wiki" and page["cta"] is None:
+            page["cta"] = bot_cta(page)
         # Declare the organization and website nodes on every page, keyed by a
         # stable @id that Article.publisher references. Consumers process pages
         # independently, so a bare @id reference would leave publisher dangling and
@@ -1437,6 +1571,11 @@ def main() -> int:
         )
         render("tutorial.html.j2", page, entry.get("priority", "0.7"))
 
+    # ---- tools: the upgrade cost calculator, computed from the tables above
+    calc = calculator.build(collections)
+    if calc["max_th"] >= 2:
+        render("calculator.html.j2", calculator_page(site, calc, game_build()), "0.8")
+
     if tutorials:
         hub = tutorials.get("hub", {})
         items = [
@@ -1709,6 +1848,10 @@ def main() -> int:
     llms += ["## Clash of Clans wiki", bullet("/wiki/", "Wiki index")]
     for group in wiki_groups:
         llms.append(bullet(group["href"], f"{group['h']} ({group['count']} pages)"))
+    if calc["max_th"] >= 2:
+        llms += ["", "## Tools",
+                 bullet(CALCULATOR_URL, "Upgrade cost calculator: Gold, Elixir, Dark Elixir "
+                        "and builder time to max each Town Hall")]
     llms += ["", "## Tutorials", bullet("/tutorials/", "Tutorial index")]
     for entry in tutorials.get("entries", [])[:14]:
         llms.append(bullet(f"/tutorials/{entry['slug']}.html", entry["name"]))

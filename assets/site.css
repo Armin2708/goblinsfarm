@@ -457,3 +457,51 @@ ol.steps>li>b{display:block;color:var(--ink);font-size:18px;font-weight:600;marg
 /* The row for the page you are on, in a table that lists its siblings. */
 tbody tr.here{background:var(--t-wash);font-weight:600;color:var(--ink)}
 tbody tr.here td:first-child{box-shadow:inset 3px 0 0 var(--t-line)}
+
+/* ---------- the bot, once per reference page ----------
+   A reference page says what the product is exactly once, under the article
+   and above the legal line, in the site's own black. It is not an advert
+   dropped into the prose: nothing above it changes to make room. */
+.botcta{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between;
+  margin:44px 0 0;padding:26px 28px;background:#000;color:#fff;border-left:5px solid var(--gold);max-width:none}
+.botcta-text{flex:1 1 380px;min-width:0}
+.botcta-k{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gold)}
+.botcta-h{font-family:var(--display);font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1.1;
+  text-transform:uppercase;color:#fff;margin:4px 0 8px}
+.botcta-b{font-size:15.5px;line-height:1.55;color:#c4c4c4;max-width:62ch}
+.botcta-go{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.botcta-btn{display:inline-block;padding:12px 22px;background:var(--gold);color:#000;
+  font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;
+  text-decoration:none;white-space:nowrap}
+.botcta-btn:hover,.botcta-btn:focus-visible{background:#fff}
+.botcta-alt{font-size:14.5px;color:#c4c4c4;text-decoration:underline;text-underline-offset:3px}
+.botcta-alt:hover{color:#fff}
+
+/* ---------- the upgrade cost calculator ---------- */
+.calc{margin:6px 0 0;padding:18px 0 16px;border-top:2px solid var(--ink);border-bottom:1px solid var(--panel-edge);max-width:none}
+.calc-row{display:flex;flex-wrap:wrap;gap:14px 22px}
+.calc-field{display:flex;flex-direction:column;gap:5px;flex:0 1 auto}
+.calc-field:nth-child(2){flex:1 1 260px;max-width:380px}
+.calc-field span,.calc-groups legend{font-family:var(--display);font-weight:700;font-size:15px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.calc select{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);
+  border:1.5px solid var(--ink);border-radius:0;padding:9px 12px;min-height:44px;width:100%}
+.calc select:focus-visible,.calc input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.calc-groups{border:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.calc-groups legend{float:left;margin-right:18px;padding:0}
+.calc-groups label{display:inline-flex;align-items:center;gap:7px;font-size:15.5px;color:var(--ink);cursor:pointer;min-height:32px}
+.calc-groups input{width:18px;height:18px;accent-color:var(--ink)}
+.doc>.calc-out{max-width:none;border-top:0}
+.calc-out dd{font-variant-numeric:tabular-nums}
+/* Eighteen rows is the whole point of that table; it does not scroll. */
+.tablewrap.full{max-height:none}
+.calc-note{font-size:14.5px;color:var(--muted);margin:-8px 0 26px}
+#calc-table td:nth-child(n+3),#calc-table th:nth-child(n+3){text-align:right}
+.doc>.calc+.factbar{margin-top:0}
+@media(max-width:640px){
+  .botcta{padding:22px 18px}
+  .calc-field{flex:1 1 100%;max-width:none}
+  .calc-field:nth-child(2){max-width:none}
+  .calc-groups legend{float:none;width:100%;margin:0 0 4px}
+}

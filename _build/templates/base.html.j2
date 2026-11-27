@@ -138,6 +138,24 @@
 </div>
 {%- endif %}
 
+{%- if page.cta %}
+{#- The only mention of the product on a reference page, kept out of the
+    article itself. data-cta is what assets/ph.js reports the click under. #}
+<aside class="botcta" aria-label="Goblins Farm">
+  <div class="botcta-text">
+    <p class="botcta-k">Goblins Farm</p>
+    <p class="botcta-h">{{ page.cta.headline }}</p>
+    <p class="botcta-b">{{ page.cta.body }}</p>
+  </div>
+  <div class="botcta-go">
+    <a class="botcta-btn" href="{{ rel }}{{ page.cta.href }}" data-cta="{{ page.cta.where }}">{{ page.cta.label }}</a>
+    {%- if page.section != 'tools' %}
+    <a class="botcta-alt" href="{{ rel }}tools/upgrade-calculator/" data-cta="{{ page.cta.where }}-calculator">Upgrade cost calculator</a>
+    {%- endif %}
+  </div>
+</aside>
+{%- endif %}
+
 {%- if page.show_tool_note %}
 <p class="toolnote">This page is part of the free Clash of Clans wiki we maintain at Goblins Farm. We also build <a href="{{ rel }}">a farming bot</a> for the game; the reference material here stands on its own and does not require it.</p>
 {%- endif %}
@@ -149,7 +167,7 @@
 </div>
 
 <footer class="sitefoot">
-  <p><a href="{{ rel }}wiki/">Wiki</a> &middot; <a href="{{ rel }}tutorials/">Tutorials</a> &middot; <a href="{{ rel }}news/">News</a> &middot; <a href="{{ rel }}patch-notes/">Patch notes</a> &middot; <a href="{{ rel }}dev-notes/">Dev notes</a> &middot; <a href="{{ rel }}guides/clash-of-clans-bot.html">Bot guides</a> &middot; <a href="mailto:support@goblinsfarm.com">Contact</a></p>
+  <p><a href="{{ rel }}wiki/">Wiki</a> &middot; <a href="{{ rel }}tutorials/">Tutorials</a> &middot; <a href="{{ rel }}tools/upgrade-calculator/">Calculator</a> &middot; <a href="{{ rel }}news/">News</a> &middot; <a href="{{ rel }}patch-notes/">Patch notes</a> &middot; <a href="{{ rel }}dev-notes/">Dev notes</a> &middot; <a href="{{ rel }}guides/clash-of-clans-bot.html">Bot guides</a> &middot; <a href="mailto:support@goblinsfarm.com">Contact</a></p>
 </footer>
 </body>
 </html>

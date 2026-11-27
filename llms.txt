@@ -22,6 +22,9 @@ The wiki and tutorial sections are reference material about the game itself and 
 - [Capital Buildings (50 pages)](https://goblinsfarm.com/wiki/clan-capital/buildings/)
 - [Capital Districts (9 pages)](https://goblinsfarm.com/wiki/clan-capital/districts/)
 
+## Tools
+- [Upgrade cost calculator: Gold, Elixir, Dark Elixir and builder time to max each Town Hall](https://goblinsfarm.com/tools/upgrade-calculator/)
+
 ## Tutorials
 - [Tutorial index](https://goblinsfarm.com/tutorials/)
 - [Getting started](https://goblinsfarm.com/tutorials/getting-started.html)
