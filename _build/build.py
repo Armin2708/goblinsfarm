@@ -1080,7 +1080,7 @@ def main() -> int:
             # and which economy colours its chrome.
             ("nav_key", None), ("nav_label", None), ("tone", "slate"),
             ("hero_title", False), ("count", None), ("quick_wordy", False),
-            ("groups_first", False), ("facts", None), ("feed", None),
+            ("groups_first", False), ("facts", None), ("feed", None), ("summary", ""),
             ("gallery", None),
         ):
             page.setdefault(key, default)

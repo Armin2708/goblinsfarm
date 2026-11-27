@@ -28,12 +28,8 @@
 {%- endmacro %}
 
 {% block content %}
-{%- if page.mascot %}
-<div class="intro speaks">
-<span class="medallion big"><img class="mascot big" src="{{ rel }}{{ page.mascot }}" alt="" width="130" height="130" decoding="async"></span>
-<div><p class="lede">{{ page.summary }}</p></div>
-</div>
-{%- else %}
+{#- On a front page the summary is in the title band above. #}
+{%- if not page.hero_title %}
 <p class="lede">{{ page.summary }}</p>
 {%- endif %}
 

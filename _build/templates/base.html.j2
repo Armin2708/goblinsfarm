@@ -52,6 +52,18 @@
   </nav>
 </header>
 
+{#- A section's front page opens with its name across the full width, the way
+    the landing page and the dev notes do. Entries keep their own header. #}
+{%- if page.hero_title %}
+<div class="hubhero">
+  <div class="hubhero-in">
+    {%- if page.nav_label %}<p class="hubhero-kicker">{{ page.nav_label }}{% if page.count %} &middot; {{ page.count }} pages{% endif %}</p>{% endif %}
+    <h1>{{ page.h1 }}</h1>
+    {%- if page.summary %}<p class="hubhero-lede">{{ page.summary }}</p>{% endif %}
+  </div>
+</div>
+{%- endif %}
+
 <div class="shell{% if page.section == 'wiki' %} withrail{% endif %}">
 
 {%- if page.section == 'wiki' %}
@@ -79,18 +91,6 @@
 {%- endif %}
 
 <main class="doc{% if not page.wide and page.section != 'wiki' %} narrow{% endif %}">
-{%- if page.banner %}
-{#- A section front page announces itself: the illustration carries the title
-    rather than sitting above it, which is the difference between a header and a
-    decoration that happens to be near one. #}
-<div class="banner{% if page.hero_title %} hero{% endif %}">
-  <img src="{{ rel }}{{ page.banner }}" alt="" width="1400" height="700" decoding="async">
-  {%- if page.hero_title %}
-  <div class="banner-text"><h1>{{ page.h1 }}</h1>{% if page.nav_label %}<p class="banner-kicker">{{ page.nav_label }}{% if page.count %} &middot; {{ page.count }} pages{% endif %}</p>{% endif %}</div>
-  {%- endif %}
-</div>
-{%- endif %}
-
 {%- if page.crumbs %}
 <div class="crumbs">
   {%- for c in page.crumbs %}
