@@ -42,9 +42,8 @@
     <a class="dn-brand" href="{{ rel }}"><img src="{{ rel }}assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
     <nav class="dn-nav" aria-label="Site">
       {%- for item in site.nav if item.section != 'product' %}
-      <a href="{{ rel }}{{ item.href }}">{{ item.label }}</a>
+      <a href="{{ rel }}{{ item.href }}"{% if item.section == 'devnotes' %} aria-current="page"{% endif %}>{{ item.label }}</a>
       {%- endfor %}
-      <a href="{{ rel }}dev-notes/" aria-current="page">Dev notes</a>
     </nav>
     <a class="dn-cta" href="{{ rel }}#pricing">Get the bot</a>
   </div>

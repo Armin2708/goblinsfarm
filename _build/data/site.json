@@ -34,6 +34,11 @@
    "section": "patchnotes"
   },
   {
+   "label": "Dev notes",
+   "href": "dev-notes/",
+   "section": "devnotes"
+  },
+  {
    "label": "Bot",
    "href": "#pricing",
    "section": "product"
