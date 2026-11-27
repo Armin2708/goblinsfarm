@@ -33,5 +33,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Give the artifact time to be listed
+        # On 2026-11-27 three runs in a row uploaded the artifact and then failed
+        # in deploy-pages with "No artifacts named github-pages were found": the
+        # deploy step asked a third of a second after the upload finished and
+        # GitHub had not listed it yet. The artifact was there when asked later.
+        run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
