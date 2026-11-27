@@ -1,13 +1,13 @@
 {
   "source": {
     "name": "Supercell game files (official asset CDN)",
-    "url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/",
-    "snapshot_date": "18.600.3",
-    "game_version": "18.600.3",
-    "fingerprint": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
-    "fetched": "2026-09-16",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
     "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
-    "caption": "Read from Clash of Clans game files, version 18.600.3, verify in-game before committing an upgrade"
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
   },
   "hub": {
     "nav_label": "Pets",
@@ -45,12 +45,12 @@
       "slug": "angry-jelly",
       "name": "Angry Jelly",
       "description": "Angry Jelly stats for every level in Clash of Clans: hitpoints, damage per second, upgrade cost and the Pet House level it needs.",
-      "blurb": "10 levels, from TH16",
+      "blurb": "15 levels, from TH16",
       "summary": "This blob of pure anger gets impatient waiting around the village, it's hungry for a good fight. During battle, it convinces its Hero to attack defenses before splitting to fight separately.",
       "quick": {
         "Unlocked at": "Pet House 10",
         "Town Hall": "Town Hall 16",
-        "Levels": "10",
+        "Levels": "15",
         "Housing space": "20",
         "Targets": "Ground and air",
         "Range": "5 tiles",
@@ -128,7 +128,7 @@
               "1,900",
               "166",
               "200,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "—"
             ],
             [
@@ -136,7 +136,7 @@
               "1,975",
               "175",
               "210,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "—"
             ],
             [
@@ -144,7 +144,7 @@
               "2,050",
               "184",
               "220,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -152,6 +152,46 @@
               "2,125",
               "193",
               "230,000 Dark Elixir",
+              "7 d 12 h",
+              "—"
+            ],
+            [
+              "11",
+              "2,200",
+              "202",
+              "260,000 Dark Elixir",
+              "7 d 12 h",
+              "—"
+            ],
+            [
+              "12",
+              "2,275",
+              "211",
+              "290,000 Dark Elixir",
+              "8 d",
+              "—"
+            ],
+            [
+              "13",
+              "2,350",
+              "220",
+              "320,000 Dark Elixir",
+              "8 d",
+              "—"
+            ],
+            [
+              "14",
+              "2,425",
+              "229",
+              "350,000 Dark Elixir",
+              "8 d",
+              "—"
+            ],
+            [
+              "15",
+              "2,500",
+              "238",
+              "380,000 Dark Elixir",
               "8 d",
               "—"
             ]
@@ -468,7 +508,7 @@
               "2,700",
               "155",
               "180,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -476,7 +516,7 @@
               "2,800",
               "160",
               "195,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -484,7 +524,7 @@
               "2,900",
               "165",
               "210,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -492,7 +532,7 @@
               "3,000",
               "170",
               "225,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]
@@ -638,7 +678,7 @@
               "3,500",
               "138",
               "230,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -646,7 +686,7 @@
               "3,600",
               "142",
               "260,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -654,7 +694,7 @@
               "3,700",
               "146",
               "290,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -662,7 +702,7 @@
               "3,800",
               "150",
               "320,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]
@@ -1416,7 +1456,7 @@
               "2,200",
               "313",
               "220,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1424,7 +1464,7 @@
               "2,250",
               "324",
               "240,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1432,7 +1472,7 @@
               "2,300",
               "335",
               "260,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]
@@ -1498,7 +1538,7 @@
               "3,450",
               "290",
               "200,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1506,7 +1546,7 @@
               "3,600",
               "310",
               "220,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1514,7 +1554,7 @@
               "3,750",
               "330",
               "240,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1522,7 +1562,7 @@
               "3,900",
               "350",
               "260,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1530,7 +1570,7 @@
               "4,050",
               "370",
               "280,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1538,7 +1578,7 @@
               "4,200",
               "390",
               "300,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1546,7 +1586,7 @@
               "4,350",
               "410",
               "320,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1554,7 +1594,7 @@
               "4,500",
               "430",
               "340,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1562,7 +1602,7 @@
               "4,650",
               "450",
               "360,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]
@@ -1692,7 +1732,7 @@
               "2,800",
               "180",
               "230,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]
@@ -1838,7 +1878,7 @@
               "2,100",
               "-72",
               "230,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1846,7 +1886,7 @@
               "2,175",
               "-73",
               "260,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1854,7 +1894,7 @@
               "2,250",
               "-74",
               "290,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ],
             [
@@ -1862,7 +1902,7 @@
               "2,325",
               "-75",
               "320,000 Dark Elixir",
-              "8 d",
+              "7 d 12 h",
               "—"
             ]
           ]

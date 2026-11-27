@@ -1,20 +1,20 @@
 {
   "source": {
     "name": "Supercell game files (official asset CDN)",
-    "url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/",
-    "snapshot_date": "18.600.3",
-    "game_version": "18.600.3",
-    "fingerprint": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
-    "fetched": "2026-09-16",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
     "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
-    "caption": "Read from Clash of Clans game files, version 18.600.3, verify in-game before committing an upgrade"
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
   },
   "hub": {
     "nav_label": "Buildings",
     "h1": "Clash of Clans Buildings",
     "head_title": "Clash of Clans Buildings, Costs and Levels",
     "description": "Every Home Village building in Clash of Clans with per-level build cost, build time, hitpoints and Town Hall requirement.",
-    "summary": "Every Home Village building, 41 in total, with the full level table for each one, read from the game files.",
+    "summary": "Every Home Village building, 45 in total, with the full level table for each one, read from the game files.",
     "groups": [
       {
         "h": "Army Buildings",
@@ -27,10 +27,12 @@
           "Clan Castle",
           "Dark Barracks",
           "Dark Spell Factory",
+          "Guardian Shrine",
           "Hero Hall",
           "Laboratory",
           "Pet House",
           "Spell Factory",
+          "Squad Barracks",
           "Workshop"
         ]
       },
@@ -46,6 +48,7 @@
           "Cannon",
           "Crafting Station",
           "Eagle Artillery",
+          "Firecracker Tower",
           "Firespitter",
           "Hidden Tesla",
           "Inferno Tower",
@@ -57,6 +60,7 @@
           "Ricochet Cannon",
           "Scattershot",
           "Spell Tower",
+          "Spiky Tower",
           "Super Wizard Tower",
           "Wizard Tower",
           "X-Bow"
@@ -105,14 +109,14 @@
       "blurb": "The building that decides whether air attacks work on your base.",
       "summary": "The Air Defense deals heavy single-target damage to air units and cannot touch the ground at all. It is the most important building in a mid-game base, and the most commonly misplaced.",
       "quick": {
-        "Levels": "16",
+        "Levels": "17",
         "Size": "3x3",
         "Category": "Defense",
         "Damage per second": "80",
         "Targets": "Air only",
         "Range": "10 tiles",
         "Unlocked at": "Town Hall 4",
-        "Most you can place": "4",
+        "Most you can place": "5",
         "Role": "Anti-air defence, air only"
       },
       "tags": [
@@ -219,24 +223,24 @@
               "10",
               "1,400",
               "400 DPS",
-              "5,000,000 Gold",
-              "4 d",
+              "3,800,000 Gold",
+              "3 d 6 h",
               "12"
             ],
             [
               "11",
               "1,500",
               "440 DPS",
-              "5,600,000 Gold",
-              "4 d 12 h",
+              "4,000,000 Gold",
+              "3 d 12 h",
               "13"
             ],
             [
               "12",
               "1,650",
               "500 DPS",
-              "6,500,000 Gold",
-              "5 d",
+              "5,000,000 Gold",
+              "4 d",
               "14"
             ],
             [
@@ -244,32 +248,40 @@
               "1,750",
               "540 DPS",
               "8,000,000 Gold",
-              "6 d",
+              "5 d",
               "15"
             ],
             [
               "14",
               "1,850",
               "600 DPS",
-              "9,000,000 Gold",
-              "6 d 12 h",
+              "8,500,000 Gold",
+              "5 d 12 h",
               "16"
             ],
             [
               "15",
               "1,950",
               "650 DPS",
-              "15,000,000 Gold",
+              "13,500,000 Gold",
               "7 d",
               "17"
             ],
             [
               "16",
-              "2,000",
+              "2,050",
               "700 DPS",
-              "26,000,000 Gold",
-              "13 d 6 h",
+              "18,500,000 Gold",
+              "10 d",
               "18"
+            ],
+            [
+              "17",
+              "2,150",
+              "790 DPS",
+              "28,500,000 Gold",
+              "14 d",
+              "19"
             ]
           ]
         },
@@ -339,6 +351,10 @@
             [
               "TH18",
               "4"
+            ],
+            [
+              "TH19",
+              "5"
             ]
           ]
         }
@@ -352,15 +368,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "fireworks_tower_lvl16",
+        "export": "fireworks_tower_lvl17",
         "alternates": [
+          "fireworks_tower_lvl16",
           "fireworks_tower_lvl15",
           "fireworks_tower_lvl14",
           "fireworks_tower_lvl13",
           "fireworks_tower_lvl12",
           "fireworks_tower_lvl11",
-          "fireworks_tower_lvl10",
-          "fireworks_tower_lvl9"
+          "fireworks_tower_lvl10"
         ],
         "levels": [
           {
@@ -376,16 +392,16 @@
             "export": "fireworks_tower_lvl7"
           },
           {
-            "level": 10,
-            "export": "fireworks_tower_lvl10"
+            "level": 11,
+            "export": "fireworks_tower_lvl11"
           },
           {
-            "level": 13,
-            "export": "fireworks_tower_lvl13"
+            "level": 14,
+            "export": "fireworks_tower_lvl14"
           },
           {
-            "level": 16,
-            "export": "fireworks_tower_lvl16"
+            "level": 17,
+            "export": "fireworks_tower_lvl17"
           }
         ]
       },
@@ -560,6 +576,10 @@
             ],
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -913,6 +933,10 @@
             [
               "TH18",
               "9"
+            ],
+            [
+              "TH19",
+              "9"
             ]
           ]
         }
@@ -1093,32 +1117,32 @@
               "11",
               "800",
               "—",
-              "7,500,000 Elixir",
-              "5 d",
+              "7,000,000 Elixir",
+              "4 d 12 h",
               "13"
             ],
             [
               "12",
               "850",
               "—",
-              "10,000,000 Elixir",
-              "6 d",
+              "8,500,000 Elixir",
+              "5 d",
               "15"
             ],
             [
               "13",
               "900",
               "—",
-              "17,000,000 Elixir",
-              "7 d 12 h",
+              "14,500,000 Elixir",
+              "7 d",
               "17"
             ],
             [
               "14",
               "950",
               "—",
-              "26,000,000 Elixir",
-              "15 d",
+              "24,000,000 Elixir",
+              "13 d",
               "18"
             ]
           ]
@@ -1200,6 +1224,10 @@
             ],
             [
               "TH18",
+              "4"
+            ],
+            [
+              "TH19",
               "4"
             ]
           ]
@@ -1385,7 +1413,7 @@
               "13",
               "980",
               "—",
-              "6,000,000 Elixir",
+              "5,500,000 Elixir",
               "5 d",
               "11"
             ],
@@ -1433,7 +1461,7 @@
               "19",
               "1,520",
               "—",
-              "26,000,000 Elixir",
+              "18,000,000 Elixir",
               "10 d 12 h",
               "17"
             ]
@@ -1516,6 +1544,10 @@
             ],
             [
               "TH18",
+              "1"
+            ],
+            [
+              "TH19",
               "1"
             ]
           ]
@@ -1677,7 +1709,7 @@
               "10",
               "1,600",
               "—",
-              "18,000,000 Elixir",
+              "17,000,000 Elixir",
               "10 d",
               "17"
             ]
@@ -1733,6 +1765,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -1763,19 +1799,19 @@
             "export": "blacksmith_lvl2"
           },
           {
-            "level": 4,
-            "export": "blacksmith_lvl2"
+            "level": 5,
+            "export": "blacksmith_lvl3"
           },
           {
             "level": 6,
             "export": "blacksmith_lvl3"
           },
           {
-            "level": 7,
+            "level": 8,
             "export": "blacksmith_lvl4"
           },
           {
-            "level": 9,
+            "level": 10,
             "export": "blacksmith_lvl5"
           }
         ]
@@ -1879,47 +1915,47 @@
               "7",
               "1,600",
               "64 DPS",
-              "4,000,000 Gold",
-              "3 d",
+              "3,300,000 Gold",
+              "2 d 12 h",
               "12"
             ],
             [
               "8",
               "1,900",
               "72 DPS",
-              "5,000,000 Gold",
-              "3 d 12 h",
+              "3,600,000 Gold",
+              "2 d 18 h",
               "13"
             ],
             [
               "9",
               "2,300",
               "84 DPS",
-              "6,000,000 Gold",
-              "4 d",
+              "5,000,000 Gold",
+              "3 d 12 h",
               "14"
             ],
             [
               "10",
               "2,500",
               "94 DPS",
-              "7,000,000 Gold",
-              "4 d 12 h",
+              "5,500,000 Gold",
+              "3 d 18 h",
               "15"
             ],
             [
               "11",
               "2,700",
               "104 DPS",
-              "8,500,000 Gold",
-              "5 d",
+              "7,000,000 Gold",
+              "4 d",
               "16"
             ],
             [
               "12",
               "2,900",
               "114 DPS",
-              "14,500,000 Gold",
+              "13,500,000 Gold",
               "7 d",
               "17"
             ],
@@ -1927,8 +1963,8 @@
               "13",
               "3,050",
               "122 DPS",
-              "25,000,000 Gold",
-              "13 d",
+              "16,500,000 Gold",
+              "9 d",
               "18"
             ]
           ]
@@ -1982,6 +2018,10 @@
             ],
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -2051,10 +2091,10 @@
       "slug": "builders-hut",
       "name": "Builder's Hut",
       "description": "Builder's Hut stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "8 levels, from TH1",
-      "summary": "The Builder's Hut is a Home Village building with 8 levels, first available at Town Hall 1.",
+      "blurb": "9 levels, from TH1",
+      "summary": "The Builder's Hut is a Home Village building with 9 levels, first available at Town Hall 1.",
       "quick": {
-        "Levels": "8",
+        "Levels": "9",
         "Size": "2x2",
         "Category": "Other Building",
         "Unlocked at": "Town Hall 1",
@@ -2099,39 +2139,39 @@
               "3",
               "1,300",
               "100 DPS",
-              "4,000,000",
-              "3 d",
+              "3,400,000",
+              "2 d 12 h",
               "14"
             ],
             [
               "4",
               "1,600",
               "120 DPS",
-              "6,000,000",
-              "4 d",
+              "5,000,000",
+              "3 d 12 h",
               "14"
             ],
             [
               "5",
               "1,800",
               "135 DPS",
-              "7,000,000",
-              "5 d",
+              "5,500,000",
+              "4 d",
               "15"
             ],
             [
               "6",
               "1,900",
               "150 DPS",
-              "8,000,000",
-              "5 d 12 h",
+              "7,000,000",
+              "4 d 12 h",
               "16"
             ],
             [
               "7",
               "2,000",
               "165 DPS",
-              "15,500,000",
+              "13,500,000",
               "7 d",
               "17"
             ],
@@ -2139,9 +2179,17 @@
               "8",
               "2,100",
               "180 DPS",
-              "24,000,000",
-              "13 d",
+              "20,000,000",
+              "11 d",
               "18"
+            ],
+            [
+              "9",
+              "2,200",
+              "195 DPS",
+              "26,000,000",
+              "14 d",
+              "19"
             ]
           ]
         },
@@ -2223,6 +2271,10 @@
             [
               "TH18",
               "5"
+            ],
+            [
+              "TH19",
+              "5"
             ]
           ]
         }
@@ -2234,15 +2286,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "worker_building_armed_lvl7",
+        "export": "worker_building_armed_lvl8",
         "alternates": [
+          "worker_building_armed_lvl7",
           "worker_building_armed_lvl6",
           "worker_building_armed_lvl5",
           "worker_building_armed_lvl4",
           "worker_building_armed_lvl3",
           "worker_building_armed_lvl2",
-          "worker_building_armed_lvl1",
-          "worker_building"
+          "worker_building_armed_lvl1"
         ],
         "levels": [
           {
@@ -2250,24 +2302,24 @@
             "export": "worker_building"
           },
           {
-            "level": 2,
-            "export": "worker_building_armed_lvl1"
+            "level": 3,
+            "export": "worker_building_armed_lvl2"
           },
           {
             "level": 4,
             "export": "worker_building_armed_lvl3"
           },
           {
-            "level": 5,
-            "export": "worker_building_armed_lvl4"
+            "level": 6,
+            "export": "worker_building_armed_lvl5"
           },
           {
             "level": 7,
             "export": "worker_building_armed_lvl6"
           },
           {
-            "level": 8,
-            "export": "worker_building_armed_lvl7"
+            "level": 9,
+            "export": "worker_building_armed_lvl8"
           }
         ]
       },
@@ -2566,6 +2618,10 @@
             [
               "TH18",
               "7"
+            ],
+            [
+              "TH19",
+              "7"
             ]
           ]
         }
@@ -2637,7 +2693,7 @@
       "blurb": "The only building that fights back and chases you.",
       "summary": "The Clan Castle carries donated troops into your attacks and, on defence, deploys them to hunt attackers across the map. It is the most disruptive single building in the game and the one attackers must plan around first.",
       "quick": {
-        "Levels": "14",
+        "Levels": "15",
         "Size": "3x3",
         "Category": "Army Building",
         "Unlocked at": "Town Hall 3",
@@ -2772,7 +2828,7 @@
               "13",
               "5,800",
               "—",
-              "19,000,000 Elixir",
+              "17,500,000 Elixir",
               "10 d",
               "17"
             ],
@@ -2780,9 +2836,17 @@
               "14",
               "6,000",
               "—",
-              "28,000,000 Elixir",
-              "14 d",
+              "25,500,000 Elixir",
+              "13 d",
               "18"
+            ],
+            [
+              "15",
+              "6,200",
+              "—",
+              "31,500,000 Elixir",
+              "16 d",
+              "19"
             ]
           ]
         },
@@ -2864,6 +2928,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -2877,15 +2945,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "alliance_castle_lvl14",
+        "export": "alliance_castle_lvl15",
         "alternates": [
+          "alliance_castle_lvl14",
           "alliance_castle_lvl13",
           "alliance_castle_lvl12",
           "alliance_castle_lvl11",
           "alliance_castle_lvl10",
           "alliance_castle_lvl9",
-          "alliance_castle_lvl8",
-          "alliance_castle_lvl7"
+          "alliance_castle_lvl8"
         ],
         "levels": [
           {
@@ -2897,20 +2965,20 @@
             "export": "alliance_castle_lvl4"
           },
           {
-            "level": 6,
-            "export": "alliance_castle_lvl6"
+            "level": 7,
+            "export": "alliance_castle_lvl7"
           },
           {
             "level": 9,
             "export": "alliance_castle_lvl9"
           },
           {
-            "level": 11,
-            "export": "alliance_castle_lvl11"
+            "level": 12,
+            "export": "alliance_castle_lvl12"
           },
           {
-            "level": 14,
-            "export": "alliance_castle_lvl14"
+            "level": 15,
+            "export": "alliance_castle_lvl15"
           }
         ]
       },
@@ -2978,7 +3046,7 @@
           ],
           "rows": [
             [
-              "TH18",
+              "TH19",
               "1"
             ]
           ]
@@ -2987,7 +3055,7 @@
       "related": [
         "buildings:eagle-artillery",
         "buildings:cannon",
-        "buildings:firespitter",
+        "buildings:firecracker-tower",
         "mechanics:defence-mechanics"
       ],
       "priority": "0.6",
@@ -3091,7 +3159,7 @@
               "8",
               "850",
               "—",
-              "7,000,000 Elixir",
+              "6,000,000 Elixir",
               "6 d",
               "11"
             ],
@@ -3123,7 +3191,7 @@
               "12",
               "1,050",
               "—",
-              "20,000,000 Elixir",
+              "14,000,000 Elixir",
               "9 d",
               "15"
             ],
@@ -3131,7 +3199,7 @@
               "13",
               "1,100",
               "—",
-              "23,000,000 Elixir",
+              "15,500,000 Elixir",
               "10 d",
               "16"
             ]
@@ -3191,6 +3259,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -3198,7 +3270,7 @@
       "related": [
         "buildings:dark-spell-factory",
         "buildings:clan-castle",
-        "buildings:hero-hall",
+        "buildings:guardian-shrine",
         "mechanics:defence-mechanics"
       ],
       "priority": "0.6",
@@ -3247,10 +3319,10 @@
       "slug": "dark-elixir-drill",
       "name": "Dark Elixir Drill",
       "description": "Dark Elixir Drill stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "11 levels, from TH7",
-      "summary": "The Dark Elixir Drill is a Home Village building with 11 levels, first available at Town Hall 7.",
+      "blurb": "12 levels, from TH7",
+      "summary": "The Dark Elixir Drill is a Home Village building with 12 levels, first available at Town Hall 7.",
       "quick": {
-        "Levels": "11",
+        "Levels": "12",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 7",
@@ -3343,25 +3415,33 @@
               "9",
               "1,480",
               "—",
-              "3,700,000 Elixir",
-              "2 d 12 h",
+              "3,000,000 Elixir",
+              "2 d 6 h",
               "12"
             ],
             [
               "10",
               "1,550",
               "—",
-              "5,300,000 Elixir",
-              "3 d",
+              "4,400,000 Elixir",
+              "2 d 12 h",
               "14"
             ],
             [
               "11",
               "1,600",
               "—",
-              "12,000,000 Elixir",
-              "6 d",
+              "8,000,000 Elixir",
+              "5 d",
               "16"
+            ],
+            [
+              "12",
+              "1,650",
+              "—",
+              "12,500,000 Elixir",
+              "6 d 12 h",
+              "18"
             ]
           ]
         },
@@ -3419,6 +3499,10 @@
             [
               "TH18",
               "3"
+            ],
+            [
+              "TH19",
+              "3"
             ]
           ]
         }
@@ -3432,15 +3516,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "darkelixir_pump_lvl11",
+        "export": "darkelixir_pump_lvl12",
         "alternates": [
+          "darkelixir_pump_lvl11",
           "darkelixir_pump_lvl10",
           "darkelixir_pump_lvl9",
           "darkelixir_pump_lvl8",
           "darkelixir_pump_lvl7",
           "darkelixir_pump_lvl6",
-          "darkelixir_pump_lvl5",
-          "darkelixir_pump_lvl4"
+          "darkelixir_pump_lvl5"
         ],
         "levels": [
           {
@@ -3456,16 +3540,16 @@
             "export": "darkelixir_pump_lvl5"
           },
           {
-            "level": 7,
-            "export": "darkelixir_pump_lvl7"
+            "level": 8,
+            "export": "darkelixir_pump_lvl8"
           },
           {
-            "level": 9,
-            "export": "darkelixir_pump_lvl9"
+            "level": 10,
+            "export": "darkelixir_pump_lvl10"
           },
           {
-            "level": 11,
-            "export": "darkelixir_pump_lvl11"
+            "level": 12,
+            "export": "darkelixir_pump_lvl12"
           }
         ]
       },
@@ -3475,10 +3559,10 @@
       "slug": "dark-elixir-storage",
       "name": "Dark Elixir Storage",
       "description": "Dark Elixir Storage stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "13 levels, from TH7",
-      "summary": "The Dark Elixir Storage is a Home Village building with 13 levels, first available at Town Hall 7.",
+      "blurb": "14 levels, from TH7",
+      "summary": "The Dark Elixir Storage is a Home Village building with 14 levels, first available at Town Hall 7.",
       "quick": {
-        "Levels": "13",
+        "Levels": "14",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 7",
@@ -3555,47 +3639,47 @@
               "7",
               "3,500",
               "Holds 220,000 dark elixir",
-              "3,800,000 Elixir",
-              "3 d",
+              "3,200,000 Elixir",
+              "2 d 12 h",
               "12"
             ],
             [
               "8",
               "3,800",
               "Holds 280,000 dark elixir",
-              "5,400,000 Elixir",
-              "3 d 12 h",
+              "3,800,000 Elixir",
+              "2 d 18 h",
               "13"
             ],
             [
               "9",
               "4,100",
               "Holds 330,000 dark elixir",
-              "6,600,000 Elixir",
-              "4 d",
+              "4,800,000 Elixir",
+              "3 d 12 h",
               "14"
             ],
             [
               "10",
               "4,300",
               "Holds 360,000 dark elixir",
-              "8,000,000 Elixir",
-              "4 d 12 h",
+              "6,000,000 Elixir",
+              "3 d 18 h",
               "15"
             ],
             [
               "11",
               "4,500",
               "Holds 390,000 dark elixir",
-              "10,000,000 Elixir",
-              "5 d",
+              "8,000,000 Elixir",
+              "4 d",
               "16"
             ],
             [
               "12",
               "4,700",
               "Holds 420,000 dark elixir",
-              "16,000,000 Elixir",
+              "15,000,000 Elixir",
               "7 d",
               "17"
             ],
@@ -3603,9 +3687,17 @@
               "13",
               "4,800",
               "Holds 450,000 dark elixir",
-              "25,000,000 Elixir",
-              "13 d",
+              "20,000,000 Elixir",
+              "10 d",
               "18"
+            ],
+            [
+              "14",
+              "4,900",
+              "Holds 480,000 dark elixir",
+              "24,000,000 Elixir",
+              "13 d",
+              "19"
             ]
           ]
         },
@@ -3663,6 +3755,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -3676,15 +3772,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "darkelixir_storage_level13",
+        "export": "darkelixir_storage_level14",
         "alternates": [
+          "darkelixir_storage_level13",
           "darkelixir_storage_level12",
           "darkelixir_storage_level11",
           "darkelixir_storage_level10",
           "darkelixir_storage_level9",
           "darkelixir_storage_level8",
-          "darkelixir_storage_level7",
-          "darkelixir_storage_level6"
+          "darkelixir_storage_level7"
         ],
         "levels": [
           {
@@ -3692,24 +3788,24 @@
             "export": "darkelixir_storage_level1"
           },
           {
-            "level": 3,
-            "export": "darkelixir_storage_level3"
+            "level": 4,
+            "export": "darkelixir_storage_level4"
           },
           {
             "level": 6,
             "export": "darkelixir_storage_level6"
           },
           {
-            "level": 8,
-            "export": "darkelixir_storage_level8"
+            "level": 9,
+            "export": "darkelixir_storage_level9"
           },
           {
             "level": 11,
             "export": "darkelixir_storage_level11"
           },
           {
-            "level": 13,
-            "export": "darkelixir_storage_level13"
+            "level": 14,
+            "export": "darkelixir_storage_level14"
           }
         ]
       },
@@ -3863,14 +3959,18 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
       ],
       "related": [
-        "buildings:hero-hall",
+        "buildings:guardian-shrine",
         "buildings:dark-barracks",
-        "buildings:laboratory",
+        "buildings:hero-hall",
         "mechanics:defence-mechanics"
       ],
       "priority": "0.6",
@@ -3981,7 +4081,7 @@
               "4,800",
               "30 DPS",
               "9,000,000 Gold",
-              "7 d",
+              "6 d",
               "12"
             ],
             [
@@ -3989,7 +4089,7 @@
               "5,200",
               "35 DPS",
               "10,000,000 Gold",
-              "7 d 12 h",
+              "6 d 12 h",
               "13"
             ],
             [
@@ -3997,7 +4097,7 @@
               "5,600",
               "40 DPS",
               "12,000,000 Gold",
-              "8 d",
+              "7 d",
               "14"
             ],
             [
@@ -4005,7 +4105,7 @@
               "5,900",
               "45 DPS",
               "13,000,000 Gold",
-              "9 d",
+              "8 d",
               "15"
             ],
             [
@@ -4013,7 +4113,7 @@
               "6,200",
               "50 DPS",
               "14,000,000 Gold",
-              "9 d 12 h",
+              "9 d",
               "16"
             ]
           ]
@@ -4055,6 +4155,10 @@
             ],
             [
               "TH18",
+              "1"
+            ],
+            [
+              "TH19",
               "1"
             ]
           ]
@@ -4123,10 +4227,10 @@
       "slug": "elixir-collector",
       "name": "Elixir Collector",
       "description": "Elixir Collector stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "17 levels, from TH1",
-      "summary": "The Elixir Collector is a Home Village building with 17 levels, first available at Town Hall 1.",
+      "blurb": "18 levels, from TH1",
+      "summary": "The Elixir Collector is a Home Village building with 18 levels, first available at Town Hall 1.",
       "quick": {
-        "Levels": "17",
+        "Levels": "18",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 1",
@@ -4283,9 +4387,17 @@
               "17",
               "1,400",
               "—",
-              "8,000,000 Gold",
+              "4,200,000 Gold",
               "2 d",
               "16"
+            ],
+            [
+              "18",
+              "1,450",
+              "—",
+              "8,500,000 Gold",
+              "3 d",
+              "18"
             ]
           ]
         },
@@ -4367,6 +4479,10 @@
             [
               "TH18",
               "7"
+            ],
+            [
+              "TH19",
+              "7"
             ]
           ]
         }
@@ -4380,15 +4496,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "elixir_pump_lvl17",
+        "export": "elixir_pump_lvl18",
         "alternates": [
+          "elixir_pump_lvl17",
           "elixir_pump_lvl16",
           "elixir_pump_lvl15",
           "elixir_pump_lvl14",
           "elixir_pump_lvl13",
           "elixir_pump_lvl12",
-          "elixir_pump_lvl11",
-          "elixir_pump_lvl10"
+          "elixir_pump_lvl11"
         ],
         "levels": [
           {
@@ -4400,20 +4516,20 @@
             "export": "elixir_pump_lvl4"
           },
           {
-            "level": 7,
-            "export": "elixir_pump_lvl7"
+            "level": 8,
+            "export": "elixir_pump_lvl8"
           },
           {
             "level": 11,
             "export": "elixir_pump_lvl11"
           },
           {
-            "level": 14,
-            "export": "elixir_pump_lvl14"
+            "level": 15,
+            "export": "elixir_pump_lvl15"
           },
           {
-            "level": 17,
-            "export": "elixir_pump_lvl17"
+            "level": 18,
+            "export": "elixir_pump_lvl18"
           }
         ]
       },
@@ -4423,10 +4539,10 @@
       "slug": "elixir-storage",
       "name": "Elixir Storage",
       "description": "Elixir Storage stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "19 levels, from TH1",
-      "summary": "The Elixir Storage is a Home Village building with 19 levels, first available at Town Hall 1.",
+      "blurb": "20 levels, from TH1",
+      "summary": "The Elixir Storage is a Home Village building with 20 levels, first available at Town Hall 1.",
       "quick": {
-        "Levels": "19",
+        "Levels": "20",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 1",
@@ -4591,17 +4707,25 @@
               "18",
               "4,200",
               "Holds 6,000,000 elixir",
-              "10,000,000 Gold",
-              "5 d",
+              "8,500,000 Gold",
+              "4 d 6 h",
               "17"
             ],
             [
               "19",
               "4,300",
               "Holds 6,500,000 elixir",
-              "18,000,000 Gold",
-              "12 d 12 h",
+              "12,500,000 Gold",
+              "7 d 12 h",
               "18"
+            ],
+            [
+              "20",
+              "4,400",
+              "Holds 7,000,000 elixir",
+              "18,000,000 Gold",
+              "11 d",
+              "19"
             ]
           ]
         },
@@ -4683,6 +4807,10 @@
             [
               "TH18",
               "4"
+            ],
+            [
+              "TH19",
+              "4"
             ]
           ]
         }
@@ -4696,15 +4824,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "elixir_storage_level19",
+        "export": "elixir_storage_level20",
         "alternates": [
+          "elixir_storage_level19",
           "elixir_storage_level18",
           "elixir_storage_level17",
           "elixir_storage_level16",
           "elixir_storage_level15",
           "elixir_storage_level14",
-          "elixir_storage_level13",
-          "elixir_storage_level12"
+          "elixir_storage_level13"
         ],
         "levels": [
           {
@@ -4716,22 +4844,106 @@
             "export": "elixir_storage_level5"
           },
           {
-            "level": 8,
-            "export": "elixir_storage_level8"
+            "level": 9,
+            "export": "elixir_storage_level9"
           },
           {
             "level": 12,
             "export": "elixir_storage_level12"
           },
           {
-            "level": 15,
-            "export": "elixir_storage_level15"
+            "level": 16,
+            "export": "elixir_storage_level16"
           },
           {
-            "level": 19,
-            "export": "elixir_storage_level19"
+            "level": 20,
+            "export": "elixir_storage_level20"
           }
         ]
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "firecracker-tower",
+      "name": "Firecracker Tower",
+      "description": "Firecracker Tower stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
+      "blurb": "2 levels, from TH19",
+      "summary": "The Firecracker Tower is a Home Village building with 2 levels, first available at Town Hall 19.",
+      "quick": {
+        "Levels": "2",
+        "Size": "3x3",
+        "Category": "Defense",
+        "Damage per second": "270",
+        "Targets": "Ground and air",
+        "Range": "10 tiles",
+        "Unlocked at": "Town Hall 19",
+        "Most you can place": "2"
+      },
+      "tags": [
+        {
+          "label": "Defense",
+          "kind": ""
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Firecracker Tower stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS or effect",
+            "Build cost",
+            "Build time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "6,500",
+              "270 DPS",
+              "31,000,000 Gold",
+              "14 d 12 h",
+              "19"
+            ],
+            [
+              "2",
+              "6,700",
+              "280 DPS",
+              "32,000,000 Gold",
+              "15 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "How many Firecracker Towers you may place at each Town Hall",
+          "columns": [
+            "Town Hall",
+            "Available"
+          ],
+          "rows": [
+            [
+              "TH19",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "buildings:firespitter",
+        "buildings:eagle-artillery",
+        "buildings:hidden-tesla",
+        "mechanics:defence-mechanics"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "buildings",
+        "export": "merged_archer_scattershot_lvl2",
+        "alternates": [
+          "merged_archer_scattershot_lvl1"
+        ],
+        "levels": []
       },
       "has_prose": false
     },
@@ -4788,7 +5000,7 @@
               "1",
               "4,500",
               "411 DPS",
-              "17,000,000 Gold",
+              "15,500,000 Gold",
               "8 d 12 h",
               "17"
             ],
@@ -4796,7 +5008,7 @@
               "2",
               "5,000",
               "438 DPS",
-              "18,000,000 Gold",
+              "17,000,000 Gold",
               "10 d",
               "17"
             ],
@@ -4804,8 +5016,8 @@
               "3",
               "5,300",
               "456 DPS",
-              "29,000,000 Gold",
-              "15 d",
+              "22,500,000 Gold",
+              "11 d",
               "18"
             ]
           ]
@@ -4823,6 +5035,10 @@
             ],
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -4875,10 +5091,10 @@
       "slug": "gold-mine",
       "name": "Gold Mine",
       "description": "Gold Mine stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "17 levels, from TH1",
-      "summary": "The Gold Mine is a Home Village building with 17 levels, first available at Town Hall 1.",
+      "blurb": "18 levels, from TH1",
+      "summary": "The Gold Mine is a Home Village building with 18 levels, first available at Town Hall 1.",
       "quick": {
-        "Levels": "17",
+        "Levels": "18",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 1",
@@ -5035,9 +5251,17 @@
               "17",
               "1,400",
               "—",
-              "8,000,000 Elixir",
+              "4,200,000 Elixir",
               "2 d",
               "16"
+            ],
+            [
+              "18",
+              "1,450",
+              "—",
+              "8,500,000 Elixir",
+              "3 d",
+              "18"
             ]
           ]
         },
@@ -5119,6 +5343,10 @@
             [
               "TH18",
               "7"
+            ],
+            [
+              "TH19",
+              "7"
             ]
           ]
         }
@@ -5132,15 +5360,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "goldmine_lvl17",
+        "export": "goldmine_lvl18",
         "alternates": [
+          "goldmine_lvl17",
           "goldmine_lvl16",
           "goldmine_lvl15",
           "goldmine_lvl14",
           "goldmine_lvl13",
           "goldmine_lvl12",
-          "goldmine_lvl11",
-          "goldmine_lvl10"
+          "goldmine_lvl11"
         ],
         "levels": [
           {
@@ -5152,20 +5380,20 @@
             "export": "goldmine_lvl4"
           },
           {
-            "level": 7,
-            "export": "goldmine_lvl7"
+            "level": 8,
+            "export": "goldmine_lvl8"
           },
           {
             "level": 11,
             "export": "goldmine_lvl11"
           },
           {
-            "level": 14,
-            "export": "goldmine_lvl14"
+            "level": 15,
+            "export": "goldmine_lvl15"
           },
           {
-            "level": 17,
-            "export": "goldmine_lvl17"
+            "level": 18,
+            "export": "goldmine_lvl18"
           }
         ]
       },
@@ -5175,10 +5403,10 @@
       "slug": "gold-storage",
       "name": "Gold Storage",
       "description": "Gold Storage stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "19 levels, from TH1",
-      "summary": "The Gold Storage is a Home Village building with 19 levels, first available at Town Hall 1.",
+      "blurb": "20 levels, from TH1",
+      "summary": "The Gold Storage is a Home Village building with 20 levels, first available at Town Hall 1.",
       "quick": {
-        "Levels": "19",
+        "Levels": "20",
         "Size": "3x3",
         "Category": "Resource Building",
         "Unlocked at": "Town Hall 1",
@@ -5343,17 +5571,25 @@
               "18",
               "4,200",
               "Holds 6,000,000 gold",
-              "10,000,000 Elixir",
-              "5 d",
+              "8,500,000 Elixir",
+              "4 d 6 h",
               "17"
             ],
             [
               "19",
               "4,300",
               "Holds 6,500,000 gold",
-              "18,000,000 Elixir",
-              "12 d 12 h",
+              "12,500,000 Elixir",
+              "7 d 12 h",
               "18"
+            ],
+            [
+              "20",
+              "4,400",
+              "Holds 7,000,000 gold",
+              "18,000,000 Elixir",
+              "11 d",
+              "19"
             ]
           ]
         },
@@ -5435,6 +5671,10 @@
             [
               "TH18",
               "4"
+            ],
+            [
+              "TH19",
+              "4"
             ]
           ]
         }
@@ -5448,15 +5688,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "gold_storage_lvl19",
+        "export": "gold_storage_lvl20",
         "alternates": [
+          "gold_storage_lvl19",
           "gold_storage_lvl18",
           "gold_storage_lvl17",
           "gold_storage_lvl16",
           "gold_storage_lvl15",
           "gold_storage_lvl14",
-          "gold_storage_lvl13",
-          "gold_storage_lvl12"
+          "gold_storage_lvl13"
         ],
         "levels": [
           {
@@ -5468,22 +5708,93 @@
             "export": "gold_storage_lvl5"
           },
           {
-            "level": 8,
-            "export": "gold_storage_lvl8"
+            "level": 9,
+            "export": "gold_storage_lvl9"
           },
           {
             "level": 12,
             "export": "gold_storage_lvl12"
           },
           {
-            "level": 15,
-            "export": "gold_storage_lvl15"
+            "level": 16,
+            "export": "gold_storage_lvl16"
           },
           {
-            "level": 19,
-            "export": "gold_storage_lvl19"
+            "level": 20,
+            "export": "gold_storage_lvl20"
           }
         ]
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "guardian-shrine",
+      "name": "Guardian Shrine",
+      "description": "Guardian Shrine stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
+      "blurb": "1 level, from TH19",
+      "summary": "The Guardian Shrine is a Home Village building with 1 level, first available at Town Hall 19.",
+      "quick": {
+        "Levels": "1",
+        "Size": "3x3",
+        "Category": "Army Building",
+        "Unlocked at": "Town Hall 19",
+        "Most you can place": "1"
+      },
+      "tags": [
+        {
+          "label": "Army Building",
+          "kind": ""
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Guardian Shrine stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS or effect",
+            "Build cost",
+            "Build time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "2,000",
+              "—",
+              "0 Gold",
+              "Instant",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "How many Guardian Shrines you may place at each Town Hall",
+          "columns": [
+            "Town Hall",
+            "Available"
+          ],
+          "rows": [
+            [
+              "TH19",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "buildings:hero-hall",
+        "buildings:dark-spell-factory",
+        "buildings:laboratory",
+        "mechanics:defence-mechanics"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "buildings",
+        "export": "guardian_house_lvl1",
+        "alternates": [],
+        "levels": []
       },
       "has_prose": false
     },
@@ -5494,7 +5805,7 @@
       "blurb": "Where heroes and their equipment are managed.",
       "summary": "The Hero Hall unlocks at Town Hall 7, the same point the first hero arrives, and runs to 12 levels. It is the administrative centre for heroes and hero equipment, which makes it a gate on progression rather than a source of power in itself.",
       "quick": {
-        "Levels": "12",
+        "Levels": "13",
         "Size": "4x4",
         "Category": "Army Building",
         "Unlocked at": "Town Hall 4",
@@ -5613,7 +5924,7 @@
               "11",
               "5,800",
               "—",
-              "17,000,000 Elixir",
+              "15,500,000 Elixir",
               "9 d",
               "17"
             ],
@@ -5621,9 +5932,17 @@
               "12",
               "6,000",
               "—",
-              "26,000,000 Elixir",
-              "13 d 12 h",
+              "23,500,000 Elixir",
+              "12 d 12 h",
               "18"
+            ],
+            [
+              "13",
+              "6,200",
+              "—",
+              "30,500,000 Elixir",
+              "15 d 12 h",
+              "19"
             ]
           ]
         },
@@ -5693,6 +6012,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -5706,15 +6029,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "hero_inn_lvl12",
+        "export": "hero_inn_lvl13",
         "alternates": [
+          "hero_inn_lvl12",
           "hero_inn_lvl11",
           "hero_inn_lvl10",
           "hero_inn_lvl9",
           "hero_inn_lvl8",
           "hero_inn_lvl7",
-          "hero_inn_lvl6",
-          "hero_inn_lvl5"
+          "hero_inn_lvl6"
         ],
         "levels": [
           {
@@ -5726,20 +6049,20 @@
             "export": "hero_inn_lvl3"
           },
           {
-            "level": 5,
-            "export": "hero_inn_lvl5"
+            "level": 6,
+            "export": "hero_inn_lvl6"
           },
           {
             "level": 8,
             "export": "hero_inn_lvl8"
           },
           {
-            "level": 10,
-            "export": "hero_inn_lvl10"
+            "level": 11,
+            "export": "hero_inn_lvl11"
           },
           {
-            "level": 12,
-            "export": "hero_inn_lvl12"
+            "level": 13,
+            "export": "hero_inn_lvl13"
           }
         ]
       },
@@ -5764,7 +6087,7 @@
       "blurb": "Invisible until it fires, which is worth more than its damage.",
       "summary": "The Hidden Tesla stays concealed until an attacker comes close or the base takes enough damage, then appears and attacks air and ground. Its value is the surprise: attack plans are made from a scouting screen that does not show it.",
       "quick": {
-        "Levels": "17",
+        "Levels": "18",
         "Size": "2x2",
         "Category": "Defense",
         "Damage per second": "34",
@@ -5878,7 +6201,7 @@
               "10",
               "980",
               "120 DPS",
-              "3,000,000 Gold",
+              "2,500,000 Gold",
               "2 d",
               "12"
             ],
@@ -5886,24 +6209,24 @@
               "11",
               "1,100",
               "130 DPS",
-              "3,100,000 Gold",
-              "2 d 12 h",
+              "2,800,000 Gold",
+              "2 d 6 h",
               "13"
             ],
             [
               "12",
               "1,200",
               "140 DPS",
-              "3,700,000 Gold",
-              "3 d",
+              "3,000,000 Gold",
+              "2 d 12 h",
               "13"
             ],
             [
               "13",
               "1,350",
               "150 DPS",
-              "5,100,000 Gold",
-              "3 d 12 h",
+              "4,400,000 Gold",
+              "3 d",
               "14"
             ],
             [
@@ -5918,15 +6241,15 @@
               "15",
               "1,550",
               "170 DPS",
-              "8,200,000 Gold",
-              "5 d",
+              "7,000,000 Gold",
+              "4 d 6 h",
               "16"
             ],
             [
               "16",
               "1,650",
               "180 DPS",
-              "15,000,000 Gold",
+              "13,500,000 Gold",
               "7 d",
               "17"
             ],
@@ -5934,9 +6257,17 @@
               "17",
               "1,750",
               "190 DPS",
-              "25,000,000 Gold",
-              "13 d",
+              "16,500,000 Gold",
+              "9 d",
               "18"
+            ],
+            [
+              "18",
+              "1,950",
+              "210 DPS",
+              "27,500,000 Gold",
+              "14 d",
+              "19"
             ]
           ]
         },
@@ -5994,6 +6325,10 @@
             [
               "TH18",
               "5"
+            ],
+            [
+              "TH19",
+              "5"
             ]
           ]
         }
@@ -6007,15 +6342,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "teslatower_lvl17_setup",
+        "export": "teslatower_lvl18_setup",
         "alternates": [
+          "teslatower_lvl17_setup",
           "teslatower_lvl16_setup",
           "teslatower_lvl15_setup",
           "teslatower_lvl14_setup",
           "teslatower_lvl13_setup",
           "teslatower_lvl12_setup",
-          "teslatower_lvl11_setup",
-          "teslatower_lvl10_setup"
+          "teslatower_lvl11_setup"
         ],
         "levels": [
           {
@@ -6027,20 +6362,20 @@
             "export": "teslatower_lvl4_setup"
           },
           {
-            "level": 7,
-            "export": "teslatower_lvl7_setup"
+            "level": 8,
+            "export": "teslatower_lvl8_setup"
           },
           {
             "level": 11,
             "export": "teslatower_lvl11_setup"
           },
           {
-            "level": 14,
-            "export": "teslatower_lvl14_setup"
+            "level": 15,
+            "export": "teslatower_lvl15_setup"
           },
           {
-            "level": 17,
-            "export": "teslatower_lvl17_setup"
+            "level": 18,
+            "export": "teslatower_lvl18_setup"
           }
         ]
       },
@@ -6147,32 +6482,32 @@
               "6",
               "3,000",
               "55 DPS",
-              "6,000,000 Gold",
-              "4 d",
+              "4,500,000 Gold",
+              "3 d 6 h",
               "12"
             ],
             [
               "7",
               "3,300",
               "65 DPS",
-              "8,000,000 Gold",
-              "5 d",
+              "5,500,000 Gold",
+              "3 d 12 h",
               "13"
             ],
             [
               "8",
               "3,700",
               "80 DPS",
-              "9,500,000 Gold",
-              "6 d",
+              "8,000,000 Gold",
+              "5 d",
               "14"
             ],
             [
               "9",
               "4,000",
               "100 DPS",
-              "10,000,000 Gold",
-              "6 d 12 h",
+              "8,500,000 Gold",
+              "5 d 12 h",
               "15"
             ],
             [
@@ -6187,16 +6522,16 @@
               "11",
               "4,800",
               "140 DPS",
-              "16,000,000 Gold",
-              "8 d",
+              "13,500,000 Gold",
+              "7 d 6 h",
               "17"
             ],
             [
               "12",
               "5,100",
               "155 DPS",
-              "26,500,000 Gold",
-              "13 d 12 h",
+              "20,000,000 Gold",
+              "10 d 12 h",
               "18"
             ]
           ]
@@ -6242,6 +6577,10 @@
             ],
             [
               "TH18",
+              "3"
+            ],
+            [
+              "TH19",
               "3"
             ]
           ]
@@ -6314,7 +6653,7 @@
       "blurb": "Research applies to every future attack, forever. Never leave it idle.",
       "summary": "The Laboratory upgrades your troops and spells permanently. Unlike a building upgrade, which improves one structure, research improves every copy of that troop in every attack you ever make, which makes an idle lab the most expensive idleness in the game.",
       "quick": {
-        "Levels": "16",
+        "Levels": "17",
         "Size": "3x3",
         "Category": "Army Building",
         "Unlocked at": "Town Hall 3",
@@ -6465,7 +6804,7 @@
               "15",
               "1,450",
               "—",
-              "18,000,000 Elixir",
+              "17,000,000 Elixir",
               "10 d",
               "17"
             ],
@@ -6473,9 +6812,17 @@
               "16",
               "1,500",
               "—",
-              "27,000,000 Elixir",
-              "16 d",
+              "25,000,000 Elixir",
+              "13 d 12 h",
               "18"
+            ],
+            [
+              "17",
+              "1,550",
+              "—",
+              "30,500,000 Elixir",
+              "15 d",
+              "19"
             ]
           ]
         },
@@ -6549,6 +6896,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -6562,15 +6913,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "laboratory_lvl16",
+        "export": "laboratory_lvl17",
         "alternates": [
+          "laboratory_lvl16",
           "laboratory_lvl15",
           "laboratory_lvl14",
           "laboratory_lvl13",
           "laboratory_lvl12",
           "laboratory_lvl11",
-          "laboratory_lvl10",
-          "laboratory_lvl9"
+          "laboratory_lvl10"
         ],
         "levels": [
           {
@@ -6586,16 +6937,16 @@
             "export": "laboratory_lvl7"
           },
           {
-            "level": 10,
-            "export": "laboratory_lvl10"
+            "level": 11,
+            "export": "laboratory_lvl11"
           },
           {
-            "level": 13,
-            "export": "laboratory_lvl13"
+            "level": 14,
+            "export": "laboratory_lvl14"
           },
           {
-            "level": 16,
-            "export": "laboratory_lvl16"
+            "level": 17,
+            "export": "laboratory_lvl17"
           }
         ]
       },
@@ -6694,8 +7045,8 @@
               "5",
               "5,959",
               "225 DPS",
-              "470,000 Dark Elixir",
-              "15 d",
+              "405,000 Dark Elixir",
+              "12 d",
               "18"
             ]
           ]
@@ -6721,6 +7072,10 @@
             ],
             [
               "TH18",
+              "1"
+            ],
+            [
+              "TH19",
               "1"
             ]
           ]
@@ -6908,7 +7263,7 @@
               "11",
               "1,300",
               "35 DPS",
-              "2,300,000 Gold",
+              "2,000,000 Gold",
               "1 d 6 h",
               "12"
             ],
@@ -6916,7 +7271,7 @@
               "12",
               "1,500",
               "38 DPS",
-              "2,400,000 Gold",
+              "2,200,000 Gold",
               "1 d 12 h",
               "12"
             ],
@@ -6932,8 +7287,8 @@
               "14",
               "1,950",
               "48 DPS",
-              "4,300,000 Gold",
-              "2 d 12 h",
+              "3,400,000 Gold",
+              "2 d 6 h",
               "14"
             ],
             [
@@ -6956,16 +7311,16 @@
               "17",
               "2,450",
               "66 DPS",
-              "13,000,000 Gold",
-              "5 d",
+              "8,500,000 Gold",
+              "4 d 6 h",
               "17"
             ],
             [
               "18",
               "2,550",
               "72 DPS",
-              "21,000,000 Gold",
-              "12 d 12 h",
+              "15,500,000 Gold",
+              "8 d 12 h",
               "18"
             ]
           ]
@@ -7040,6 +7395,10 @@
             [
               "TH18",
               "4"
+            ],
+            [
+              "TH19",
+              "4"
             ]
           ]
         }
@@ -7111,7 +7470,7 @@
       "blurb": "Shoots several things at once instead of one thing hard.",
       "summary": "The Multi-Archer Tower unlocks at Town Hall 16 and lists 60 damage per second across 10 tiles, hitting air and ground. That low figure is per target: the building's job is engaging several attackers simultaneously rather than deleting one.",
       "quick": {
-        "Levels": "4",
+        "Levels": "5",
         "Size": "3x3",
         "Category": "Defense",
         "Damage per second": "60",
@@ -7177,9 +7536,17 @@
               "4",
               "5,500",
               "73 DPS",
-              "27,000,000 Gold",
-              "14 d",
+              "23,000,000 Gold",
+              "11 d",
               "18"
+            ],
+            [
+              "5",
+              "5,900",
+              "82 DPS",
+              "29,000,000 Gold",
+              "14 d 12 h",
+              "19"
             ]
           ]
         },
@@ -7201,6 +7568,10 @@
             [
               "TH18",
               "3"
+            ],
+            [
+              "TH19",
+              "3"
             ]
           ]
         }
@@ -7214,8 +7585,9 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "merged_archer_tower_lvl4",
+        "export": "merged_archer_tower_lvl5",
         "alternates": [
+          "merged_archer_tower_lvl4",
           "merged_archer_tower_lvl3",
           "merged_archer_tower_lvl2",
           "merged_archer_tower_lvl1"
@@ -7236,6 +7608,10 @@
           {
             "level": 4,
             "export": "merged_archer_tower_lvl4"
+          },
+          {
+            "level": 5,
+            "export": "merged_archer_tower_lvl5"
           }
         ]
       },
@@ -7260,7 +7636,7 @@
       "blurb": "Long reach, high damage, both movement types. A genuine all-rounder.",
       "summary": "The Multi-Gear Tower unlocks at Town Hall 17 with 350 damage per second, 12 tiles of range and coverage of both air and ground. Very few defences are strong on all three axes at once, which makes this one awkward to plan around.",
       "quick": {
-        "Levels": "3",
+        "Levels": "4",
         "Size": "3x3",
         "Category": "Defense",
         "Damage per second": "350",
@@ -7322,9 +7698,17 @@
               "3",
               "4,350",
               "390 DPS",
-              "28,000,000 Gold",
-              "14 d",
+              "23,500,000 Gold",
+              "11 d",
               "18"
+            ],
+            [
+              "4",
+              "4,700",
+              "430 DPS",
+              "30,000,000 Gold",
+              "14 d 12 h",
+              "19"
             ]
           ]
         },
@@ -7342,6 +7726,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -7355,8 +7743,9 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "merged_cat_archer_lvl3",
+        "export": "merged_cat_archer_lvl4",
         "alternates": [
+          "merged_cat_archer_lvl3",
           "merged_cat_archer_lvl2",
           "merged_cat_archer_lvl1"
         ],
@@ -7372,6 +7761,10 @@
           {
             "level": 3,
             "export": "merged_cat_archer_lvl3"
+          },
+          {
+            "level": 4,
+            "export": "merged_cat_archer_lvl4"
           }
         ]
       },
@@ -7505,7 +7898,7 @@
               "11",
               "1,350",
               "—",
-              "16,500,000 Elixir",
+              "15,000,000 Elixir",
               "8 d",
               "17"
             ],
@@ -7513,8 +7906,8 @@
               "12",
               "1,400",
               "—",
-              "25,500,000 Elixir",
-              "13 d 12 h",
+              "23,000,000 Elixir",
+              "12 d 12 h",
               "18"
             ]
           ]
@@ -7545,6 +7938,10 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
@@ -7552,7 +7949,7 @@
       "related": [
         "buildings:spell-factory",
         "buildings:laboratory",
-        "buildings:workshop",
+        "buildings:squad-barracks",
         "mechanics:defence-mechanics"
       ],
       "priority": "0.6",
@@ -7650,16 +8047,16 @@
               "1",
               "5,800",
               "50 DPS",
-              "430,000 Dark Elixir",
-              "13 d 5 s",
+              "335,000 Dark Elixir",
+              "10 d",
               "18"
             ],
             [
               "2",
               "6,200",
               "60 DPS",
-              "460,000 Dark Elixir",
-              "14 d",
+              "365,000 Dark Elixir",
+              "11 d",
               "18"
             ]
           ]
@@ -7673,6 +8070,10 @@
           "rows": [
             [
               "TH18",
+              "1"
+            ],
+            [
+              "TH19",
               "1"
             ]
           ]
@@ -7714,7 +8115,7 @@
       "blurb": "A cannon whose shot carries on to a second target.",
       "summary": "The Ricochet Cannon unlocks at Town Hall 16 and hits ground only, for 360 damage per second at 9 tiles. The name describes the mechanic: its fire continues past the first target, which is why its effective output against a group is higher than the listed figure suggests.",
       "quick": {
-        "Levels": "4",
+        "Levels": "5",
         "Size": "3x3",
         "Category": "Defense",
         "Damage per second": "360",
@@ -7780,9 +8181,17 @@
               "4",
               "6,100",
               "412 DPS",
-              "26,500,000 Gold",
-              "13 d 12 h",
+              "22,000,000 Gold",
+              "10 d",
               "18"
+            ],
+            [
+              "5",
+              "6,500",
+              "440 DPS",
+              "28,000,000 Gold",
+              "14 d",
+              "19"
             ]
           ]
         },
@@ -7804,6 +8213,10 @@
             [
               "TH18",
               "3"
+            ],
+            [
+              "TH19",
+              "3"
             ]
           ]
         }
@@ -7817,8 +8230,9 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "merged_cannon_lvl4",
+        "export": "merged_cannon_lvl5",
         "alternates": [
+          "merged_cannon_lvl4",
           "merged_cannon_lvl3",
           "merged_cannon_lvl2",
           "merged_cannon_lvl1"
@@ -7839,6 +8253,10 @@
           {
             "level": 4,
             "export": "merged_cannon_lvl4"
+          },
+          {
+            "level": 5,
+            "export": "merged_cannon_lvl5"
           }
         ]
       },
@@ -7945,7 +8363,7 @@
               "6",
               "5,600",
               "185 DPS",
-              "16,500,000 Gold",
+              "15,500,000 Gold",
               "9 d",
               "17"
             ],
@@ -7953,8 +8371,8 @@
               "7",
               "5,800",
               "190 DPS",
-              "26,500,000 Gold",
-              "15 d",
+              "19,500,000 Gold",
+              "10 d 12 h",
               "18"
             ]
           ]
@@ -7988,6 +8406,10 @@
             ],
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -8056,10 +8478,10 @@
       "slug": "spell-factory",
       "name": "Spell Factory",
       "description": "Spell Factory stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
-      "blurb": "9 levels, from TH5",
-      "summary": "The Spell Factory is a Home Village building with 9 levels, first available at Town Hall 5.",
+      "blurb": "10 levels, from TH5",
+      "summary": "The Spell Factory is a Home Village building with 10 levels, first available at Town Hall 5.",
       "quick": {
-        "Levels": "9",
+        "Levels": "10",
         "Size": "3x3",
         "Category": "Army Building",
         "Unlocked at": "Town Hall 5",
@@ -8152,9 +8574,17 @@
               "9",
               "1,150",
               "—",
-              "24,000,000 Elixir",
+              "16,000,000 Elixir",
               "9 d",
               "16"
+            ],
+            [
+              "10",
+              "1,220",
+              "—",
+              "18,500,000 Elixir",
+              "10 d 12 h",
+              "17"
             ]
           ]
         },
@@ -8220,28 +8650,32 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
       ],
       "related": [
-        "buildings:workshop",
+        "buildings:squad-barracks",
         "buildings:pet-house",
-        "buildings:army-camp",
+        "buildings:workshop",
         "mechanics:defence-mechanics"
       ],
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "spell_factory_lvl9",
+        "export": "spell_factory_lvl10",
         "alternates": [
+          "spell_factory_lvl9",
           "spell_factory_lvl8",
           "spell_factory_lvl7",
           "spell_factory_lvl6",
           "spell_factory_lvl5",
           "spell_factory_lvl4",
-          "spell_factory_lvl3",
-          "spell_factory_lvl2"
+          "spell_factory_lvl3"
         ],
         "levels": [
           {
@@ -8253,20 +8687,20 @@
             "export": "spell_factory_lvl3"
           },
           {
-            "level": 4,
-            "export": "spell_factory_lvl4"
+            "level": 5,
+            "export": "spell_factory_lvl5"
           },
           {
             "level": 6,
             "export": "spell_factory_lvl6"
           },
           {
-            "level": 7,
-            "export": "spell_factory_lvl7"
+            "level": 8,
+            "export": "spell_factory_lvl8"
           },
           {
-            "level": 9,
-            "export": "spell_factory_lvl9"
+            "level": 10,
+            "export": "spell_factory_lvl10"
           }
         ]
       },
@@ -8331,7 +8765,7 @@
               "2,800",
               "—",
               "11,000,000 Gold",
-              "8 d",
+              "7 d 12 h",
               "15"
             ],
             [
@@ -8339,14 +8773,14 @@
               "3,100",
               "—",
               "12,000,000 Gold",
-              "8 d 12 h",
+              "8 d",
               "15"
             ],
             [
               "4",
               "3,200",
               "—",
-              "27,000,000 Gold",
+              "17,000,000 Gold",
               "10 d",
               "17"
             ]
@@ -8373,6 +8807,10 @@
             ],
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -8427,6 +8865,323 @@
       "has_prose": true
     },
     {
+      "slug": "spiky-tower",
+      "name": "Spiky Tower",
+      "description": "Spiky Tower stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
+      "blurb": "2 levels, from TH19",
+      "summary": "The Spiky Tower is a Home Village building with 2 levels, first available at Town Hall 19.",
+      "quick": {
+        "Levels": "2",
+        "Size": "3x3",
+        "Category": "Defense",
+        "Unlocked at": "Town Hall 19",
+        "Most you can place": "2"
+      },
+      "tags": [
+        {
+          "label": "Defense",
+          "kind": ""
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Spiky Tower stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS or effect",
+            "Build cost",
+            "Build time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "5,959",
+              "—",
+              "500,000 Dark Elixir",
+              "15 d",
+              "19"
+            ],
+            [
+              "2",
+              "6,363",
+              "—",
+              "510,000 Dark Elixir",
+              "15 d 12 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "How many Spiky Towers you may place at each Town Hall",
+          "columns": [
+            "Town Hall",
+            "Available"
+          ],
+          "rows": [
+            [
+              "TH19",
+              "2"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "buildings:super-wizard-tower",
+        "buildings:spell-tower",
+        "buildings:wizard-tower",
+        "mechanics:defence-mechanics"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "buildings",
+        "export": "log_spinner_lvl2_home",
+        "alternates": [
+          "log_spinner_lvl1_home"
+        ],
+        "levels": []
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "squad-barracks",
+      "name": "Squad Barracks",
+      "description": "Squad Barracks stats for every level in Clash of Clans: build cost, build time, hitpoints and the Town Hall each level needs.",
+      "blurb": "12 levels, from TH8",
+      "summary": "The Squad Barracks is a Home Village building with 12 levels, first available at Town Hall 8.",
+      "quick": {
+        "Levels": "12",
+        "Size": "3x3",
+        "Category": "Army Building",
+        "Unlocked at": "Town Hall 8",
+        "Most you can place": "1"
+      },
+      "tags": [
+        {
+          "label": "Army Building",
+          "kind": ""
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Squad Barracks stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS or effect",
+            "Build cost",
+            "Build time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "500",
+              "—",
+              "1,700,000 Elixir",
+              "2 d",
+              "8"
+            ],
+            [
+              "2",
+              "560",
+              "—",
+              "3,000,000 Elixir",
+              "3 d",
+              "9"
+            ],
+            [
+              "3",
+              "620",
+              "—",
+              "3,800,000 Elixir",
+              "5 d",
+              "10"
+            ],
+            [
+              "4",
+              "680",
+              "—",
+              "6,000,000 Elixir",
+              "6 d",
+              "11"
+            ],
+            [
+              "5",
+              "740",
+              "—",
+              "7,500,000 Elixir",
+              "7 d",
+              "12"
+            ],
+            [
+              "6",
+              "800",
+              "—",
+              "10,000,000 Elixir",
+              "7 d 12 h",
+              "13"
+            ],
+            [
+              "7",
+              "860",
+              "—",
+              "12,500,000 Elixir",
+              "8 d",
+              "14"
+            ],
+            [
+              "8",
+              "920",
+              "—",
+              "15,000,000 Elixir",
+              "9 d 12 h",
+              "15"
+            ],
+            [
+              "9",
+              "980",
+              "—",
+              "16,000,000 Elixir",
+              "10 d",
+              "16"
+            ],
+            [
+              "10",
+              "1,040",
+              "—",
+              "20,000,000 Elixir",
+              "11 d",
+              "17"
+            ],
+            [
+              "11",
+              "1,100",
+              "—",
+              "26,000,000 Elixir",
+              "13 d 12 h",
+              "18"
+            ],
+            [
+              "12",
+              "1,160",
+              "—",
+              "32,000,000 Elixir",
+              "16 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "How many Squad Barrackss you may place at each Town Hall",
+          "columns": [
+            "Town Hall",
+            "Available"
+          ],
+          "rows": [
+            [
+              "TH8",
+              "1"
+            ],
+            [
+              "TH9",
+              "1"
+            ],
+            [
+              "TH10",
+              "1"
+            ],
+            [
+              "TH11",
+              "1"
+            ],
+            [
+              "TH12",
+              "1"
+            ],
+            [
+              "TH13",
+              "1"
+            ],
+            [
+              "TH14",
+              "1"
+            ],
+            [
+              "TH15",
+              "1"
+            ],
+            [
+              "TH16",
+              "1"
+            ],
+            [
+              "TH17",
+              "1"
+            ],
+            [
+              "TH18",
+              "1"
+            ],
+            [
+              "TH19",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "buildings:workshop",
+        "buildings:spell-factory",
+        "buildings:army-camp",
+        "mechanics:defence-mechanics"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "buildings",
+        "export": "squad_barracks_lvl12",
+        "alternates": [
+          "squad_barracks_lvl11",
+          "squad_barracks_lvl10",
+          "squad_barracks_lvl9",
+          "squad_barracks_lvl8",
+          "squad_barracks_lvl7",
+          "squad_barracks_lvl6",
+          "squad_barracks_lvl5"
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "export": "squad_barracks_lvl1"
+          },
+          {
+            "level": 3,
+            "export": "squad_barracks_lvl3"
+          },
+          {
+            "level": 5,
+            "export": "squad_barracks_lvl5"
+          },
+          {
+            "level": 8,
+            "export": "squad_barracks_lvl8"
+          },
+          {
+            "level": 10,
+            "export": "squad_barracks_lvl10"
+          },
+          {
+            "level": 12,
+            "export": "squad_barracks_lvl12"
+          }
+        ]
+      },
+      "has_prose": false
+    },
+    {
       "slug": "super-wizard-tower",
       "name": "Super Wizard Tower",
       "description": "The Super Wizard Tower in Clash of Clans: a Town Hall 18 defence built by merging two Wizard Towers, with short range and heavy damage.",
@@ -8479,16 +9234,16 @@
               "1",
               "6,000",
               "290 DPS",
-              "29,000,000 Gold",
-              "13 d",
+              "24,000,000 Gold",
+              "10 d",
               "18"
             ],
             [
               "2",
               "6,300",
               "320 DPS",
-              "30,000,000 Gold",
-              "14 d",
+              "25,500,000 Gold",
+              "11 d",
               "18"
             ]
           ]
@@ -8502,6 +9257,10 @@
           "rows": [
             [
               "TH18",
+              "2"
+            ],
+            [
+              "TH19",
               "2"
             ]
           ]
@@ -8600,11 +9359,11 @@
       "blurb": "Not a barrier. A delay, and the best loot sink in the game.",
       "summary": "Walls do not stop troops. They force ground units to take a longer route, which they spend under fire. They also consume unlimited resources instantly with no builder and no timer, which makes them the ideal place to put loot you cannot otherwise spend.",
       "quick": {
-        "Levels": "19",
+        "Levels": "20",
         "Size": "1x1",
         "Category": "Wall",
         "Unlocked at": "Town Hall 2",
-        "Most you can place": "325",
+        "Most you can place": "350",
         "Role": "Barrier, redirects ground troops"
       },
       "tags": [
@@ -8775,7 +9534,7 @@
               "18",
               "13,000",
               "—",
-              "7,000,000 Gold",
+              "6,000,000 Gold",
               "Instant",
               "17"
             ],
@@ -8783,9 +9542,17 @@
               "19",
               "14,000",
               "—",
-              "10,000,000 Gold",
+              "8,000,000 Gold",
               "Instant",
               "18"
+            ],
+            [
+              "20",
+              "15,000",
+              "—",
+              "10,000,000 Gold",
+              "Instant",
+              "19"
             ]
           ]
         },
@@ -8863,6 +9630,10 @@
             [
               "TH18",
               "325"
+            ],
+            [
+              "TH19",
+              "350"
             ]
           ]
         }
@@ -8876,15 +9647,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "defense_wall_lvl19",
+        "export": "defense_wall_lvl20",
         "alternates": [
+          "defense_wall_lvl19",
           "defense_wall_lvl18",
           "defense_wall_lvl17",
           "defense_wall_lvl16",
           "defense_wall_lvl15",
           "defense_wall_lvl14",
-          "defense_wall_lvl13",
-          "defense_wall_lvl12"
+          "defense_wall_lvl13"
         ],
         "levels": [
           {
@@ -8896,20 +9667,20 @@
             "export": "defense_wall_lvl5"
           },
           {
-            "level": 8,
-            "export": "defense_wall_lvl8"
+            "level": 9,
+            "export": "defense_wall_lvl9"
           },
           {
             "level": 12,
             "export": "defense_wall_lvl12"
           },
           {
-            "level": 15,
-            "export": "defense_wall_lvl15"
+            "level": 16,
+            "export": "defense_wall_lvl16"
           },
           {
-            "level": 19,
-            "export": "defense_wall_lvl19"
+            "level": 20,
+            "export": "defense_wall_lvl20"
           }
         ]
       },
@@ -9056,7 +9827,7 @@
               "11",
               "2,120",
               "70 DPS",
-              "2,500,000 Gold",
+              "2,100,000 Gold",
               "1 d 12 h",
               "12"
             ],
@@ -9072,7 +9843,7 @@
               "13",
               "2,500",
               "84 DPS",
-              "3,000,000 Gold",
+              "2,800,000 Gold",
               "2 d",
               "13"
             ],
@@ -9080,8 +9851,8 @@
               "14",
               "2,800",
               "90 DPS",
-              "4,500,000 Gold",
-              "3 d",
+              "3,800,000 Gold",
+              "2 d 12 h",
               "14"
             ],
             [
@@ -9104,8 +9875,8 @@
               "17",
               "3,300",
               "110 DPS",
-              "14,000,000 Gold",
-              "5 d 12 h",
+              "12,000,000 Gold",
+              "5 d",
               "17"
             ]
           ]
@@ -9171,6 +9942,10 @@
             ],
             [
               "TH18",
+              "6"
+            ],
+            [
+              "TH19",
               "6"
             ]
           ]
@@ -9280,48 +10055,48 @@
               "2",
               "1,100",
               "—",
-              "3,700,000 Elixir",
-              "3 d",
+              "3,100,000 Elixir",
+              "2 d 12 h",
               "12"
             ],
             [
               "3",
               "1,200",
               "—",
-              "5,000,000 Elixir",
-              "3 d 12 h",
+              "3,600,000 Elixir",
+              "2 d 18 h",
               "12"
             ],
             [
               "4",
               "1,300",
               "—",
-              "8,700,000 Elixir",
-              "4 d",
+              "6,500,000 Elixir",
+              "3 d",
               "13"
             ],
             [
               "5",
               "1,400",
               "—",
-              "9,000,000 Elixir",
-              "5 d",
+              "8,000,000 Elixir",
+              "4 d 12 h",
               "13"
             ],
             [
               "6",
               "1,500",
               "—",
-              "10,000,000 Elixir",
-              "5 d 12 h",
+              "8,500,000 Elixir",
+              "4 d 18 h",
               "14"
             ],
             [
               "7",
               "1,600",
               "—",
-              "11,000,000 Elixir",
-              "6 d",
+              "9,500,000 Elixir",
+              "5 d",
               "15"
             ],
             [
@@ -9336,8 +10111,8 @@
               "9",
               "1,800",
               "—",
-              "26,000,000 Elixir",
-              "13 d 12 h",
+              "18,500,000 Elixir",
+              "10 d 12 h",
               "17"
             ]
           ]
@@ -9376,13 +10151,17 @@
             [
               "TH18",
               "1"
+            ],
+            [
+              "TH19",
+              "1"
             ]
           ]
         }
       ],
       "related": [
         "buildings:army-camp",
-        "buildings:spell-factory",
+        "buildings:squad-barracks",
         "buildings:barracks",
         "mechanics:defence-mechanics"
       ],
@@ -9435,7 +10214,7 @@
       "blurb": "Long range, rapid fire, and a targeting mode you have to choose.",
       "summary": "The X-Bow fires quickly at long range and can be set to target ground only or both ground and air, with different range depending on the mode. It covers a large area, which makes its placement unusually consequential.",
       "quick": {
-        "Levels": "13",
+        "Levels": "14",
         "Size": "3x3",
         "Category": "Defense",
         "Damage per second": "60",
@@ -9517,65 +10296,73 @@
               "6",
               "3,400",
               "110 DPS",
-              "5,000,000 Gold",
-              "3 d 12 h",
+              "4,300,000 Gold",
+              "3 d 6 h",
               "12"
             ],
             [
               "7",
               "3,700",
               "130 DPS",
-              "6,000,000 Gold",
-              "4 d",
+              "4,600,000 Gold",
+              "3 d 12 h",
               "13"
             ],
             [
               "8",
               "4,000",
               "155 DPS",
-              "7,000,000 Gold",
-              "4 d 12 h",
+              "5,500,000 Gold",
+              "3 d 18 h",
               "13"
             ],
             [
               "9",
               "4,200",
               "185 DPS",
-              "9,000,000 Gold",
-              "5 d",
+              "7,000,000 Gold",
+              "4 d",
               "14"
             ],
             [
               "10",
               "4,400",
               "205 DPS",
-              "9,500,000 Gold",
-              "5 d 12 h",
+              "8,000,000 Gold",
+              "4 d 12 h",
               "15"
             ],
             [
               "11",
               "4,600",
               "225 DPS",
-              "10,000,000 Gold",
-              "6 d",
+              "8,500,000 Gold",
+              "5 d",
               "16"
             ],
             [
               "12",
               "4,800",
               "235 DPS",
-              "16,000,000 Gold",
-              "8 d",
+              "13,000,000 Gold",
+              "7 d",
               "17"
             ],
             [
               "13",
               "5,000",
               "245 DPS",
-              "26,000,000 Gold",
-              "13 d 12 h",
+              "18,500,000 Gold",
+              "10 d",
               "18"
+            ],
+            [
+              "14",
+              "5,450",
+              "270 DPS",
+              "28,000,000 Gold",
+              "14 d",
+              "19"
             ]
           ]
         },
@@ -9625,6 +10412,10 @@
             [
               "TH18",
               "4"
+            ],
+            [
+              "TH19",
+              "4"
             ]
           ]
         }
@@ -9638,15 +10429,15 @@
       "priority": "0.6",
       "art": {
         "sheet": "buildings",
-        "export": "rapidfire_turret_lvl13",
+        "export": "rapidfire_turret_lvl14",
         "alternates": [
+          "rapidfire_turret_lvl13",
           "rapidfire_turret_lvl12",
           "rapidfire_turret_lvl11",
           "rapidfire_turret_lvl10",
           "rapidfire_turret_lvl9",
           "rapidfire_turret_lvl8",
-          "rapidfire_turret_lvl7",
-          "rapidfire_turret_lvl6"
+          "rapidfire_turret_lvl7"
         ],
         "levels": [
           {
@@ -9654,24 +10445,24 @@
             "export": "rapidfire_turret_lvl1"
           },
           {
-            "level": 3,
-            "export": "rapidfire_turret_lvl3"
+            "level": 4,
+            "export": "rapidfire_turret_lvl4"
           },
           {
             "level": 6,
             "export": "rapidfire_turret_lvl6"
           },
           {
-            "level": 8,
-            "export": "rapidfire_turret_lvl8"
+            "level": 9,
+            "export": "rapidfire_turret_lvl9"
           },
           {
             "level": 11,
             "export": "rapidfire_turret_lvl11"
           },
           {
-            "level": 13,
-            "export": "rapidfire_turret_lvl13"
+            "level": 14,
+            "export": "rapidfire_turret_lvl14"
           }
         ]
       },

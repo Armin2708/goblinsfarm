@@ -288,6 +288,14 @@
               "5%",
               "10,100",
               "1,700"
+            ],
+            [
+              "TH19",
+              "14%",
+              "1,820,000",
+              "5%",
+              "10,400",
+              "1,800"
             ]
           ]
         }
@@ -317,13 +325,13 @@
       "priority": "0.8",
       "source": {
         "name": "Supercell game files (official asset CDN)",
-        "url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/",
-        "snapshot_date": "18.600.3",
-        "game_version": "18.600.3",
-        "fingerprint": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
-        "fetched": "2026-09-16",
+        "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+        "snapshot_date": "19.32.5",
+        "game_version": "19.32.5",
+        "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+        "fetched": "2026-11-27",
         "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
-        "caption": "Read from Clash of Clans game files, version 18.600.3, verify in-game before committing an upgrade"
+        "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
       }
     },
     {

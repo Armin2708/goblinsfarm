@@ -7,13 +7,13 @@ The wiki and tutorial sections are reference material about the game itself and 
 ## Clash of Clans wiki
 - [Wiki index](https://goblinsfarm.com/wiki/)
 - [Troops (58 pages)](https://goblinsfarm.com/wiki/troops/)
-- [Spells (18 pages)](https://goblinsfarm.com/wiki/spells/)
+- [Spells (19 pages)](https://goblinsfarm.com/wiki/spells/)
 - [Heroes (6 pages)](https://goblinsfarm.com/wiki/heroes/)
-- [Equipment (43 pages)](https://goblinsfarm.com/wiki/equipment/)
+- [Equipment (45 pages)](https://goblinsfarm.com/wiki/equipment/)
 - [Pets (12 pages)](https://goblinsfarm.com/wiki/pets/)
-- [Buildings (41 pages)](https://goblinsfarm.com/wiki/buildings/)
+- [Buildings (45 pages)](https://goblinsfarm.com/wiki/buildings/)
 - [Traps (8 pages)](https://goblinsfarm.com/wiki/traps/)
-- [Town Halls (18 pages)](https://goblinsfarm.com/wiki/town-hall/)
+- [Town Halls (19 pages)](https://goblinsfarm.com/wiki/town-hall/)
 - [Mechanics (23 pages)](https://goblinsfarm.com/wiki/mechanics/)
 - [Builder Base Troops (12 pages)](https://goblinsfarm.com/wiki/builder-base/troops/)
 - [Builder Base Buildings (31 pages)](https://goblinsfarm.com/wiki/builder-base/buildings/)
@@ -70,6 +70,7 @@ The wiki and tutorial sections are reference material about the game itself and 
 ## Patch notes
 - [What each client build changed in the game files](https://goblinsfarm.com/patch-notes/)
 - [RSS feed](https://goblinsfarm.com/patch-notes/feed.xml)
+- [What changed in the game files: build 19.32.5](https://goblinsfarm.com/patch-notes/game-files-19-32-5.html)
 - [What changed in the game files: build 18.600.3](https://goblinsfarm.com/patch-notes/game-files-18-600-3.html)
 
 ## Dev notes

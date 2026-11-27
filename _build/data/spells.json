@@ -1,20 +1,20 @@
 {
   "source": {
     "name": "Supercell game files (official asset CDN)",
-    "url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/",
-    "snapshot_date": "18.600.3",
-    "game_version": "18.600.3",
-    "fingerprint": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
-    "fetched": "2026-09-16",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
     "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
-    "caption": "Read from Clash of Clans game files, version 18.600.3, verify in-game before committing an upgrade"
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
   },
   "hub": {
     "nav_label": "Spells",
     "h1": "Clash of Clans Spells",
     "head_title": "Clash of Clans Spells, Every Level and Cost",
     "description": "Every Home Village spell in Clash of Clans with per-level research cost, research time and Town Hall requirement.",
-    "summary": "Every Home Village spell, 18 in total, with the full level table for each one, read from the game files.",
+    "summary": "Every Home Village spell, 19 in total, with the full level table for each one, read from the game files.",
     "groups": [
       {
         "h": "Dark Elixir Spells",
@@ -39,6 +39,7 @@
           "Clone Spell",
           "Freeze Spell",
           "Healing Spell",
+          "Heroic Spell",
           "Invisibility Spell",
           "Jump Spell",
           "Lightning Spell",
@@ -91,7 +92,7 @@
             [
               "2",
               "150,000 Dark Elixir",
-              "9 d 8 h",
+              "9 d",
               "16"
             ],
             [
@@ -102,8 +103,8 @@
             ],
             [
               "4",
-              "400,000 Dark Elixir",
-              "15 d",
+              "350,000 Dark Elixir",
+              "13 d",
               "18"
             ]
           ]
@@ -129,7 +130,7 @@
       "blurb": "A swarm of flying attackers from a cheap dark spell.",
       "summary": "The Bat Spell spawns a swarm of bats that attack buildings. They deal real damage in numbers and die to any air splash instantly, which makes them a burst tool for a base whose anti-air is already dealt with.",
       "quick": {
-        "Levels": "8",
+        "Levels": "9",
         "Housing space": "1",
         "Radius": "2.25 tiles",
         "Role": "Dark spell, summon"
@@ -198,15 +199,21 @@
             ],
             [
               "7",
-              "220,000 Dark Elixir",
-              "8 d 12 h",
+              "190,000 Dark Elixir",
+              "7 d 6 h",
               "17"
             ],
             [
               "8",
-              "300,000 Dark Elixir",
-              "13 d",
+              "245,000 Dark Elixir",
+              "9 d 6 h",
               "18"
+            ],
+            [
+              "9",
+              "415,000 Dark Elixir",
+              "13 d",
+              "19"
             ]
           ]
         }
@@ -312,8 +319,8 @@
             ],
             [
               "7",
-              "8,000,000 Elixir",
-              "5 d",
+              "7,000,000 Elixir",
+              "4 d 12 h",
               "14"
             ],
             [
@@ -324,8 +331,8 @@
             ],
             [
               "9",
-              "26,000,000 Elixir",
-              "13 d 12 h",
+              "21,000,000 Elixir",
+              "11 d 6 h",
               "18"
             ]
           ]
@@ -426,20 +433,20 @@
             ],
             [
               "6",
-              "120,000 Dark Elixir",
-              "8 d",
+              "110,000 Dark Elixir",
+              "7 d",
               "14"
             ],
             [
               "7",
               "200,000 Dark Elixir",
-              "9 d",
+              "8 d 12 h",
               "16"
             ],
             [
               "8",
-              "330,000 Dark Elixir",
-              "13 d 12 h",
+              "305,000 Dark Elixir",
+              "12 d",
               "18"
             ]
           ]
@@ -556,8 +563,8 @@
             ],
             [
               "8",
-              "28,000,000 Elixir",
-              "15 d 12 h",
+              "21,500,000 Elixir",
+              "11 d 18 h",
               "18"
             ]
           ]
@@ -595,7 +602,7 @@
       "blurb": "Rage's cheaper cousin: speed without the damage boost.",
       "summary": "Haste increases movement speed for troops in its radius but does not increase damage. It costs far less spell housing than Rage, which makes it the efficient choice whenever the problem is the clock rather than the damage.",
       "quick": {
-        "Levels": "7",
+        "Levels": "8",
         "Housing space": "1",
         "Radius": "4 tiles",
         "Role": "Dark spell, mobility"
@@ -658,15 +665,21 @@
             ],
             [
               "6",
-              "200,000 Dark Elixir",
-              "9 d",
+              "165,000 Dark Elixir",
+              "7 d 12 h",
               "17"
             ],
             [
               "7",
-              "320,000 Dark Elixir",
-              "12 d 12 h",
+              "255,000 Dark Elixir",
+              "9 d 6 h",
               "18"
+            ],
+            [
+              "8",
+              "415,000 Dark Elixir",
+              "13 d",
+              "19"
             ]
           ]
         }
@@ -703,7 +716,7 @@
       "blurb": "Keeps a ground push alive through the part of the base that kills it.",
       "summary": "Healing restores hitpoints to friendly troops standing in its circle, over time rather than instantly. It is the difference between a push that reaches the core and one that dies at the second compartment.",
       "quick": {
-        "Levels": "12",
+        "Levels": "13",
         "Housing space": "2",
         "Radius": "5 tiles",
         "Role": "Elixir spell, sustain"
@@ -788,8 +801,8 @@
             ],
             [
               "9",
-              "11,000,000 Elixir",
-              "6 d 12 h",
+              "10,500,000 Elixir",
+              "5 d 18 h",
               "15"
             ],
             [
@@ -800,15 +813,21 @@
             ],
             [
               "11",
-              "19,000,000 Elixir",
-              "10 d 12 h",
+              "16,000,000 Elixir",
+              "8 d 18 h",
               "17"
             ],
             [
               "12",
-              "29,000,000 Elixir",
-              "15 d",
+              "19,500,000 Elixir",
+              "10 d 12 h",
               "18"
+            ],
+            [
+              "13",
+              "29,500,000 Elixir",
+              "14 d 12 h",
+              "19"
             ]
           ]
         }
@@ -837,6 +856,74 @@
         }
       ],
       "has_prose": true
+    },
+    {
+      "slug": "heroic-spell",
+      "name": "Heroic Spell",
+      "description": "Heroic Spell stats for every level in Clash of Clans: research cost, research time and the Town Hall each level needs.",
+      "blurb": "4 levels",
+      "summary": "The Heroic Spell is a Home Village spell with 4 levels.",
+      "quick": {
+        "Levels": "4",
+        "Housing space": "2",
+        "Radius": "5 tiles"
+      },
+      "tags": [
+        {
+          "label": "Elixir",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Heroic Spell stats by level",
+          "columns": [
+            "Level",
+            "Research cost",
+            "Research time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "17"
+            ],
+            [
+              "2",
+              "21,000,000 Elixir",
+              "13 d",
+              "17"
+            ],
+            [
+              "3",
+              "25,500,000 Elixir",
+              "14 d",
+              "18"
+            ],
+            [
+              "4",
+              "32,000,000 Elixir",
+              "15 d 12 h",
+              "19"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "spells:invisibility-spell",
+        "spells:healing-spell",
+        "spells:jump-spell",
+        "mechanics:spell-mechanics"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "ui",
+        "export": "icon_spell_heroic"
+      },
+      "has_prose": false
     },
     {
       "slug": "ice-block-spell",
@@ -884,32 +971,32 @@
             ],
             [
               "2",
-              "140,000 Dark Elixir",
-              "10 d",
+              "120,000 Dark Elixir",
+              "7 d",
               "14"
             ],
             [
               "3",
               "200,000 Dark Elixir",
-              "11 d",
+              "9 d 18 h",
               "15"
             ],
             [
               "4",
-              "280,000 Dark Elixir",
-              "12 d",
+              "230,000 Dark Elixir",
+              "10 d",
               "16"
             ],
             [
               "5",
-              "320,000 Dark Elixir",
-              "14 d",
+              "250,000 Dark Elixir",
+              "10 d 12 h",
               "17"
             ],
             [
               "6",
-              "380,000 Dark Elixir",
-              "16 d",
+              "290,000 Dark Elixir",
+              "11 d",
               "18"
             ]
           ]
@@ -1094,8 +1181,8 @@
             ],
             [
               "5",
-              "8,000,000 Elixir",
-              "5 d",
+              "7,500,000 Elixir",
+              "4 d 12 h",
               "15"
             ]
           ]
@@ -1133,7 +1220,7 @@
       "blurb": "Direct damage in a small circle, usually spent removing one defence.",
       "summary": "Lightning deals damage to whatever is in a small radius. Unlike every other spell it does not help your troops, it simply destroys something itself, which makes it the tool for removing one specific building before the attack begins.",
       "quick": {
-        "Levels": "13",
+        "Levels": "14",
         "Housing space": "1",
         "Radius": "2 tiles",
         "Role": "Elixir spell, direct damage"
@@ -1224,8 +1311,8 @@
             ],
             [
               "10",
-              "10,000,000 Elixir",
-              "6 d",
+              "9,000,000 Elixir",
+              "5 d 12 h",
               "15"
             ],
             [
@@ -1236,15 +1323,21 @@
             ],
             [
               "12",
-              "18,500,000 Elixir",
-              "10 d",
+              "17,000,000 Elixir",
+              "9 d 6 h",
               "17"
             ],
             [
               "13",
-              "27,000,000 Elixir",
-              "14 d",
+              "20,000,000 Elixir",
+              "11 d",
               "18"
+            ],
+            [
+              "14",
+              "31,000,000 Elixir",
+              "15 d",
+              "19"
             ]
           ]
         }
@@ -1326,20 +1419,20 @@
             ],
             [
               "3",
-              "125,000 Dark Elixir",
-              "8 d 12 h",
+              "110,000 Dark Elixir",
+              "7 d",
               "14"
             ],
             [
               "4",
               "175,000 Dark Elixir",
-              "10 d",
+              "9 d",
               "16"
             ],
             [
               "5",
-              "360,000 Dark Elixir",
-              "16 d",
+              "295,000 Dark Elixir",
+              "11 d 6 h",
               "18"
             ]
           ]
@@ -1377,7 +1470,7 @@
       "blurb": "The standard answer to defending Clan Castle troops.",
       "summary": "Poison damages and slows enemy troops in its area, ramping up the longer they stay in it. It does nothing to buildings, which makes it a pure answer to the one thing on a base that chases you: the defending Clan Castle.",
       "quick": {
-        "Levels": "12",
+        "Levels": "13",
         "Housing space": "1",
         "Radius": "4 tiles",
         "Role": "Dark spell, anti-troop"
@@ -1457,7 +1550,7 @@
             [
               "8",
               "100,000 Dark Elixir",
-              "6 d 12 h",
+              "5 d 18 h",
               "14"
             ],
             [
@@ -1469,20 +1562,26 @@
             [
               "10",
               "175,000 Dark Elixir",
-              "8 d",
+              "7 d 6 h",
               "16"
             ],
             [
               "11",
-              "230,000 Dark Elixir",
-              "9 d 16 h",
+              "200,000 Dark Elixir",
+              "8 d",
               "17"
             ],
             [
               "12",
-              "350,000 Dark Elixir",
-              "14 d 12 h",
+              "280,000 Dark Elixir",
+              "10 d",
               "18"
+            ],
+            [
+              "13",
+              "425,000 Dark Elixir",
+              "13 d 12 h",
+              "19"
             ]
           ]
         }
@@ -1592,8 +1691,8 @@
             ],
             [
               "7",
-              "26,000,000 Elixir",
-              "14 d",
+              "24,000,000 Elixir",
+              "12 d 18 h",
               "18"
             ]
           ]
@@ -1677,31 +1776,31 @@
             [
               "3",
               "8,000,000 Elixir",
-              "7 d 12 h",
+              "7 d 6 h",
               "14"
             ],
             [
               "4",
               "9,000,000 Elixir",
-              "8 d",
+              "7 d 12 h",
               "15"
             ],
             [
               "5",
               "13,000,000 Elixir",
-              "9 d",
+              "8 d",
               "16"
             ],
             [
               "6",
-              "19,000,000 Elixir",
-              "11 d",
+              "17,000,000 Elixir",
+              "9 d 6 h",
               "17"
             ],
             [
               "7",
-              "29,000,000 Elixir",
-              "16 d",
+              "19,500,000 Elixir",
+              "11 d",
               "18"
             ]
           ]
@@ -1784,20 +1883,20 @@
             ],
             [
               "3",
-              "19,000,000 Elixir",
-              "8 d",
+              "18,500,000 Elixir",
+              "7 d 12 h",
               "16"
             ],
             [
               "4",
-              "20,000,000 Elixir",
-              "11 d 12 h",
+              "19,000,000 Elixir",
+              "10 d 12 h",
               "17"
             ],
             [
               "5",
-              "29,500,000 Elixir",
-              "16 d",
+              "24,000,000 Elixir",
+              "12 d 18 h",
               "18"
             ]
           ]
@@ -1910,8 +2009,8 @@
             ],
             [
               "8",
-              "135,000 Dark Elixir",
-              "6 d",
+              "120,000 Dark Elixir",
+              "5 d 6 h",
               "15"
             ]
           ]
@@ -1949,7 +2048,7 @@
       "blurb": "One housing space, five tile radius, four levels.",
       "summary": "The Totem Spell occupies one spell housing space with a five tile radius across four levels. Like the other single-slot spells it is built to solve a specific problem cheaply rather than to improve an entire attack.",
       "quick": {
-        "Levels": "4",
+        "Levels": "5",
         "Housing space": "1",
         "Radius": "5 tiles",
         "Role": "Spell"
@@ -1988,21 +2087,27 @@
             ],
             [
               "2",
-              "21,000,000 Elixir",
-              "12 d",
+              "18,500,000 Elixir",
+              "9 d 12 h",
               "16"
             ],
             [
               "3",
-              "22,000,000 Elixir",
-              "14 d",
+              "19,000,000 Elixir",
+              "12 d",
               "17"
             ],
             [
               "4",
-              "23,000,000 Elixir",
-              "16 d",
+              "22,000,000 Elixir",
+              "12 d 6 h",
               "18"
+            ],
+            [
+              "5",
+              "31,000,000 Elixir",
+              "15 d",
+              "19"
             ]
           ]
         }

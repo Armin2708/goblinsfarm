@@ -735,17 +735,17 @@
     "name": "Town Hall 18",
     "h1": "Town Hall 18: Upgrade Order, Priorities and Common Mistakes",
     "head_title": "Town Hall 18 Guide — Upgrade Order and Priorities | Goblins Farm",
-    "description": "A Town Hall 18 guide for Clash of Clans: cost and time, what unlocks, the TH18 loot table, upgrade priorities and the mistakes that stall accounts at the top level.",
-    "blurb": "The current ceiling. 25,000,000 gold and twelve days to get in.",
-    "summary": "Town Hall 18 is the highest level in the game. It costs 25,000,000 gold and twelve days, carries 10,800 hitpoints, and raises your storages to five million gold and elixir. It unlocks two new defences, and past that it is a level about finishing things rather than starting them.",
+    "description": "A Town Hall 18 guide for Clash of Clans: cost and time, what unlocks, the TH18 loot table, upgrade priorities and the mistakes that stall accounts this late in the game.",
+    "blurb": "The last stop before Town Hall 19. 20,000,000 gold and ten days to get in.",
+    "summary": "Town Hall 18 costs 20,000,000 gold and ten days, carries 10,800 hitpoints, and raises your storages to five million gold and elixir. It unlocks two new defences, and past that it is a level about finishing things rather than starting them.",
     "sections": [
       {
         "h": "What changes at this level",
-        "body": "<p>The headline numbers first. The upgrade is <strong>25,000,000 gold over twelve days</strong>, the Town Hall itself has 10,800 hitpoints, and your storages rise to <strong>five million</strong> gold and elixir and 50,000 dark elixir.</p><p>Two defences unlock. The <a href='../buildings/super-wizard-tower.html'>Super Wizard Tower</a> is built by merging two Wizard Towers, trading two defensive footprints for one that hits far harder over a short 8 tile radius. The <a href='../buildings/revenge-tower.html'>Revenge Tower</a> lists low damage over long range, a combination that points at a special behaviour rather than raw output.</p><p>The other change is economic and easy to miss: <strong>the attack search fee rises to 1,700 gold</strong>. Since troops cost nothing to train, that fee and your time are now literally the only things an attack spends, which makes skip discipline the whole of farming efficiency at this level.</p>"
+        "body": "<p>The headline numbers first. The upgrade is <strong>20,000,000 gold over ten days</strong>, the Town Hall itself has 10,800 hitpoints, and your storages rise to <strong>five million</strong> gold and elixir and 50,000 dark elixir.</p><p>Two defences unlock. The <a href='../buildings/super-wizard-tower.html'>Super Wizard Tower</a> is built by merging two Wizard Towers, trading two defensive footprints for one that hits far harder over a short 8 tile radius. The <a href='../buildings/revenge-tower.html'>Revenge Tower</a> lists low damage over long range, a combination that points at a special behaviour rather than raw output.</p><p>The other change is economic and easy to miss: <strong>the attack search fee rises to 1,700 gold</strong>. Since troops cost nothing to train, that fee and your time are now literally the only things an attack spends, which makes skip discipline the whole of farming efficiency at this level.</p>"
       },
       {
         "h": "Upgrade order",
-        "body": "<p>The framework does not change at the top, it just gets slower. Keep the laboratory running, keep a hero upgrading, keep every builder busy. Within that:</p><ul><li><strong>Heroes and equipment, continuously.</strong> With six heroes available by this point, dark elixir is the binding constraint on the entire account. One hero should always be improving.</li><li><strong>Laboratory research</strong>, which now runs to weeks per item. Research the army you actually use in war, not the one you might try.</li><li><strong>Storages early.</strong> Five million capacity is not decoration; at this level several upgrades cost more than lower-tier storages can physically hold.</li><li><strong>Defence levels driven by replay evidence</strong> rather than preference. You have too many buildings to upgrade on instinct.</li><li><strong>Walls with surplus</strong>, which at this point is a very large amount.</li></ul><p>The reasoning is in <a href='../mechanics/upgrade-priority.html'>upgrade priority</a>.</p>"
+        "body": "<p>The framework does not change this late, it just gets slower. Keep the laboratory running, keep a hero upgrading, keep every builder busy. Within that:</p><ul><li><strong>Heroes and equipment, continuously.</strong> With six heroes available by this point, dark elixir is the binding constraint on the entire account. One hero should always be improving.</li><li><strong>Laboratory research</strong>, which now runs to weeks per item. Research the army you actually use in war, not the one you might try.</li><li><strong>Storages early.</strong> Five million capacity is not decoration; at this level several upgrades cost more than lower-tier storages can physically hold.</li><li><strong>Defence levels driven by replay evidence</strong> rather than preference. You have too many buildings to upgrade on instinct.</li><li><strong>Walls with surplus</strong>, which at this point is a very large amount.</li></ul><p>The reasoning is in <a href='../mechanics/upgrade-priority.html'>upgrade priority</a>.</p>"
       },
       {
         "h": "Mistakes that cost you weeks here",
@@ -753,13 +753,13 @@
       },
       {
         "h": "Reading the tables below",
-        "body": "<p>The loot table shows what an attacker can take from a Town Hall 18 village: <strong>14 per cent of your gold and elixir storages, capped at 1,750,000 per attack</strong>, and 5 per cent of dark elixir capped at 10,100. Those caps are why spending down before you log off still matters at the top of the game, and why an attacker who scouts empty storages presses next.</p><p>How available loot is calculated in general is covered in <a href='../mechanics/loot-mechanics.html'>loot mechanics</a>.</p>"
+        "body": "<p>The loot table shows what an attacker can take from a Town Hall 18 village: <strong>14 per cent of your gold and elixir storages, capped at 1,750,000 per attack</strong>, and 5 per cent of dark elixir capped at 10,100. Those caps are why spending down before you log off still matters this late in the game, and why an attacker who scouts empty storages presses next.</p><p>How available loot is calculated in general is covered in <a href='../mechanics/loot-mechanics.html'>loot mechanics</a>.</p>"
       }
     ],
     "faq": [
       {
         "q": "How much does Town Hall 18 cost?",
-        "a": "25,000,000 gold and twelve days to upgrade. The Town Hall itself has 10,800 hitpoints and raises storage capacity to five million gold and elixir, and 50,000 dark elixir."
+        "a": "20,000,000 gold and ten days to upgrade. The Town Hall itself has 10,800 hitpoints and raises storage capacity to five million gold and elixir, and 50,000 dark elixir."
       },
       {
         "q": "What unlocks at Town Hall 18?",
@@ -771,10 +771,64 @@
       }
     ],
     "related": [
+      "townhalls:town-hall-19",
       "mechanics:upgrade-priority",
       "mechanics:loot-mechanics",
       "buildings:super-wizard-tower",
       "mechanics:dark-elixir"
+    ]
+  },
+  "town-hall-19": {
+    "slug": "town-hall-19",
+    "name": "Town Hall 19",
+    "h1": "Town Hall 19: What Unlocks, Upgrade Order and Common Mistakes",
+    "head_title": "Town Hall 19 Guide — What Unlocks and Upgrade Order | Goblins Farm",
+    "description": "A Town Hall 19 guide for Clash of Clans: cost and time, the two new defences, the new hero and storage levels, the TH19 loot table, and the order the numbers force on you.",
+    "blurb": "The current ceiling. 27,000,000 gold and thirteen days to get in.",
+    "summary": "Town Hall 19 is the highest level in the game. It costs 27,000,000 gold and thirteen days, carries 11,200 hitpoints, and unlocks two new defences, a Guardian Shrine and five more levels on every hero. Almost everything new costs more than a Town Hall 18 storage can hold, which decides the upgrade order for you.",
+    "sections": [
+      {
+        "h": "What changes at this level",
+        "body": "<p>The headline numbers first. The upgrade is <strong>27,000,000 gold over thirteen days</strong> and the Town Hall itself has 11,200 hitpoints.</p><p>Two defences unlock, two of each. The <a href='../buildings/firecracker-tower.html'>Firecracker Tower</a> hits ground and air for 270 damage per second over a 10 tile range and costs 31,000,000 gold. The <a href='../buildings/spiky-tower.html'>Spiky Tower</a> is the unusual one: it is paid for in <strong>dark elixir, 500,000 of it</strong>, and the game files list no damage figure for it, so what it does is not something a stat table can tell you. A <a href='../buildings/guardian-shrine.html'>Guardian Shrine</a> also appears, placed free and instantly.</p><p>Every hero gains five levels: the Barbarian King and Archer Queen to 115, the Minion Prince to 100, the Grand Warden to 90, the Royal Champion to 60 and the Dragon Duke to 30. Thirty troops and seven spells gain a level in the Laboratory, which itself goes to level 17.</p><p>Storages grow too. A level 20 Gold or Elixir Storage holds 7,000,000, so four of them plus the Town Hall come to <strong>33,000,000</strong> of each, and a level 14 Dark Elixir Storage brings dark elixir to <strong>530,000</strong>. The attack search fee rises again, to 1,800 gold.</p>"
+      },
+      {
+        "h": "Upgrade order",
+        "body": "<p>At most levels the order is a matter of judgement. Here the prices settle part of it, because several upgrades cost more than you can hold when you arrive.</p><ul><li><strong>Dark Elixir Storage first.</strong> You arrive able to hold 500,000 dark elixir. The first new hero level costs exactly that, and every level after it costs more: 505,000, 510,000, up to 520,000. Until the storage reaches level 14 (24,000,000 elixir, thirteen days) you can buy one hero level and nothing else.</li><li><strong>Gold and Elixir Storages next.</strong> You arrive able to hold 31,000,000. That covers the first Firecracker Tower and the Laboratory, and nothing dearer: the second Firecracker Tower level and the level 12 <a href='../buildings/squad-barracks.html'>Squad Barracks</a> are 32,000,000 each.</li><li><strong>Laboratory and Hero Hall</strong>, at 30,500,000 elixir each, because both gate everything else you will research or level here.</li><li><strong>One Spiky Tower or one hero, not both.</strong> They draw on the same dark elixir, at half a million a time.</li><li><strong>Existing defences and walls with what is left.</strong> Walls go to level 20.</li></ul><p>The general reasoning is in <a href='../mechanics/upgrade-priority.html'>upgrade priority</a>.</p>"
+      },
+      {
+        "h": "Mistakes that cost you weeks here",
+        "body": "<p><strong>Starting a hero before the Dark Elixir Storage.</strong> It feels like progress and it is one level. The storage upgrade is what makes the other twenty-nine hero levels purchasable at all.</p><p><strong>Treating the Spiky Tower as a normal defence purchase.</strong> Two towers at two levels each come to just over two million dark elixir, which is four hero levels. Decide which you want more before you spend.</p><p><strong>Farming without a loot minimum.</strong> A search now costs 1,800 gold and a single upgrade costs thirty million. Attacks that return a few hundred thousand do not move that number.</p>"
+      },
+      {
+        "h": "Reading the tables below",
+        "body": "<p>The loot table shows what an attacker can take from a Town Hall 19 village: <strong>14 per cent of your gold and elixir storages, capped at 1,820,000 per attack</strong>, and 5 per cent of dark elixir capped at 10,400. With storages this large the cap is reached long before the percentage, so a full village loses the same amount as a half-full one.</p><p>How available loot is calculated in general is covered in <a href='../mechanics/loot-mechanics.html'>loot mechanics</a>.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does Town Hall 19 cost?",
+        "a": "27,000,000 gold and thirteen days to upgrade. The Town Hall itself has 11,200 hitpoints."
+      },
+      {
+        "q": "What unlocks at Town Hall 19?",
+        "a": "Two new defences, the Firecracker Tower and the Spiky Tower, with two of each allowed, plus a Guardian Shrine. Every hero gains five levels, thirty troops and seven spells gain one, and the storages, Laboratory, Hero Hall, Clan Castle and walls each gain a level."
+      },
+      {
+        "q": "How much gold, elixir and dark elixir can you hold at Town Hall 19?",
+        "a": "33,000,000 gold and 33,000,000 elixir with four level 20 storages of each, and 530,000 dark elixir with a level 14 Dark Elixir Storage. Both figures include what the Town Hall itself holds."
+      },
+      {
+        "q": "How much loot can be stolen from a Town Hall 19 base?",
+        "a": "14 per cent of your gold and elixir storages, capped at 1,820,000 per attack, and 5 per cent of your dark elixir capped at 10,400."
+      }
+    ],
+    "related": [
+      "mechanics:upgrade-priority",
+      "mechanics:loot-mechanics",
+      "buildings:firecracker-tower",
+      "buildings:spiky-tower",
+      "mechanics:dark-elixir",
+      "townhalls:town-hall-18"
     ]
   }
 }

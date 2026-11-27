@@ -1,13 +1,13 @@
 {
   "source": {
     "name": "Supercell game files (official asset CDN)",
-    "url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/",
-    "snapshot_date": "18.600.3",
-    "game_version": "18.600.3",
-    "fingerprint": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
-    "fetched": "2026-09-16",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
     "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
-    "caption": "Read from Clash of Clans game files, version 18.600.3, verify in-game before committing an upgrade"
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
   },
   "hub": {
     "nav_label": "Heroes",
@@ -42,7 +42,7 @@
       "blurb": "The first hero, the standard funnel opener, and a durable brawler.",
       "summary": "The Barbarian King is a durable ground hero with high hitpoints and solid damage. He is the first hero most players unlock and remains one of the most useful, largely because he is the ideal tool for the funnelling work every ground attack needs.",
       "quick": {
-        "Levels": "110",
+        "Levels": "115",
         "Unlocked at": "Town Hall 4",
         "Upgrade resource": "Dark Elixir",
         "Targets": "Ground only",
@@ -848,7 +848,7 @@
               "11,600",
               "615",
               "340,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -856,7 +856,7 @@
               "11,725",
               "622",
               "350,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -864,7 +864,7 @@
               "11,850",
               "629",
               "360,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -872,7 +872,7 @@
               "11,975",
               "636",
               "370,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -880,7 +880,7 @@
               "12,100",
               "643",
               "380,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -919,7 +919,7 @@
               "105",
               "12,725",
               "678",
-              "450,000 Dark Elixir",
+              "440,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -927,7 +927,7 @@
               "106",
               "12,850",
               "685",
-              "460,000 Dark Elixir",
+              "445,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -935,7 +935,7 @@
               "107",
               "12,975",
               "692",
-              "470,000 Dark Elixir",
+              "450,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -943,7 +943,7 @@
               "108",
               "13,100",
               "699",
-              "475,000 Dark Elixir",
+              "455,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -951,7 +951,7 @@
               "109",
               "13,225",
               "706",
-              "485,000 Dark Elixir",
+              "460,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -959,9 +959,49 @@
               "110",
               "13,350",
               "713",
-              "490,000 Dark Elixir",
+              "465,000 Dark Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "111",
+              "13,475",
+              "720",
+              "500,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "112",
+              "13,600",
+              "727",
+              "505,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "113",
+              "13,725",
+              "734",
+              "510,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "114",
+              "13,850",
+              "741",
+              "515,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "115",
+              "13,975",
+              "748",
+              "520,000 Dark Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
@@ -999,7 +1039,7 @@
       "blurb": "The most impactful hero in the game, and the centre of the Queen walk.",
       "summary": "The Archer Queen attacks at long range and deals very high damage, but has far less health than the King. Paired with Healers she becomes the single most reliable attacking tool in Clash of Clans, capable of clearing a substantial part of a base by herself.",
       "quick": {
-        "Levels": "110",
+        "Levels": "115",
         "Unlocked at": "Town Hall 8",
         "Upgrade resource": "Dark Elixir",
         "Targets": "Ground and air",
@@ -1805,7 +1845,7 @@
               "3,240",
               "768",
               "340,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -1813,7 +1853,7 @@
               "3,264",
               "771",
               "350,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -1821,7 +1861,7 @@
               "3,288",
               "774",
               "360,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -1829,7 +1869,7 @@
               "3,312",
               "777",
               "370,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -1837,7 +1877,7 @@
               "3,336",
               "780",
               "380,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -1876,7 +1916,7 @@
               "105",
               "3,456",
               "795",
-              "450,000 Dark Elixir",
+              "440,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -1884,7 +1924,7 @@
               "106",
               "3,480",
               "798",
-              "460,000 Dark Elixir",
+              "445,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -1892,7 +1932,7 @@
               "107",
               "3,504",
               "801",
-              "470,000 Dark Elixir",
+              "450,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -1900,7 +1940,7 @@
               "108",
               "3,528",
               "804",
-              "475,000 Dark Elixir",
+              "455,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -1908,7 +1948,7 @@
               "109",
               "3,552",
               "807",
-              "485,000 Dark Elixir",
+              "460,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -1916,9 +1956,49 @@
               "110",
               "3,576",
               "810",
-              "490,000 Dark Elixir",
+              "465,000 Dark Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "111",
+              "3,600",
+              "813",
+              "500,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "112",
+              "3,624",
+              "816",
+              "505,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "113",
+              "3,648",
+              "819",
+              "510,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "114",
+              "3,672",
+              "822",
+              "515,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "115",
+              "3,696",
+              "825",
+              "520,000 Dark Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
@@ -1956,7 +2036,7 @@
       "blurb": "A support hero who makes the rest of the army much harder to kill.",
       "summary": "The Grand Warden does modest damage and provides a continuous aura that strengthens nearby troops. His ability protects the whole army for a few seconds, which makes him the hero whose value is almost entirely about everyone else.",
       "quick": {
-        "Levels": "85",
+        "Levels": "90",
         "Unlocked at": "Town Hall 11",
         "Upgrade resource": "Elixir",
         "Targets": "Ground and air",
@@ -2554,7 +2634,7 @@
               "2,414",
               "309",
               "20,000,000 Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -2562,7 +2642,7 @@
               "2,431",
               "312",
               "20,500,000 Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -2570,7 +2650,7 @@
               "2,448",
               "315",
               "21,000,000 Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -2578,7 +2658,7 @@
               "2,465",
               "318",
               "21,500,000 Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -2586,7 +2666,7 @@
               "2,482",
               "321",
               "22,000,000 Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -2594,14 +2674,14 @@
               "2,499",
               "324",
               "22,500,000 Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
               "76",
               "2,516",
               "327",
-              "24,000,000 Elixir",
+              "23,000,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2609,7 +2689,7 @@
               "77",
               "2,533",
               "330",
-              "25,500,000 Elixir",
+              "23,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2617,7 +2697,7 @@
               "78",
               "2,550",
               "333",
-              "27,000,000 Elixir",
+              "24,000,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2625,7 +2705,7 @@
               "79",
               "2,567",
               "336",
-              "27,500,000 Elixir",
+              "24,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2633,7 +2713,7 @@
               "80",
               "2,584",
               "339",
-              "28,000,000 Elixir",
+              "25,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2641,7 +2721,7 @@
               "81",
               "2,601",
               "342",
-              "28,500,000 Elixir",
+              "26,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2649,7 +2729,7 @@
               "82",
               "2,618",
               "345",
-              "29,000,000 Elixir",
+              "27,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2657,7 +2737,7 @@
               "83",
               "2,635",
               "348",
-              "29,500,000 Elixir",
+              "28,500,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2665,7 +2745,7 @@
               "84",
               "2,652",
               "351",
-              "30,000,000 Elixir",
+              "29,000,000 Elixir",
               "8 d",
               "18"
             ],
@@ -2673,9 +2753,49 @@
               "85",
               "2,669",
               "354",
-              "30,500,000 Elixir",
+              "29,500,000 Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "86",
+              "2,686",
+              "357",
+              "31,000,000 Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "87",
+              "2,703",
+              "360",
+              "31,250,000 Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "88",
+              "2,720",
+              "363",
+              "31,500,000 Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "89",
+              "2,737",
+              "366",
+              "31,750,000 Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "90",
+              "2,754",
+              "369",
+              "32,000,000 Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
@@ -2713,7 +2833,7 @@
       "blurb": "Targets defences, jumps walls, and goes where you point her.",
       "summary": "The Royal Champion attacks defences specifically and leaps over walls to reach them. That combination makes her the most self-directing hero: she goes to the buildings that matter without needing a funnel built for her.",
       "quick": {
-        "Levels": "55",
+        "Levels": "60",
         "Unlocked at": "Town Hall 13",
         "Upgrade resource": "Dark Elixir",
         "Targets": "Ground and air",
@@ -3111,7 +3231,7 @@
               "4,038",
               "545",
               "320,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3119,7 +3239,7 @@
               "4,064",
               "548",
               "340,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3127,7 +3247,7 @@
               "4,090",
               "551",
               "350,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3135,7 +3255,7 @@
               "4,116",
               "554",
               "360,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3143,7 +3263,7 @@
               "4,142",
               "557",
               "370,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3151,7 +3271,7 @@
               "4,168",
               "560",
               "380,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3193,6 +3313,46 @@
               "450,000 Dark Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "56",
+              "4,324",
+              "578",
+              "500,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "57",
+              "4,350",
+              "581",
+              "505,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "58",
+              "4,376",
+              "584",
+              "510,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "59",
+              "4,402",
+              "587",
+              "515,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "60",
+              "4,428",
+              "590",
+              "520,000 Dark Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
@@ -3230,7 +3390,7 @@
       "blurb": "A flying hero, which changes what a hero can be sent to do.",
       "summary": "The Minion Prince is a hero who flies, and that single property makes him behave unlike the ground heroes. Walls, compartments and pathing do not apply, so he can be sent directly at whatever you need dealt with.",
       "quick": {
-        "Levels": "95",
+        "Levels": "100",
         "Unlocked at": "Town Hall 9",
         "Upgrade resource": "Dark Elixir",
         "Targets": "Ground and air",
@@ -3876,7 +4036,7 @@
               "3,476",
               "680",
               "240,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3884,7 +4044,7 @@
               "3,539",
               "685",
               "250,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3892,7 +4052,7 @@
               "3,602",
               "690",
               "260,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3900,7 +4060,7 @@
               "3,665",
               "695",
               "270,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3908,7 +4068,7 @@
               "3,728",
               "700",
               "280,000 Dark Elixir",
-              "7 d 12 h",
+              "7 d",
               "16"
             ],
             [
@@ -3916,7 +4076,7 @@
               "3,791",
               "705",
               "290,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3924,7 +4084,7 @@
               "3,854",
               "710",
               "300,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3932,7 +4092,7 @@
               "3,917",
               "715",
               "310,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3940,7 +4100,7 @@
               "3,980",
               "720",
               "320,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3948,7 +4108,7 @@
               "4,043",
               "725",
               "330,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3956,7 +4116,7 @@
               "4,106",
               "730",
               "340,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3964,7 +4124,7 @@
               "4,169",
               "735",
               "350,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3972,7 +4132,7 @@
               "4,232",
               "740",
               "360,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3980,7 +4140,7 @@
               "4,295",
               "745",
               "370,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -3988,7 +4148,7 @@
               "4,358",
               "750",
               "380,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -4030,6 +4190,46 @@
               "450,000 Dark Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "96",
+              "4,540",
+              "768",
+              "500,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "97",
+              "4,570",
+              "771",
+              "505,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "98",
+              "4,600",
+              "774",
+              "510,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "99",
+              "4,630",
+              "777",
+              "515,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "100",
+              "4,660",
+              "780",
+              "520,000 Dark Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
@@ -4067,7 +4267,7 @@
       "blurb": "A Town Hall 15 hero with a lot of hitpoints and two equipment slots.",
       "summary": "The Dragon Duke unlocks at Town Hall 15 and runs to 25 levels. He targets both ground and air and starts at 9,100 hitpoints and 304 damage per second at level one, which puts him among the most durable units you can deploy.",
       "quick": {
-        "Levels": "25",
+        "Levels": "30",
         "Unlocked at": "Town Hall 15",
         "Upgrade resource": "Dark Elixir",
         "Targets": "Ground and air",
@@ -4253,7 +4453,7 @@
               "10,375",
               "372",
               "325,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -4261,7 +4461,7 @@
               "10,450",
               "376",
               "350,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -4269,7 +4469,7 @@
               "10,525",
               "380",
               "375,000 Dark Elixir",
-              "8 d",
+              "7 d",
               "17"
             ],
             [
@@ -4284,7 +4484,7 @@
               "22",
               "10,675",
               "388",
-              "420,000 Dark Elixir",
+              "415,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -4292,7 +4492,7 @@
               "23",
               "10,750",
               "392",
-              "440,000 Dark Elixir",
+              "430,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -4300,7 +4500,7 @@
               "24",
               "10,825",
               "396",
-              "460,000 Dark Elixir",
+              "445,000 Dark Elixir",
               "8 d",
               "18"
             ],
@@ -4308,9 +4508,49 @@
               "25",
               "10,900",
               "400",
-              "480,000 Dark Elixir",
+              "460,000 Dark Elixir",
               "8 d",
               "18"
+            ],
+            [
+              "26",
+              "10,975",
+              "404",
+              "500,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "27",
+              "11,050",
+              "408",
+              "505,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "28",
+              "11,125",
+              "412",
+              "510,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "29",
+              "11,200",
+              "416",
+              "515,000 Dark Elixir",
+              "8 d",
+              "19"
+            ],
+            [
+              "30",
+              "11,275",
+              "420",
+              "520,000 Dark Elixir",
+              "8 d",
+              "19"
             ]
           ]
         }
