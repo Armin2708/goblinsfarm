@@ -1,0 +1,147 @@
+{% extends "devnotes_base.html.j2" %}
+{%- set tl = page.timeline %}
+
+{%- macro loot(counts) %}
+<ul class="tl-loot">
+  {%- if counts.new %}<li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>{{ counts.new }}</b> new</li>{% endif %}
+  {%- if counts.changed %}<li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>{{ counts.changed }}</b> improved</li>{% endif %}
+  {%- if counts.fixed %}<li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>{{ counts.fixed }}</b> fixed</li>{% endif %}
+</ul>
+{%- endmacro %}
+
+{% block hero %}
+{#- The app itself, not a painting of something else: this page is its history. #}
+<div class="dn-hero"><img src="{{ rel }}assets/app-farm.png" alt="The Goblins Farm app on its Farm tab, showing gold, elixir and dark elixir targets" width="1000" height="679" decoding="async"></div>
+<div class="dn-title">
+  <h1>{{ page.h1 }}</h1>
+  <p>{{ page.summary }}</p>
+  <dl class="dn-totals">
+    <div><dt>Releases</dt><dd>{{ tl.releases }}</dd></div>
+    <div class="k-new"><dt><svg aria-hidden="true"><use href="#dn-new"/></svg>New features</dt><dd>{{ tl.totals.new }}</dd></div>
+    <div class="k-changed"><dt><svg aria-hidden="true"><use href="#dn-changed"/></svg>Improvements</dt><dd>{{ tl.totals.changed }}</dd></div>
+    <div class="k-fixed"><dt><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Fixes</dt><dd>{{ tl.totals.fixed }}</dd></div>
+  </dl>
+</div>
+{% endblock %}
+
+{% block content %}
+<section class="tl" aria-label="Release timeline, newest first">
+  {#- The flask that feeds the pipe. Drawn here rather than borrowed: nothing on
+      this page is game art. #}
+  <svg class="tl-spout" viewBox="0 0 240 150" aria-hidden="true">
+    <defs>
+      <linearGradient id="tl-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f062c8"/><stop offset="1" stop-color="#8d3fe0"/></linearGradient>
+      <clipPath id="tl-flask"><path transform="translate(58 52) rotate(125)" d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74Z"/></clipPath>
+    </defs>
+    <rect class="tl-stream" x="114" y="94" width="12" height="56" rx="5" fill="#e45cc9"/>
+    <path class="tl-sheen" d="M117.5 100 V150" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(58 52) rotate(125)">
+      <path d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74Z" fill="#fff"/>
+    </g>
+    <rect x="0" y="60" width="240" height="90" fill="url(#tl-liq)" clip-path="url(#tl-flask)"/>
+    <g transform="translate(58 52) rotate(125)" fill="none" stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74"/>
+      <path d="M-16 -76 H16" stroke-width="7"/>
+      <path d="M-24 6 A26 26 0 0 0 -8 28" stroke="#fff" stroke-opacity=".7" stroke-width="4"/>
+    </g>
+  </svg>
+
+  <ol class="tl-track">
+    <li class="tl-pipe" aria-hidden="true"><span class="tl-liquid"></span></li>
+    {%- set ns = namespace(n=0) %}
+    {%- for era in tl.eras %}
+    <li class="tl-era">
+      <a href="{{ era.href }}"><b>{{ era.series }}</b><span>{{ era.sign }}</span><small>{{ era.from }}{% if era.from != era.to %} to {{ era.to }}{% endif %}</small></a>
+    </li>
+    {%- for r in era.releases %}
+    {%- set ns.n = ns.n + 1 %}
+    <li class="tl-row {{ 'side-l' if ns.n % 2 else 'side-r' }} k-{{ r.kind }}">
+      <article class="tl-card">
+        <p class="tl-tag">{{ r.tag }}</p>
+        <h2><a href="{{ r.href }}">Version {{ r.label }}</a></h2>
+        <ul class="tl-items">
+          {%- for it in r['items'] %}
+          <li class="k-{{ it.kind }}"><svg aria-hidden="true"><use href="#dn-{{ it.kind }}"/></svg>{{ it.text }}</li>
+          {%- endfor %}
+        </ul>
+        <a class="tl-more" href="{{ r.href }}">{% if r.more %}And {{ r.more }} more in the full notes{% else %}Read the full notes{% endif %}</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-{{ r.kind }}"/></svg></span>
+      <div class="tl-side">
+        <time datetime="{{ r.date }}">{{ r.date_label }}</time>
+        {{ loot(r.counts) }}
+        {%- if r.builds > 1 %}<p class="tl-builds">{{ r.builds }} builds</p>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+    {%- endfor %}
+  </ol>
+
+  <div class="tl-pool" aria-hidden="true">
+    <svg viewBox="0 0 240 110">
+      <path d="M30 14 H210 L196 96 Q194 104 186 104 H54 Q46 104 44 96Z" fill="#fff" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+      <path class="tl-pool-liq" d="M40 46 Q80 34 120 46 T200 46 L193 94 Q192 99 187 99 H53 Q48 99 47 94Z" fill="url(#tl-liq)"/>
+      <rect x="22" y="6" width="196" height="14" rx="5" fill="#141414"/>
+    </svg>
+  </div>
+  <p class="tl-start">First build, {{ tl.first }}</p>
+</section>
+
+<section class="dn-lines" aria-labelledby="lines-h">
+  <h2 id="lines-h">Full notes by release line</h2>
+  {%- for g in page.groups %}
+  {%- for it in g.links %}
+  <a class="dn-line" href="{{ rel }}{{ it.href }}">
+    <span class="dn-thumb" aria-hidden="true">{{ it.series }}</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; {{ it.span }}</span><time>{{ it.date_label }}</time></span>
+      <b>{{ it.label }}</b>
+      <span class="dn-blurb">{{ it.summary }}</span>
+    </span>
+  </a>
+  {%- endfor %}
+  {%- endfor %}
+</section>
+
+<section class="dn-prose">
+{%- for s in page.sections %}
+<h2 id="{{ s.id }}">{{ s.h }}</h2>
+{{ s.body }}
+{%- endfor %}
+{%- if page.faq %}
+<h2 id="faq">Frequently asked</h2>
+{%- for f in page.faq %}
+<h3>{{ f.q }}</h3>
+<p>{{ f.a }}</p>
+{%- endfor %}
+{%- endif %}
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+/* The pipe fills as far as you have scrolled, and each release lights up when
+   the elixir reaches it. Without script, or with reduced motion, the pipe is
+   simply full and every release is lit. */
+(function(){
+  var track=document.querySelector('.tl-track');
+  if(!track||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var tl=track.parentNode, nodes=[].slice.call(track.querySelectorAll('.tl-node')), max=0;
+  document.documentElement.classList.add('tl-js');
+  function tick(){
+    var r=track.getBoundingClientRect();
+    var front=Math.min(r.height,Math.max(0,innerHeight*.6-r.top));
+    if(front<=max)return;
+    max=front;
+    track.style.setProperty('--fill',max+'px');
+    nodes.forEach(function(n){
+      if(!n.classList.contains('wet')&&n.parentNode.offsetTop+n.offsetTop+14<=max)n.classList.add('wet');
+    });
+    if(max>=r.height-2)tl.classList.add('full');
+  }
+  addEventListener('scroll',tick,{passive:true});
+  addEventListener('resize',function(){max=0;tick();});
+  tick();
+})();
+</script>
+{% endblock %}

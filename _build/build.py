@@ -78,7 +78,7 @@ BANNERS = {
     "bb_troops": "builder-base", "bb_buildings": "builder-base",
     "capital_troops": "clan-capital", "capital_spells": "clan-capital",
     "capital_buildings": "clan-capital", "capital_districts": "clan-capital",
-    "blog": "attack", "patchnotes": "progression",
+    "blog": "attack", "patchnotes": "progression", "devnotes": "guides",
 }
 
 
@@ -114,7 +114,7 @@ TONES = {
     "capital_troops": "capital", "capital_spells": "capital",
     "capital_buildings": "capital", "capital_districts": "capital",
     "tutorials": "slate", "news": "slate", "blog": "slate",
-    "patchnotes": "ore", "wiki": "gold",
+    "patchnotes": "ore", "devnotes": "slate", "wiki": "gold",
 }
 
 # The order the rail lists sections in: the main village first and in the order
@@ -150,7 +150,7 @@ SECTION_MASCOTS = {
     "capital_troops": "point", "capital_spells": "book",
     "capital_buildings": "hammer", "capital_districts": "lantern",
     "wiki": "wave", "tutorials": "book", "news": "scroll", "blog": "lantern",
-    "patchnotes": "magnify",
+    "patchnotes": "magnify", "devnotes": "hammer",
 }
 
 
@@ -211,7 +211,8 @@ def tone(key: str) -> str:
 
 # The breadcrumb for a dated section, where the last word of its title does not
 # stand on its own ("Notes").
-SECTION_CRUMB = {"news": "News", "blog": "Blog", "patchnotes": "Patch notes"}
+SECTION_CRUMB = {"news": "News", "blog": "Blog", "patchnotes": "Patch notes",
+                 "devnotes": "Dev notes"}
 
 
 # Hand-written pages that live outside the generator but belong in the sitemap.
@@ -717,6 +718,8 @@ def section_list(raw_sections, prefix=""):
                 "id": sec.get("id") or slugify(sec["h"]) or f"{prefix}s{i}",
                 "h": sec["h"],
                 "body": sec["body"].replace(GAME_BUILD_TOKEN, build),
+                # Dev notes date each version; nothing else sets this.
+                "date_label": sec.get("date_label"),
             }
         )
     return out
@@ -808,7 +811,7 @@ def verify_links(root: Path) -> list[str]:
     problems = []
     targets = []
     for pattern in ("wiki/**/*.html", "tutorials/*.html", "news/*.html", "blog/*.html",
-                    "patch-notes/*.html", "guides/*.html"):
+                    "patch-notes/*.html", "dev-notes/*.html", "guides/*.html"):
         targets.extend(root.glob(pattern))
     targets.append(root / "index.html")
 
@@ -1015,6 +1018,14 @@ def main() -> int:
     for post in patchnotes.get("entries", []):
         registry.add("patchnotes", post["slug"],
                      f"/patch-notes/{post['slug']}.html", post["name"])
+
+    # The app's own release history, written by _build/devnotes.py from the
+    # changelog that ships with it.
+    devnotes = load("devnotes")
+    registry.add("devnotes", "index", "/dev-notes/", "Dev notes")
+    for post in devnotes.get("entries", []):
+        registry.add("devnotes", post["slug"],
+                     f"/dev-notes/{post['slug']}.html", post["name"])
 
     # ---- the category rail
     # Every wiki page carries the same list of sections, and the one it belongs
@@ -1489,6 +1500,8 @@ def main() -> int:
         # somebody who only wants to know when the numbers moved can follow that
         # and nothing else.
         ("patchnotes", patchnotes, "patch-notes", "Clash of Clans Patch Notes", "NewsArticle"),
+        # What each version of the app changed. About the bot, not the game.
+        ("devnotes", devnotes, "dev-notes", "Goblins Farm Dev Notes", "Article"),
     ):
         if not data:
             continue
@@ -1498,6 +1511,8 @@ def main() -> int:
                                       default_h1.replace("Clash of Clans ", "")),
                      "description": hub.get("description")
                      or site.get(f"{key}_description", "")}
+        # Dev notes have their own skin: the same data, drawn as a timeline.
+        own_skin = key == "devnotes"
         posts_meta = []
         for post in data.get("entries", []):
             url = f"/{folder}/{post['slug']}.html"
@@ -1529,7 +1544,8 @@ def main() -> int:
                 jsonld_breadcrumbs(site, crumbs),
                 jsonld_article(site, page, article_type),
             ] + ([jsonld_faq(post["faq"])] if post.get("faq") else [])
-            render("news_post.html.j2", page, post.get("priority", "0.6"))
+            render("devnotes_post.html.j2" if own_skin else "news_post.html.j2",
+                   page, post.get("priority", "0.6"))
             posts_meta.append(
                 {
                     "title": post["name"],
@@ -1537,6 +1553,8 @@ def main() -> int:
                     "description": post["description"],
                     "date": post["date"],
                     "date_label": post["date_label"],
+                    "summary": post.get("summary"),
+                    "series": post.get("series"), "span": post.get("span"),
                     "rfc822": format_datetime(
                         datetime.fromisoformat(post["date"]).replace(tzinfo=timezone.utc)
                     ),
@@ -1548,7 +1566,9 @@ def main() -> int:
                   {"label": SECTION_CRUMB.get(key, default_h1.split()[-1]), "href": None}]
         items = [
             {"href": p["url"].lstrip("/"), "label": p["title"],
-             "blurb": f"{p['date_label']} — {clip(p['description'], 120)}"}
+             "blurb": f"{p['date_label']} — {clip(p['description'], 120)}",
+             "date_label": p["date_label"], "summary": p["summary"],
+             "series": p["series"], "span": p["span"]}
             for p in posts_meta
         ]
         hub_page = {
@@ -1575,7 +1595,12 @@ def main() -> int:
         hub_page["jsonld"] = [jsonld_breadcrumbs(site, crumbs)] + (
             [jsonld_faq(hub["faq"])] if hub.get("faq") else []
         )
-        render("hub.html.j2", hub_page, "0.8")
+        if hub.get("updated"):
+            hub_page["updated"] = hub["updated"]
+        if own_skin:
+            hub_page["timeline"] = hub["timeline"]
+        render("devnotes_hub.html.j2" if own_skin else "hub.html.j2",
+               hub_page, hub.get("priority", "0.8"))
 
         # Each dated section gets its own channel. The template used to name
         # /news/ in every one of them, so the blog's feed advertised itself as
@@ -1698,6 +1723,12 @@ def main() -> int:
                  bullet("/patch-notes/feed.xml", "RSS feed")]
         for post in sorted(patchnotes["entries"], key=lambda e: e["date"], reverse=True):
             llms.append(bullet(f"/patch-notes/{post['slug']}.html", post["name"]))
+    if devnotes.get("entries"):
+        llms += ["", "## Dev notes",
+                 bullet("/dev-notes/", "Every release of the Goblins Farm app and what it changed"),
+                 bullet("/dev-notes/feed.xml", "RSS feed")]
+        for post in sorted(devnotes["entries"], key=lambda e: e["date"], reverse=True):
+            llms.append(bullet(f"/dev-notes/{post['slug']}.html", post["name"]))
     llms += ["", "## Bot guides"]
     for guide in site.get("guides", []):
         llms.append(bullet(guide["href"], guide["label"]))
@@ -1711,12 +1742,12 @@ def main() -> int:
     kept = {(ROOT / u.lstrip("/")).resolve() for u, _, _ in written}
     kept |= {(ROOT / u.lstrip("/") / "index.html").resolve() for u, _, _ in written if u.endswith("/")}
     pruned = []
-    for section in ("wiki", "tutorials", "news", "blog", "patchnotes"):
+    for section in ("wiki", "tutorials", "news", "blog", "patchnotes", "dev-notes"):
         for stale in (ROOT / section).rglob("*.html"):
             if stale.resolve() not in kept:
                 stale.unlink()
                 pruned.append(str(stale.relative_to(ROOT)))
-    for section in ("wiki", "tutorials", "news", "blog", "patchnotes"):
+    for section in ("wiki", "tutorials", "news", "blog", "patchnotes", "dev-notes"):
         for d in sorted((ROOT / section).rglob("*"), reverse=True):
             if d.is_dir() and not any(d.iterdir()):
                 d.rmdir()
@@ -1732,6 +1763,7 @@ def main() -> int:
     print(f"  news posts    : {post_counts.get('news', 0)}")
     print(f"  blog posts    : {post_counts.get('blog', 0)}")
     print(f"  patch notes   : {post_counts.get('patchnotes', 0)}")
+    print(f"  dev notes     : {post_counts.get('devnotes', 0)}")
     print(f"  sitemap urls  : {len(seen)}")
     print(f"  TODO cells    : {todo_count}")
     static_synced = sync_static_entity(ROOT, site)

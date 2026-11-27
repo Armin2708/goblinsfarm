@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblins Farm 1.6 Dev Notes — 4x Battle Speed, Phone Status, Screenshots</title>
+<meta name="description" content="What changed in Goblins Farm 1.6: battles finish at 4x speed, the phone Status reply shows your resources, a village screenshot arrives when the farm is done, and a long list of reliability fixes.">
+<link rel="canonical" href="https://goblinsfarm.com/dev-notes/goblins-farm-1-6.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Goblins Farm 1.6 Dev Notes — 4x Battle Speed, Phone Status, Screenshots">
+<meta property="og:description" content="What changed in Goblins Farm 1.6: battles finish at 4x speed, the phone Status reply shows your resources, a village screenshot arrives when the farm is done, and a long list of reliability fixes.">
+<meta property="og:url" content="https://goblinsfarm.com/dev-notes/goblins-farm-1-6.html">
+<meta property="og:site_name" content="Goblins Farm">
+<meta property="og:image" content="https://goblinsfarm.com/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Goblins Farm — Dev notes" href="https://goblinsfarm.com/dev-notes/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/devnotes.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goblinsfarm.com/#organization","name":"Goblins Farm","alternateName":["GoblinsFarm","Goblins Farm bot","Goblins Farm team"],"url":"https://goblinsfarm.com/","logo":{"@type":"ImageObject","@id":"https://goblinsfarm.com/#logo","url":"https://goblinsfarm.com/assets/logo.png"},"description":"Goblins Farm is a Clash of Clans farming bot for Windows and macOS that reads the screen and plays inside the free BlueStacks emulator. It also publishes a free, independent Clash of Clans wiki.","foundingDate":"2026","sameAs":["https://github.com/GoblinsFarm"],"knowsAbout":["Clash of Clans","Clash of Clans farming","Town Hall upgrade costs","Clash of Clans loot mechanics","game automation","BlueStacks"]},{"@type":"WebSite","@id":"https://goblinsfarm.com/#website","url":"https://goblinsfarm.com/","name":"Goblins Farm","description":"Free independent Clash of Clans wiki, tutorials and game data, plus the Goblins Farm farming bot for Windows and macOS.","publisher":{"@id":"https://goblinsfarm.com/#organization"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goblinsfarm.com/"},{"@type":"ListItem","position":2,"name":"Dev notes","item":"https://goblinsfarm.com/dev-notes/"},{"@type":"ListItem","position":3,"name":"Goblins Farm 1.6: 4x battle speed, phone status and village screenshots"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Goblins Farm 1.6: 4x battle speed, phone status and village screenshots","description":"What changed in Goblins Farm 1.6: battles finish at 4x speed, the phone Status reply shows your resources, a village screenshot arrives when the farm is done, and a long list of reliability fixes.","url":"https://goblinsfarm.com/dev-notes/goblins-farm-1-6.html","dateModified":"2026-11-27","inLanguage":"en","isPartOf":{"@id":"https://goblinsfarm.com/#website"},"publisher":{"@id":"https://goblinsfarm.com/#organization"},"about":{"@type":"VideoGame","name":"Clash of Clans","publisher":"Supercell"},"author":{"@id":"https://goblinsfarm.com/#organization"}}</script>
+<script defer src="/assets/ph.js"></script>
+</head>
+<body>
+<svg class="dn-defs" aria-hidden="true" width="0" height="0">
+  <symbol id="dn-new" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="#f5a800" stroke="#7a4e00" stroke-width="8"/><circle cx="50" cy="50" r="25" fill="none" stroke="#c98200" stroke-width="8"/></symbol>
+  <symbol id="dn-changed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#d63fb8" stroke="#5f1457" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#f6b6ea" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="dn-fixed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#2a2140" stroke="#0d0918" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#7d6aa8" stroke-width="7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="dn-bar">
+  <div class="dn-bar-in">
+    <a class="dn-brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="dn-nav" aria-label="Site">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/" aria-current="page">Dev notes</a>
+    </nav>
+    <a class="dn-cta" href="../#pricing">Get the bot</a>
+  </div>
+</header>
+
+
+<div class="dn-title dn-title-post">
+  <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.6.0</span><time datetime="2026-11-27">27 November 2026</time></p>
+  <h1>Goblins Farm 1.6: 4x battle speed, phone status and village screenshots</h1>
+  <p>The 1.6 line is about the bot looking after itself. It taps the new 4x speed button, handles Connection lost dialogs and slow emulators, and tells your phone what it actually has in storage.</p>
+</div>
+
+
+<main class="dn-main">
+
+<article class="dn-prose dn-post">
+<section class="dn-version" id="v1-6-0">
+<h2>Version 1.6.0<time>27 November 2026</time></h2>
+<h3 class="k-new">New</h3><ul><li><strong>Battles finish at 4x speed.</strong> Clash of Clans now shows a speed button for the last minute of a battle; the bot taps it (1x &rarr; 4x) so the final minute takes about 15 seconds. Turn it off with <code>"battle_speed_up": false</code> in settings.json.</li><li><strong>A picture of your village when the farm is done.</strong> The "target reached" notification now carries a screenshot of the village, so you can see the full storages from your phone. ntfy keeps the image for 3 hours. Turn it off with <code>"ntfy_send_screenshot": false</code> in settings.json.</li><li><strong>Targets go up to the new storage sizes.</strong> The Farm tab sliders now reach 33,000,000 gold and elixir and 530,000 dark elixir (were 31,000,000 and 500,000).</li></ul><h3 class="k-fixed">Fixes</h3><ul><li><strong>Phone buttons no longer fire on their own.</strong> Every time the connection to ntfy dropped and came back, old Stop / Start / Status taps from the last 12 hours were replayed &mdash; stopping a running farm or force-restarting the game hours later. Each tap now runs exactly once, and taps older than 10 minutes are ignored.</li><li><strong>Builder Base cards no longer show main village numbers.</strong> After a main village run the Builder Base tab showed that run's gold and elixir (for example 21,860,950 gold against a 6.5M storage). Each base now keeps its own readings.</li><li><strong>Status on your phone shows your resources.</strong> The Status button used to answer with a debug line whose gold and elixir always read 0. It now shows current gold / elixir / dark against your targets, how fresh the reading is, attacks and skips, and what the run has gained so far. Numbers start fresh each time you press Start.</li><li><strong>A crash now reaches your phone.</strong> If the bot stops unexpectedly you get a notification instead of silence.</li><li><strong>A slow emulator no longer kills the run.</strong> When BlueStacks stopped answering for ~30 seconds the bot crashed. It now reconnects and carries on, and only stops (with a notification) if the emulator stays dead.</li><li><strong>"Connection lost" dialogs are handled.</strong> The bot used to keep farming the frozen screen behind the dialog; it now taps Try Again / Reload and waits for the game to come back.</li><li><strong>Finished battles are noticed straight away.</strong> The Return Home button shrank slightly in a game update, so some battles sat on the results screen for 3 minutes before the bot moved on.</li><li><strong>Skipping a base works every time.</strong> The Next button was recognised by its gold cost, which changes; about one skip in four missed and the attack was abandoned.</li><li><strong>Star Bonus chests no longer trip the bot up.</strong> After a battle the game takes about 30 seconds to fill the star bar before the chest appears. The bot used to tap around the village while waiting, lose the next attack when the chest arrived mid-way, and could mistake the chest opening for a Builder Base battle. It now waits for the chest, claims it and carries on.</li><li><strong>Recovery no longer misfires.</strong> The "stuck" check tapped the screen before every attack after the first five minutes, and repeated failed attacks never led to a game restart.</li></ul>
+</section>
+<p class="dn-back"><a href="../dev-notes/">All releases on the timeline</a></p>
+</article>
+
+</main>
+
+<footer class="dn-foot">
+  <div class="dn-foot-in">
+    <nav aria-label="Footer">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="mailto:support@goblinsfarm.com">Contact</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, sponsored by, or specifically approved by Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+  </div>
+</footer>
+
+</body>
+</html>

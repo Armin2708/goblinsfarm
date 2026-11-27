@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblins Farm Dev Notes — Every Release of the Clash of Clans Bot</title>
+<meta name="description" content="The release history of the Goblins Farm Clash of Clans bot: every version, its date, what was added and what was fixed, from the first build in March 2026 to the current one.">
+<link rel="canonical" href="https://goblinsfarm.com/dev-notes/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Goblins Farm Dev Notes — Every Release of the Clash of Clans Bot">
+<meta property="og:description" content="The release history of the Goblins Farm Clash of Clans bot: every version, its date, what was added and what was fixed, from the first build in March 2026 to the current one.">
+<meta property="og:url" content="https://goblinsfarm.com/dev-notes/">
+<meta property="og:site_name" content="Goblins Farm">
+<meta property="og:image" content="https://goblinsfarm.com/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Goblins Farm — Dev notes" href="https://goblinsfarm.com/dev-notes/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/devnotes.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goblinsfarm.com/#organization","name":"Goblins Farm","alternateName":["GoblinsFarm","Goblins Farm bot","Goblins Farm team"],"url":"https://goblinsfarm.com/","logo":{"@type":"ImageObject","@id":"https://goblinsfarm.com/#logo","url":"https://goblinsfarm.com/assets/logo.png"},"description":"Goblins Farm is a Clash of Clans farming bot for Windows and macOS that reads the screen and plays inside the free BlueStacks emulator. It also publishes a free, independent Clash of Clans wiki.","foundingDate":"2026","sameAs":["https://github.com/GoblinsFarm"],"knowsAbout":["Clash of Clans","Clash of Clans farming","Town Hall upgrade costs","Clash of Clans loot mechanics","game automation","BlueStacks"]},{"@type":"WebSite","@id":"https://goblinsfarm.com/#website","url":"https://goblinsfarm.com/","name":"Goblins Farm","description":"Free independent Clash of Clans wiki, tutorials and game data, plus the Goblins Farm farming bot for Windows and macOS.","publisher":{"@id":"https://goblinsfarm.com/#organization"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goblinsfarm.com/"},{"@type":"ListItem","position":2,"name":"Dev notes"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are updates free?","acceptedAnswer":{"@type":"Answer","text":"Yes. A licence is a one-time payment and covers every later version. Your key carries over when you update; there is nothing to buy or activate again."}},{"@type":"Question","name":"How do I get a new version?","acceptedAnswer":{"@type":"Answer","text":"The app checks for a newer release when it starts and offers to install it. You can also press Check for Updates in Settings, or download the installer from the home page."}},{"@type":"Question","name":"Why are so many releases fixes?","acceptedAnswer":{"@type":"Answer","text":"The bot reads the game's screen, so when Clash of Clans moves a button or adds a screen, something stops working until the bot is taught the new layout. Most fix releases here follow a game update by a few days."}}]}</script>
+<script defer src="/assets/ph.js"></script>
+</head>
+<body>
+<svg class="dn-defs" aria-hidden="true" width="0" height="0">
+  <symbol id="dn-new" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="#f5a800" stroke="#7a4e00" stroke-width="8"/><circle cx="50" cy="50" r="25" fill="none" stroke="#c98200" stroke-width="8"/></symbol>
+  <symbol id="dn-changed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#d63fb8" stroke="#5f1457" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#f6b6ea" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="dn-fixed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#2a2140" stroke="#0d0918" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#7d6aa8" stroke-width="7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="dn-bar">
+  <div class="dn-bar-in">
+    <a class="dn-brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="dn-nav" aria-label="Site">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/" aria-current="page">Dev notes</a>
+    </nav>
+    <a class="dn-cta" href="../#pricing">Get the bot</a>
+  </div>
+</header>
+
+
+<div class="dn-hero"><img src="../assets/app-farm.png" alt="The Goblins Farm app on its Farm tab, showing gold, elixir and dark elixir targets" width="1000" height="679" decoding="async"></div>
+<div class="dn-title">
+  <h1>Goblins Farm Dev Notes</h1>
+  <p>Every release of the app, newest first. What was added, what broke when the game changed and how it was fixed, taken from the changelog that ships with the app.</p>
+  <dl class="dn-totals">
+    <div><dt>Releases</dt><dd>30</dd></div>
+    <div class="k-new"><dt><svg aria-hidden="true"><use href="#dn-new"/></svg>New features</dt><dd>22</dd></div>
+    <div class="k-changed"><dt><svg aria-hidden="true"><use href="#dn-changed"/></svg>Improvements</dt><dd>22</dd></div>
+    <div class="k-fixed"><dt><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Fixes</dt><dd>39</dd></div>
+  </dl>
+</div>
+
+
+<main class="dn-main">
+
+<section class="tl" aria-label="Release timeline, newest first">
+  <svg class="tl-spout" viewBox="0 0 240 150" aria-hidden="true">
+    <defs>
+      <linearGradient id="tl-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f062c8"/><stop offset="1" stop-color="#8d3fe0"/></linearGradient>
+      <clipPath id="tl-flask"><path transform="translate(58 52) rotate(125)" d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74Z"/></clipPath>
+    </defs>
+    <rect class="tl-stream" x="114" y="94" width="12" height="56" rx="5" fill="#e45cc9"/>
+    <path class="tl-sheen" d="M117.5 100 V150" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(58 52) rotate(125)">
+      <path d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74Z" fill="#fff"/>
+    </g>
+    <rect x="0" y="60" width="240" height="90" fill="url(#tl-liq)" clip-path="url(#tl-flask)"/>
+    <g transform="translate(58 52) rotate(125)" fill="none" stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-11 -74 V-36 A40 40 0 1 0 11 -36 V-74"/>
+      <path d="M-16 -76 H16" stroke-width="7"/>
+      <path d="M-24 6 A26 26 0 0 0 -8 28" stroke="#fff" stroke-opacity=".7" stroke-width="4"/>
+    </g>
+  </svg>
+
+  <ol class="tl-track">
+    <li class="tl-pipe" aria-hidden="true"><span class="tl-liquid"></span></li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-6.html"><b>1.6</b><span>4x battle speed and phone status</span><small>27 Nov 2026</small></a>
+    </li>
+    <li class="tl-row side-l k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-6.html#v1-6-0">Version 1.6.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Battles finish at 4x speed</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>A picture of your village when the farm is done</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Targets go up to the new storage sizes</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Phone buttons no longer fire on their own</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-6.html#v1-6-0">And 9 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-11-27">27 Nov 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>3</b> new</li><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>10</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-5.html"><b>1.5</b><span>Builder Base farming</span><small>22 Aug 2026 to 22 Nov 2026</small></a>
+    </li>
+    <li class="tl-row side-r k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-8">Version 1.5.8</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Star Bonus chests are opened and claimed (Clash of Clans 19.32)</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-8">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-11-22">22 Nov 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>1</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-7">Version 1.5.7</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>No more "nothing detected" on the first start</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Find a Match / Start Battle are more patient</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-7">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-11-08">8 Nov 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>2</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-6">Version 1.5.6</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Works with the new Clash of Clans UI (18.647)</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Resources read correctly again</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>New screens handled</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Builder Base travel and elixir cart</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-6">And 1 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-10-17">17 Oct 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>5</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-changed">
+      <article class="tl-card">
+        <p class="tl-tag">Improvements</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-5">Version 1.5.5</a></h2>
+        <ul class="tl-items">
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Builder Base: choose when to stop</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-5">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-changed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-26">26 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>1</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-4">Version 1.5.4</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>No more restart loops after slow matchmaking</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Scout and battle screens are no longer confused</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Enemy loot amounts read correctly</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-4">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-25">25 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>3</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-3">Version 1.5.3</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>No more "Python quit unexpectedly" on exit</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Update prompts work again</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-3">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-23">23 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>2</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-changed">
+      <article class="tl-card">
+        <p class="tl-tag">Improvements</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-2">Version 1.5.2</a></h2>
+        <ul class="tl-items">
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Base selector shows padlocks</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>License enforcement moved into the farming engine itself, covering every start path (app, command line, phone remote-start)</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-2">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-changed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-23">23 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-1">Version 1.5.1</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>The camera now force-zooms out at start</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Elixir cart claiming is reliable</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Builder Base boat navigation matches across zoom levels</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-1">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-22">22 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>3</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-5.html#v1-5-0">Version 1.5.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>New Builder Base mode</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Base-aware navigation</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>One-time template capture</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Main Base and Builder Base are separate licenses</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-5.html#v1-5-0">And 3 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-22">22 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>3</b> new</li><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>2</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-4.html"><b>1.4</b><span>A new name, licences and guided setup</span><small>18 Aug 2026 to 22 Aug 2026</small></a>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-4.html#v1-4-3">Version 1.4.3</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>License activation is resilient on flaky networks</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-4.html#v1-4-3">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-22">22 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>1</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-changed">
+      <article class="tl-card">
+        <p class="tl-tag">Improvements</p>
+        <h2><a href="goblins-farm-1-4.html#v1-4-2">Version 1.4.2</a></h2>
+        <ul class="tl-items">
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>The app is now named Goblins Farm everywhere</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>License keys are emailed on purchase</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-4.html#v1-4-2">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-changed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-21">21 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-changed">
+      <article class="tl-card">
+        <p class="tl-tag">Improvements</p>
+        <h2><a href="goblins-farm-1-4.html#v1-4-1">Version 1.4.1</a></h2>
+        <ul class="tl-items">
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>New payment and licensing backend</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Signed and notarized macOS app</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-4.html#v1-4-1">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-changed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-21">21 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-4.html#v1-4-0">Version 1.4.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Goblins Farm branding</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>License activation</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Redesigned onboarding</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>ADB Auto-Detect button in Settings</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-4.html#v1-4-0">And 3 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-08-18">18 Aug 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>5</b> new</li><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-3.html"><b>1.3</b><span>Phone notifications and remote control</span><small>18 Jun 2026 to 18 Jul 2026</small></a>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-3.html#v1-3-2">Version 1.3.2</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Farming works again after the game's Attack! button art change</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>The "disconnected due to inactivity" dialog is now dismissed</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Slow PCs no longer get stuck in a restart loop</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>A game left in the background is brought to the front</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-3.html#v1-3-2">And 1 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-07-18">18 Jul 2026</time>
+        
+<ul class="tl-loot"><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>1</b> improved</li><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>4</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-3.html#v1-3-1">Version 1.3.1</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Remote commands no longer drop or disconnect every ~17s</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-3.html#v1-3-1">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-07-18">18 Jul 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>1</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-l k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-3.html#v1-3-0">Version 1.3.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Phone notifications + remote control (ntfy.sh)</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Remote commands</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Easy phone setup</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Notifications are now phone-first via ntfy</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-3.html#v1-3-0">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-06-18">18 Jun 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>3</b> new</li><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>1</b> improved</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-2.html"><b>1.2</b><span>Dark Elixir farming and instant Stop</span><small>17 Jun 2026</small></a>
+    </li>
+    <li class="tl-row side-r k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-2.html#v1-2-0">Version 1.2.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Dark Elixir farming</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Resource targets are sliders now</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Stop-mode switch</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Live "Steps" feed</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-2.html#v1-2-0">And 9 more in the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-06-17">17 Jun 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>4</b> new</li><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>7</b> improved</li><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>2</b> fixed</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-era">
+      <a href="goblins-farm-1-1.html"><b>1.0</b><span>The first builds</span><small>18 Mar 2026 to 17 Jun 2026</small></a>
+    </li>
+    <li class="tl-row side-l k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-1.html#v1-1-0">Version 1.1.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Stable Windows + macOS builds on the template-based runtime</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-1.html#v1-1-0">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-06-17">17 Jun 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>1</b> new</li>
+</ul>
+      </div>
+    </li>
+    <li class="tl-row side-r k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-1.html#v1-0-4-to-1-0-10">Version 1.0.4 to 1.0.10</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>Faster screen reading</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>A trained object detector was tried and dropped</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>The macOS app starts and stays up</li>
+          <li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg>Dark mode, and a window that fits the screen</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-1.html#v1-0-4-to-1-0-10">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-06-12">12 Jun 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>1</b> new</li><li class="k-changed"><svg aria-hidden="true"><use href="#dn-changed"/></svg><b>2</b> improved</li><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>1</b> fixed</li>
+</ul><p class="tl-builds">7 builds</p>
+      </div>
+    </li>
+    <li class="tl-row side-l k-fixed">
+      <article class="tl-card">
+        <p class="tl-tag">Fixes</p>
+        <h2><a href="goblins-farm-1-1.html#v1-0-1-to-1-0-3">Version 1.0.1 to 1.0.3</a></h2>
+        <ul class="tl-items">
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>Stability fixes</li>
+          <li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg>The packaged app can save its own screen templates</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-1.html#v1-0-1-to-1-0-3">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-fixed"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-03-27">27 Mar 2026</time>
+        
+<ul class="tl-loot"><li class="k-fixed"><svg aria-hidden="true"><use href="#dn-fixed"/></svg><b>2</b> fixed</li>
+</ul><p class="tl-builds">3 builds</p>
+      </div>
+    </li>
+    <li class="tl-row side-r k-new">
+      <article class="tl-card">
+        <p class="tl-tag">New features</p>
+        <h2><a href="goblins-farm-1-1.html#v1-0-0">Version 1.0.0</a></h2>
+        <ul class="tl-items">
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>The first build, macOS only</li>
+          <li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg>A setup wizard on first run</li>
+        </ul>
+        <a class="tl-more" href="goblins-farm-1-1.html#v1-0-0">Read the full notes</a>
+      </article>
+      <span class="tl-node" aria-hidden="true"><svg><use href="#dn-new"/></svg></span>
+      <div class="tl-side">
+        <time datetime="2026-03-18">18 Mar 2026</time>
+        
+<ul class="tl-loot"><li class="k-new"><svg aria-hidden="true"><use href="#dn-new"/></svg><b>2</b> new</li>
+</ul>
+      </div>
+    </li>
+  </ol>
+
+  <div class="tl-pool" aria-hidden="true">
+    <svg viewBox="0 0 240 110">
+      <path d="M30 14 H210 L196 96 Q194 104 186 104 H54 Q46 104 44 96Z" fill="#fff" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+      <path class="tl-pool-liq" d="M40 46 Q80 34 120 46 T200 46 L193 94 Q192 99 187 99 H53 Q48 99 47 94Z" fill="url(#tl-liq)"/>
+      <rect x="22" y="6" width="196" height="14" rx="5" fill="#141414"/>
+    </svg>
+  </div>
+  <p class="tl-start">First build, 18 March 2026</p>
+</section>
+
+<section class="dn-lines" aria-labelledby="lines-h">
+  <h2 id="lines-h">Full notes by release line</h2>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-6.html">
+    <span class="dn-thumb" aria-hidden="true">1.6</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.6.0</span><time>27 November 2026</time></span>
+      <b>Goblins Farm 1.6: 4x battle speed, phone status and village screenshots</b>
+      <span class="dn-blurb">The 1.6 line is about the bot looking after itself. It taps the new 4x speed button, handles Connection lost dialogs and slow emulators, and tells your phone what it actually has in storage.</span>
+    </span>
+  </a>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-5.html">
+    <span class="dn-thumb" aria-hidden="true">1.5</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.5.0 to 1.5.8</span><time>22 November 2026</time></span>
+      <b>Goblins Farm 1.5: Builder Base farming</b>
+      <span class="dn-blurb">1.5 added a second village. The bot learned to sail to the Builder Base, claim the elixir cart and fight both battle stages, then spent eight releases keeping up with a redesigned game interface.</span>
+    </span>
+  </a>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-4.html">
+    <span class="dn-thumb" aria-hidden="true">1.4</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.4.0 to 1.4.3</span><time>22 August 2026</time></span>
+      <b>Goblins Farm 1.4: a new name, licences and guided setup</b>
+      <span class="dn-blurb">1.4 is where the project became Goblins Farm: a name, a logo, a licence you buy once, a setup wizard that finds the emulator for you, and a macOS app that opens without security warnings.</span>
+    </span>
+  </a>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-3.html">
+    <span class="dn-thumb" aria-hidden="true">1.3</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.3.0 to 1.3.2</span><time>18 July 2026</time></span>
+      <b>Goblins Farm 1.3: phone notifications and remote control</b>
+      <span class="dn-blurb">1.3 put the bot on your phone. Updates arrive as notifications and the buttons on them stop, start or restart the farm, with no account and no server to run.</span>
+    </span>
+  </a>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-2.html">
+    <span class="dn-thumb" aria-hidden="true">1.2</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.2.0</span><time>17 June 2026</time></span>
+      <b>Goblins Farm 1.2: Dark Elixir farming and instant Stop</b>
+      <span class="dn-blurb">1.2 made it a three-resource farmer. Dark Elixir joined gold and elixir, targets became sliders, and Stop started meaning stop now rather than after this attack.</span>
+    </span>
+  </a>
+  <a class="dn-line" href="../dev-notes/goblins-farm-1-1.html">
+    <span class="dn-thumb" aria-hidden="true">1.0</span>
+    <span class="dn-line-text">
+      <span class="dn-meta"><span class="dn-pill">Dev notes &ndash; 1.0.0 to 1.1.0</span><time>17 June 2026</time></span>
+      <b>Goblins Farm 1.0 and 1.1: the first builds</b>
+      <span class="dn-blurb">The first three months, before there was a changelog. A macOS-only build, an experiment with a trained object detector that was dropped, and the first Windows installer.</span>
+    </span>
+  </a>
+</section>
+
+<section class="dn-prose">
+<h2 id="what-this-is">What this is</h2>
+<p>These are the notes that ship with each version of the app, grouped by release line. They are written for the people who run the bot, so they say what you will notice rather than what changed in the code.</p><p>For changes to the game itself, read from its data files, see the <a href="../patch-notes/">patch notes</a>. There is an <a href="feed.xml">RSS feed</a> for this section.</p>
+<h2 id="faq">Frequently asked</h2>
+<h3>Are updates free?</h3>
+<p>Yes. A licence is a one-time payment and covers every later version. Your key carries over when you update; there is nothing to buy or activate again.</p>
+<h3>How do I get a new version?</h3>
+<p>The app checks for a newer release when it starts and offers to install it. You can also press Check for Updates in Settings, or download the installer from the home page.</p>
+<h3>Why are so many releases fixes?</h3>
+<p>The bot reads the game's screen, so when Clash of Clans moves a button or adds a screen, something stops working until the bot is taught the new layout. Most fix releases here follow a game update by a few days.</p>
+</section>
+
+</main>
+
+<footer class="dn-foot">
+  <div class="dn-foot-in">
+    <nav aria-label="Footer">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="mailto:support@goblinsfarm.com">Contact</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, sponsored by, or specifically approved by Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+  </div>
+</footer>
+
+<script>
+/* The pipe fills as far as you have scrolled, and each release lights up when
+   the elixir reaches it. Without script, or with reduced motion, the pipe is
+   simply full and every release is lit. */
+(function(){
+  var track=document.querySelector('.tl-track');
+  if(!track||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var tl=track.parentNode, nodes=[].slice.call(track.querySelectorAll('.tl-node')), max=0;
+  document.documentElement.classList.add('tl-js');
+  function tick(){
+    var r=track.getBoundingClientRect();
+    var front=Math.min(r.height,Math.max(0,innerHeight*.6-r.top));
+    if(front<=max)return;
+    max=front;
+    track.style.setProperty('--fill',max+'px');
+    nodes.forEach(function(n){
+      if(!n.classList.contains('wet')&&n.parentNode.offsetTop+n.offsetTop+14<=max)n.classList.add('wet');
+    });
+    if(max>=r.height-2)tl.classList.add('full');
+  }
+  addEventListener('scroll',tick,{passive:true});
+  addEventListener('resize',function(){max=0;tick();});
+  tick();
+})();
+</script>
+
+</body>
+</html>

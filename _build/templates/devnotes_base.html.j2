@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.head_title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ site.base_url }}{{ page.url }}">
+<meta property="og:type" content="{{ page.og_type|default('article') }}">
+<meta property="og:title" content="{{ page.head_title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ site.base_url }}{{ page.url }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:image" content="{{ site.base_url }}/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+{%- if page.feed %}
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }} — {{ page.feed.title }}" href="{{ site.base_url }}/{{ page.feed.folder }}/feed.xml">
+{%- endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ rel }}assets/devnotes.css">
+{%- for block in page.jsonld %}
+<script type="application/ld+json">{{ block }}</script>
+{%- endfor %}
+<script defer src="/assets/ph.js"></script>
+</head>
+<body>
+{#- The three resource marks every page in this section uses as its colour key:
+    gold for what is new, elixir for what changed, dark elixir for what was fixed. #}
+<svg class="dn-defs" aria-hidden="true" width="0" height="0">
+  <symbol id="dn-new" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="#f5a800" stroke="#7a4e00" stroke-width="8"/><circle cx="50" cy="50" r="25" fill="none" stroke="#c98200" stroke-width="8"/></symbol>
+  <symbol id="dn-changed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#d63fb8" stroke="#5f1457" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#f6b6ea" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="dn-fixed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#2a2140" stroke="#0d0918" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#7d6aa8" stroke-width="7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="dn-bar">
+  <div class="dn-bar-in">
+    <a class="dn-brand" href="{{ rel }}"><img src="{{ rel }}assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="dn-nav" aria-label="Site">
+      {%- for item in site.nav if item.section != 'product' %}
+      <a href="{{ rel }}{{ item.href }}">{{ item.label }}</a>
+      {%- endfor %}
+      <a href="{{ rel }}dev-notes/" aria-current="page">Dev notes</a>
+    </nav>
+    <a class="dn-cta" href="{{ rel }}#pricing">Get the bot</a>
+  </div>
+</header>
+
+{% block hero %}{% endblock %}
+
+<main class="dn-main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="dn-foot">
+  <div class="dn-foot-in">
+    <nav aria-label="Footer">
+      <a href="{{ rel }}wiki/">Wiki</a>
+      <a href="{{ rel }}tutorials/">Tutorials</a>
+      <a href="{{ rel }}blog/">Blog</a>
+      <a href="{{ rel }}news/">News</a>
+      <a href="{{ rel }}patch-notes/">Patch notes</a>
+      <a href="{{ rel }}dev-notes/">Dev notes</a>
+      <a href="{{ rel }}guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="mailto:support@goblinsfarm.com">Contact</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, sponsored by, or specifically approved by Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

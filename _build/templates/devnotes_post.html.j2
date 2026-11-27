@@ -1,0 +1,22 @@
+{% extends "devnotes_base.html.j2" %}
+
+{% block hero %}
+<div class="dn-title dn-title-post">
+  <p class="dn-crumb"><a href="{{ rel }}dev-notes/">Dev notes</a></p>
+  <p class="dn-meta">{% for t in page.tags or [] %}<span class="dn-pill">Versions {{ t.label }}</span>{% endfor %}<time datetime="{{ page.iso_updated }}">{{ page.updated }}</time></p>
+  <h1>{{ page.h1 }}</h1>
+  <p>{{ page.summary }}</p>
+</div>
+{% endblock %}
+
+{% block content %}
+<article class="dn-prose dn-post">
+{%- for s in page.sections %}
+<section class="dn-version" id="{{ s.id }}">
+<h2>{{ s.h }}{% if s.date_label %}<time>{{ s.date_label }}</time>{% endif %}</h2>
+{{ s.body }}
+</section>
+{%- endfor %}
+<p class="dn-back"><a href="{{ rel }}dev-notes/">All releases on the timeline</a></p>
+</article>
+{% endblock %}

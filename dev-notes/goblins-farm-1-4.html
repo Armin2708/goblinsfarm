@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblins Farm 1.4 Dev Notes — New Name, Licences and Guided Setup</title>
+<meta name="description" content="What changed across Goblins Farm 1.4.0 to 1.4.3: the Goblins Farm name and logo, one-time licence activation, a six-step setup wizard, and a signed and notarized macOS app.">
+<link rel="canonical" href="https://goblinsfarm.com/dev-notes/goblins-farm-1-4.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Goblins Farm 1.4 Dev Notes — New Name, Licences and Guided Setup">
+<meta property="og:description" content="What changed across Goblins Farm 1.4.0 to 1.4.3: the Goblins Farm name and logo, one-time licence activation, a six-step setup wizard, and a signed and notarized macOS app.">
+<meta property="og:url" content="https://goblinsfarm.com/dev-notes/goblins-farm-1-4.html">
+<meta property="og:site_name" content="Goblins Farm">
+<meta property="og:image" content="https://goblinsfarm.com/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Goblins Farm — Dev notes" href="https://goblinsfarm.com/dev-notes/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/devnotes.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goblinsfarm.com/#organization","name":"Goblins Farm","alternateName":["GoblinsFarm","Goblins Farm bot","Goblins Farm team"],"url":"https://goblinsfarm.com/","logo":{"@type":"ImageObject","@id":"https://goblinsfarm.com/#logo","url":"https://goblinsfarm.com/assets/logo.png"},"description":"Goblins Farm is a Clash of Clans farming bot for Windows and macOS that reads the screen and plays inside the free BlueStacks emulator. It also publishes a free, independent Clash of Clans wiki.","foundingDate":"2026","sameAs":["https://github.com/GoblinsFarm"],"knowsAbout":["Clash of Clans","Clash of Clans farming","Town Hall upgrade costs","Clash of Clans loot mechanics","game automation","BlueStacks"]},{"@type":"WebSite","@id":"https://goblinsfarm.com/#website","url":"https://goblinsfarm.com/","name":"Goblins Farm","description":"Free independent Clash of Clans wiki, tutorials and game data, plus the Goblins Farm farming bot for Windows and macOS.","publisher":{"@id":"https://goblinsfarm.com/#organization"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goblinsfarm.com/"},{"@type":"ListItem","position":2,"name":"Dev notes","item":"https://goblinsfarm.com/dev-notes/"},{"@type":"ListItem","position":3,"name":"Goblins Farm 1.4: a new name, licences and guided setup"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Goblins Farm 1.4: a new name, licences and guided setup","description":"What changed across Goblins Farm 1.4.0 to 1.4.3: the Goblins Farm name and logo, one-time licence activation, a six-step setup wizard, and a signed and notarized macOS app.","url":"https://goblinsfarm.com/dev-notes/goblins-farm-1-4.html","dateModified":"2026-08-22","inLanguage":"en","isPartOf":{"@id":"https://goblinsfarm.com/#website"},"publisher":{"@id":"https://goblinsfarm.com/#organization"},"about":{"@type":"VideoGame","name":"Clash of Clans","publisher":"Supercell"},"author":{"@id":"https://goblinsfarm.com/#organization"}}</script>
+<script defer src="/assets/ph.js"></script>
+</head>
+<body>
+<svg class="dn-defs" aria-hidden="true" width="0" height="0">
+  <symbol id="dn-new" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="#f5a800" stroke="#7a4e00" stroke-width="8"/><circle cx="50" cy="50" r="25" fill="none" stroke="#c98200" stroke-width="8"/></symbol>
+  <symbol id="dn-changed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#d63fb8" stroke="#5f1457" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#f6b6ea" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="dn-fixed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#2a2140" stroke="#0d0918" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#7d6aa8" stroke-width="7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="dn-bar">
+  <div class="dn-bar-in">
+    <a class="dn-brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="dn-nav" aria-label="Site">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/" aria-current="page">Dev notes</a>
+    </nav>
+    <a class="dn-cta" href="../#pricing">Get the bot</a>
+  </div>
+</header>
+
+
+<div class="dn-title dn-title-post">
+  <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.4.0 to 1.4.3</span><time datetime="2026-08-22">22 August 2026</time></p>
+  <h1>Goblins Farm 1.4: a new name, licences and guided setup</h1>
+  <p>1.4 is where the project became Goblins Farm: a name, a logo, a licence you buy once, a setup wizard that finds the emulator for you, and a macOS app that opens without security warnings.</p>
+</div>
+
+
+<main class="dn-main">
+
+<article class="dn-prose dn-post">
+<section class="dn-version" id="v1-4-3">
+<h2>Version 1.4.3<time>22 August 2026</time></h2>
+<h3 class="k-fixed">Fixes</h3><ul><li><strong>License activation is resilient on flaky networks.</strong> Activation and validation now retry automatically and fall back to IPv4-only when a network advertises broken IPv6, which previously caused "handshake timed out" errors.</li></ul>
+</section>
+<section class="dn-version" id="v1-4-2">
+<h2>Version 1.4.2<time>21 August 2026</time></h2>
+<h3 class="k-changed">Changes</h3><ul><li><strong>The app is now named Goblins Farm everywhere.</strong> The macOS app, DMG, Windows installer, window title, and About dialog no longer use the old ClashOfClansBot name.</li><li><strong>License keys are emailed on purchase</strong> in addition to being shown on the post-checkout page.</li></ul>
+</section>
+<section class="dn-version" id="v1-4-1">
+<h2>Version 1.4.1<time>21 August 2026</time></h2>
+<h3 class="k-changed">Changes</h3><ul><li><strong>New payment and licensing backend.</strong> Licenses are now issued by our own license service at api.goblinsfarm.com after checkout, with per-device activation you can release yourself (no more third-party license portal). Keys look like GF-XXXX-XXXX-XXXX-XXXX.</li><li><strong>Signed and notarized macOS app.</strong> The app and installer are signed with a Developer ID certificate and notarized by Apple, so macOS opens them without security warnings.</li></ul>
+</section>
+<section class="dn-version" id="v1-4-0">
+<h2>Version 1.4.0<time>18 August 2026</time></h2>
+<h3 class="k-new">New</h3><ul><li><strong>Goblins Farm branding.</strong> New goblin logo and app icon across the app, installer, and website (goblinsfarm.com).</li><li><strong>License activation.</strong> One-time purchase, activated on a single device, with a 14-day offline grace window. The Buy button opens store.goblinsfarm.com.</li><li><strong>Redesigned onboarding.</strong> Six clear steps: welcome, emulator install, one-click ADB auto-detect and connect, phone notifications with QR code, license activation, and a first-run guide.</li><li><strong>ADB Auto-Detect button in Settings.</strong> One click scans the emulator's ADB ports, connects, and saves the address and resolution.</li><li><strong>Instant Start feedback.</strong> Clicking Start pushes a notification to your phone immediately, and clicking it again reports "already running" instead of doing nothing.</li></ul><h3 class="k-changed">Changes</h3><ul><li><strong>Quitting is instant.</strong> Closing the window kills the capture subprocesses and exits immediately, even mid-attack (previously up to ~15s of waits).</li><li><strong>Update checks moved.</strong> The app now checks the public GoblinsFarm/goblinsfarm repository for new releases.</li></ul>
+</section>
+<p class="dn-back"><a href="../dev-notes/">All releases on the timeline</a></p>
+</article>
+
+</main>
+
+<footer class="dn-foot">
+  <div class="dn-foot-in">
+    <nav aria-label="Footer">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="mailto:support@goblinsfarm.com">Contact</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, sponsored by, or specifically approved by Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+  </div>
+</footer>
+
+</body>
+</html>

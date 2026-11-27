@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goblins Farm 1.3 Dev Notes — Phone Notifications and Remote Control</title>
+<meta name="description" content="What changed across Goblins Farm 1.3.0 to 1.3.2: phone notifications through ntfy, Stop / Start / Restart / Status from your phone, and fixes for restart loops on slow PCs.">
+<link rel="canonical" href="https://goblinsfarm.com/dev-notes/goblins-farm-1-3.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Goblins Farm 1.3 Dev Notes — Phone Notifications and Remote Control">
+<meta property="og:description" content="What changed across Goblins Farm 1.3.0 to 1.3.2: phone notifications through ntfy, Stop / Start / Restart / Status from your phone, and fixes for restart loops on slow PCs.">
+<meta property="og:url" content="https://goblinsfarm.com/dev-notes/goblins-farm-1-3.html">
+<meta property="og:site_name" content="Goblins Farm">
+<meta property="og:image" content="https://goblinsfarm.com/assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/assets/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Goblins Farm — Dev notes" href="https://goblinsfarm.com/dev-notes/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/devnotes.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goblinsfarm.com/#organization","name":"Goblins Farm","alternateName":["GoblinsFarm","Goblins Farm bot","Goblins Farm team"],"url":"https://goblinsfarm.com/","logo":{"@type":"ImageObject","@id":"https://goblinsfarm.com/#logo","url":"https://goblinsfarm.com/assets/logo.png"},"description":"Goblins Farm is a Clash of Clans farming bot for Windows and macOS that reads the screen and plays inside the free BlueStacks emulator. It also publishes a free, independent Clash of Clans wiki.","foundingDate":"2026","sameAs":["https://github.com/GoblinsFarm"],"knowsAbout":["Clash of Clans","Clash of Clans farming","Town Hall upgrade costs","Clash of Clans loot mechanics","game automation","BlueStacks"]},{"@type":"WebSite","@id":"https://goblinsfarm.com/#website","url":"https://goblinsfarm.com/","name":"Goblins Farm","description":"Free independent Clash of Clans wiki, tutorials and game data, plus the Goblins Farm farming bot for Windows and macOS.","publisher":{"@id":"https://goblinsfarm.com/#organization"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goblinsfarm.com/"},{"@type":"ListItem","position":2,"name":"Dev notes","item":"https://goblinsfarm.com/dev-notes/"},{"@type":"ListItem","position":3,"name":"Goblins Farm 1.3: phone notifications and remote control"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Goblins Farm 1.3: phone notifications and remote control","description":"What changed across Goblins Farm 1.3.0 to 1.3.2: phone notifications through ntfy, Stop / Start / Restart / Status from your phone, and fixes for restart loops on slow PCs.","url":"https://goblinsfarm.com/dev-notes/goblins-farm-1-3.html","dateModified":"2026-07-18","inLanguage":"en","isPartOf":{"@id":"https://goblinsfarm.com/#website"},"publisher":{"@id":"https://goblinsfarm.com/#organization"},"about":{"@type":"VideoGame","name":"Clash of Clans","publisher":"Supercell"},"author":{"@id":"https://goblinsfarm.com/#organization"}}</script>
+<script defer src="/assets/ph.js"></script>
+</head>
+<body>
+<svg class="dn-defs" aria-hidden="true" width="0" height="0">
+  <symbol id="dn-new" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="#f5a800" stroke="#7a4e00" stroke-width="8"/><circle cx="50" cy="50" r="25" fill="none" stroke="#c98200" stroke-width="8"/></symbol>
+  <symbol id="dn-changed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#d63fb8" stroke="#5f1457" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#f6b6ea" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="dn-fixed" viewBox="0 0 100 100"><path d="M50 6C50 6 18 44 18 66a32 32 0 0 0 64 0C82 44 50 6 50 6Z" fill="#2a2140" stroke="#0d0918" stroke-width="8"/><path d="M38 62a12 14 0 0 0 10 16" fill="none" stroke="#7d6aa8" stroke-width="7" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="dn-bar">
+  <div class="dn-bar-in">
+    <a class="dn-brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="dn-nav" aria-label="Site">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/" aria-current="page">Dev notes</a>
+    </nav>
+    <a class="dn-cta" href="../#pricing">Get the bot</a>
+  </div>
+</header>
+
+
+<div class="dn-title dn-title-post">
+  <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.3.0 to 1.3.2</span><time datetime="2026-07-18">18 July 2026</time></p>
+  <h1>Goblins Farm 1.3: phone notifications and remote control</h1>
+  <p>1.3 put the bot on your phone. Updates arrive as notifications and the buttons on them stop, start or restart the farm, with no account and no server to run.</p>
+</div>
+
+
+<main class="dn-main">
+
+<article class="dn-prose dn-post">
+<section class="dn-version" id="v1-3-2">
+<h2>Version 1.3.2<time>18 July 2026</time></h2>
+<h3 class="k-fixed">Fixes</h3><ul><li><strong>Farming works again after the game's Attack! button art change.</strong> The star-bonus / loot-cart overlay on the Attack! button broke village detection, leaving the bot stuck at "Cannot reach village" with restart loops. Detection now keys on the stable button text and keeps the old artwork as a fallback.</li><li><strong>The "disconnected due to inactivity" dialog is now dismissed.</strong> The bot taps RELOAD GAME instead of force-restarting the app.</li><li><strong>Slow PCs no longer get stuck in a restart loop.</strong> After launching or restarting the game, the bot now waits up to 90s (configurable <code>game_load_timeout</code>) for the village to load &mdash; exiting early on fast machines &mdash; instead of restarting a game that was still loading.</li><li><strong>A game left in the background is brought to the front</strong> instead of being treated as stuck and restarted.</li></ul><h3 class="k-changed">Improvements</h3><ul><li>When the screen can't be identified, the bot saves a diagnostic screenshot with template match scores (last 5 kept under <code>debug/</code>), making "stuck at UNKNOWN" reports much easier to fix.</li></ul>
+</section>
+<section class="dn-version" id="v1-3-1">
+<h2>Version 1.3.1<time>18 July 2026</time></h2>
+<h3 class="k-fixed">Fixes</h3><ul><li><strong>Remote commands no longer drop or disconnect every ~17s.</strong> The ntfy command listener timed out its stream faster than ntfy sends keepalives, which permanently broke the connection each cycle and silently lost any Stop / Start / Restart / Status sent from the phone during the gap. The listener now out-waits keepalives, reconnects cleanly, and resumes the stream with <code>since=</code> so commands sent while reconnecting are still delivered.</li></ul>
+</section>
+<section class="dn-version" id="v1-3-0">
+<h2>Version 1.3.0<time>18 June 2026</time></h2>
+<h3 class="k-new">New</h3><ul><li><strong>Phone notifications + remote control (ntfy.sh).</strong> Get bot updates on your phone and Stop / Start / Restart the bot right from the notification &mdash; no account, no server, no cost. Enable it under Settings &rarr; Notifications: the app generates a private topic, you subscribe once in the free ntfy app, and you're done.</li><li><strong>Remote commands.</strong> From your phone you can <code>stop</code>, <code>start</code>, <code>restart</code>, and ask for <code>status</code> (a live state + metrics summary pushed back to you). A remote <code>start</code>/<code>restart</code> first relaunches Clash of Clans fresh, so it recovers even if the game was left stuck or backgrounded (BlueStacks itself is left running).</li><li><strong>Easy phone setup.</strong> Settings shows App Store / Google Play links and your private topic with a one-tap <strong>Copy</strong> &mdash; paste it into ntfy to subscribe. On a Mac + iPhone, copy here and paste on the phone via Universal Clipboard (no typing). A QR of the topic is included as a scan-and-copy convenience.</li></ul><h3 class="k-changed">Improvements</h3><ul><li>Notifications are now phone-first via ntfy. The old Discord webhook notifier has been removed &mdash; ntfy covers it with less setup and two-way control.</li></ul>
+</section>
+<p class="dn-back"><a href="../dev-notes/">All releases on the timeline</a></p>
+</article>
+
+</main>
+
+<footer class="dn-foot">
+  <div class="dn-foot-in">
+    <nav aria-label="Footer">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="mailto:support@goblinsfarm.com">Contact</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, sponsored by, or specifically approved by Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+  </div>
+</footer>
+
+</body>
+</html>

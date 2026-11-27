@@ -1,0 +1,979 @@
+{
+ "hub": {
+  "h1": "Goblins Farm Dev Notes",
+  "head_title": "Goblins Farm Dev Notes — Every Release of the Clash of Clans Bot",
+  "description": "The release history of the Goblins Farm Clash of Clans bot: every version, its date, what was added and what was fixed, from the first build in March 2026 to the current one.",
+  "summary": "Every release of the app, newest first. What was added, what broke when the game changed and how it was fixed, taken from the changelog that ships with the app.",
+  "nav_label": "Release by release",
+  "feed_title": "Dev notes",
+  "priority": "0.7",
+  "faq": [
+   {
+    "q": "Are updates free?",
+    "a": "Yes. A licence is a one-time payment and covers every later version. Your key carries over when you update; there is nothing to buy or activate again."
+   },
+   {
+    "q": "How do I get a new version?",
+    "a": "The app checks for a newer release when it starts and offers to install it. You can also press Check for Updates in Settings, or download the installer from the home page."
+   },
+   {
+    "q": "Why are so many releases fixes?",
+    "a": "The bot reads the game's screen, so when Clash of Clans moves a button or adds a screen, something stops working until the bot is taught the new layout. Most fix releases here follow a game update by a few days."
+   }
+  ],
+  "updated": "27 November 2026",
+  "timeline": {
+   "first": "18 March 2026",
+   "latest": "1.6.0",
+   "releases": 30,
+   "totals": {
+    "new": 22,
+    "changed": 22,
+    "fixed": 39
+   },
+   "eras": [
+    {
+     "series": "1.6",
+     "sign": "4x battle speed and phone status",
+     "href": "goblins-farm-1-6.html",
+     "from": "27 Nov 2026",
+     "to": "27 Nov 2026",
+     "releases": [
+      {
+       "label": "1.6.0",
+       "date": "2026-11-27",
+       "date_label": "27 Nov 2026",
+       "href": "goblins-farm-1-6.html#v1-6-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 3,
+        "changed": 0,
+        "fixed": 10
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Battles finish at 4x speed"
+        },
+        {
+         "kind": "new",
+         "text": "A picture of your village when the farm is done"
+        },
+        {
+         "kind": "new",
+         "text": "Targets go up to the new storage sizes"
+        },
+        {
+         "kind": "fixed",
+         "text": "Phone buttons no longer fire on their own"
+        }
+       ],
+       "more": 9
+      }
+     ]
+    },
+    {
+     "series": "1.5",
+     "sign": "Builder Base farming",
+     "href": "goblins-farm-1-5.html",
+     "from": "22 Aug 2026",
+     "to": "22 Nov 2026",
+     "releases": [
+      {
+       "label": "1.5.8",
+       "date": "2026-11-22",
+       "date_label": "22 Nov 2026",
+       "href": "goblins-farm-1-5.html#v1-5-8",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 1
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "Star Bonus chests are opened and claimed (Clash of Clans 19.32)"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.7",
+       "date": "2026-11-08",
+       "date_label": "8 Nov 2026",
+       "href": "goblins-farm-1-5.html#v1-5-7",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "No more \"nothing detected\" on the first start"
+        },
+        {
+         "kind": "fixed",
+         "text": "Find a Match / Start Battle are more patient"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.6",
+       "date": "2026-10-17",
+       "date_label": "17 Oct 2026",
+       "href": "goblins-farm-1-5.html#v1-5-6",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 5
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "Works with the new Clash of Clans UI (18.647)"
+        },
+        {
+         "kind": "fixed",
+         "text": "Resources read correctly again"
+        },
+        {
+         "kind": "fixed",
+         "text": "New screens handled"
+        },
+        {
+         "kind": "fixed",
+         "text": "Builder Base travel and elixir cart"
+        }
+       ],
+       "more": 1
+      },
+      {
+       "label": "1.5.5",
+       "date": "2026-08-26",
+       "date_label": "26 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-5",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 1,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "Builder Base: choose when to stop"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.4",
+       "date": "2026-08-25",
+       "date_label": "25 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-4",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 3
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "No more restart loops after slow matchmaking"
+        },
+        {
+         "kind": "fixed",
+         "text": "Scout and battle screens are no longer confused"
+        },
+        {
+         "kind": "fixed",
+         "text": "Enemy loot amounts read correctly"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.3",
+       "date": "2026-08-23",
+       "date_label": "23 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-3",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "No more \"Python quit unexpectedly\" on exit"
+        },
+        {
+         "kind": "fixed",
+         "text": "Update prompts work again"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.2",
+       "date": "2026-08-23",
+       "date_label": "23 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-2",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 2,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "Base selector shows padlocks"
+        },
+        {
+         "kind": "changed",
+         "text": "License enforcement moved into the farming engine itself, covering every start path (app, command line, phone remote-start)"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.1",
+       "date": "2026-08-22",
+       "date_label": "22 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-1",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 3
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "The camera now force-zooms out at start"
+        },
+        {
+         "kind": "fixed",
+         "text": "Elixir cart claiming is reliable"
+        },
+        {
+         "kind": "fixed",
+         "text": "Builder Base boat navigation matches across zoom levels"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.5.0",
+       "date": "2026-08-22",
+       "date_label": "22 Aug 2026",
+       "href": "goblins-farm-1-5.html#v1-5-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 3,
+        "changed": 2,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "New Builder Base mode"
+        },
+        {
+         "kind": "new",
+         "text": "Base-aware navigation"
+        },
+        {
+         "kind": "new",
+         "text": "One-time template capture"
+        },
+        {
+         "kind": "changed",
+         "text": "Main Base and Builder Base are separate licenses"
+        }
+       ],
+       "more": 3
+      }
+     ]
+    },
+    {
+     "series": "1.4",
+     "sign": "A new name, licences and guided setup",
+     "href": "goblins-farm-1-4.html",
+     "from": "18 Aug 2026",
+     "to": "22 Aug 2026",
+     "releases": [
+      {
+       "label": "1.4.3",
+       "date": "2026-08-22",
+       "date_label": "22 Aug 2026",
+       "href": "goblins-farm-1-4.html#v1-4-3",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 1
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "License activation is resilient on flaky networks"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.4.2",
+       "date": "2026-08-21",
+       "date_label": "21 Aug 2026",
+       "href": "goblins-farm-1-4.html#v1-4-2",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 2,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "The app is now named Goblins Farm everywhere"
+        },
+        {
+         "kind": "changed",
+         "text": "License keys are emailed on purchase"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.4.1",
+       "date": "2026-08-21",
+       "date_label": "21 Aug 2026",
+       "href": "goblins-farm-1-4.html#v1-4-1",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 2,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "New payment and licensing backend"
+        },
+        {
+         "kind": "changed",
+         "text": "Signed and notarized macOS app"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.4.0",
+       "date": "2026-08-18",
+       "date_label": "18 Aug 2026",
+       "href": "goblins-farm-1-4.html#v1-4-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 5,
+        "changed": 2,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Goblins Farm branding"
+        },
+        {
+         "kind": "new",
+         "text": "License activation"
+        },
+        {
+         "kind": "new",
+         "text": "Redesigned onboarding"
+        },
+        {
+         "kind": "new",
+         "text": "ADB Auto-Detect button in Settings"
+        }
+       ],
+       "more": 3
+      }
+     ]
+    },
+    {
+     "series": "1.3",
+     "sign": "Phone notifications and remote control",
+     "href": "goblins-farm-1-3.html",
+     "from": "18 Jun 2026",
+     "to": "18 Jul 2026",
+     "releases": [
+      {
+       "label": "1.3.2",
+       "date": "2026-07-18",
+       "date_label": "18 Jul 2026",
+       "href": "goblins-farm-1-3.html#v1-3-2",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 1,
+        "fixed": 4
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "Farming works again after the game's Attack! button art change"
+        },
+        {
+         "kind": "fixed",
+         "text": "The \"disconnected due to inactivity\" dialog is now dismissed"
+        },
+        {
+         "kind": "fixed",
+         "text": "Slow PCs no longer get stuck in a restart loop"
+        },
+        {
+         "kind": "fixed",
+         "text": "A game left in the background is brought to the front"
+        }
+       ],
+       "more": 1
+      },
+      {
+       "label": "1.3.1",
+       "date": "2026-07-18",
+       "date_label": "18 Jul 2026",
+       "href": "goblins-farm-1-3.html#v1-3-1",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 1
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "Remote commands no longer drop or disconnect every ~17s"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.3.0",
+       "date": "2026-06-18",
+       "date_label": "18 Jun 2026",
+       "href": "goblins-farm-1-3.html#v1-3-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 3,
+        "changed": 1,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Phone notifications + remote control (ntfy.sh)"
+        },
+        {
+         "kind": "new",
+         "text": "Remote commands"
+        },
+        {
+         "kind": "new",
+         "text": "Easy phone setup"
+        },
+        {
+         "kind": "changed",
+         "text": "Notifications are now phone-first via ntfy"
+        }
+       ],
+       "more": 0
+      }
+     ]
+    },
+    {
+     "series": "1.2",
+     "sign": "Dark Elixir farming and instant Stop",
+     "href": "goblins-farm-1-2.html",
+     "from": "17 Jun 2026",
+     "to": "17 Jun 2026",
+     "releases": [
+      {
+       "label": "1.2.0",
+       "date": "2026-06-17",
+       "date_label": "17 Jun 2026",
+       "href": "goblins-farm-1-2.html#v1-2-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 4,
+        "changed": 7,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Dark Elixir farming"
+        },
+        {
+         "kind": "new",
+         "text": "Resource targets are sliders now"
+        },
+        {
+         "kind": "new",
+         "text": "Stop-mode switch"
+        },
+        {
+         "kind": "new",
+         "text": "Live \"Steps\" feed"
+        }
+       ],
+       "more": 9
+      }
+     ]
+    },
+    {
+     "series": "1.0",
+     "sign": "The first builds",
+     "href": "goblins-farm-1-1.html",
+     "from": "18 Mar 2026",
+     "to": "17 Jun 2026",
+     "releases": [
+      {
+       "label": "1.1.0",
+       "date": "2026-06-17",
+       "date_label": "17 Jun 2026",
+       "href": "goblins-farm-1-1.html#v1-1-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 1,
+        "changed": 0,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Stable Windows + macOS builds on the template-based runtime"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.0.4 to 1.0.10",
+       "date": "2026-06-12",
+       "date_label": "12 Jun 2026",
+       "href": "goblins-farm-1-1.html#v1-0-4-to-1-0-10",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 7,
+       "counts": {
+        "new": 1,
+        "changed": 2,
+        "fixed": 1
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Faster screen reading"
+        },
+        {
+         "kind": "changed",
+         "text": "A trained object detector was tried and dropped"
+        },
+        {
+         "kind": "fixed",
+         "text": "The macOS app starts and stays up"
+        },
+        {
+         "kind": "changed",
+         "text": "Dark mode, and a window that fits the screen"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.0.1 to 1.0.3",
+       "date": "2026-03-27",
+       "date_label": "27 Mar 2026",
+       "href": "goblins-farm-1-1.html#v1-0-1-to-1-0-3",
+       "kind": "fixed",
+       "tag": "Fixes",
+       "builds": 3,
+       "counts": {
+        "new": 0,
+        "changed": 0,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "fixed",
+         "text": "Stability fixes"
+        },
+        {
+         "kind": "fixed",
+         "text": "The packaged app can save its own screen templates"
+        }
+       ],
+       "more": 0
+      },
+      {
+       "label": "1.0.0",
+       "date": "2026-03-18",
+       "date_label": "18 Mar 2026",
+       "href": "goblins-farm-1-1.html#v1-0-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 2,
+        "changed": 0,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "The first build, macOS only"
+        },
+        {
+         "kind": "new",
+         "text": "A setup wizard on first run"
+        }
+       ],
+       "more": 0
+      }
+     ]
+    }
+   ]
+  },
+  "sections": [
+   {
+    "id": "what-this-is",
+    "h": "What this is",
+    "body": "<p>These are the notes that ship with each version of the app, grouped by release line. They are written for the people who run the bot, so they say what you will notice rather than what changed in the code.</p><p>For changes to the game itself, read from its data files, see the <a href=\"../patch-notes/\">patch notes</a>. There is an <a href=\"feed.xml\">RSS feed</a> for this section.</p>"
+   }
+  ]
+ },
+ "entries": [
+  {
+   "slug": "goblins-farm-1-6",
+   "name": "Goblins Farm 1.6: 4x battle speed, phone status and village screenshots",
+   "head_title": "Goblins Farm 1.6 Dev Notes — 4x Battle Speed, Phone Status, Screenshots",
+   "description": "What changed in Goblins Farm 1.6: battles finish at 4x speed, the phone Status reply shows your resources, a village screenshot arrives when the farm is done, and a long list of reliability fixes.",
+   "summary": "The 1.6 line is about the bot looking after itself. It taps the new 4x speed button, handles Connection lost dialogs and slow emulators, and tells your phone what it actually has in storage.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.6.0",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.6",
+   "span": "1.6.0",
+   "date": "2026-11-27",
+   "date_label": "27 November 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-6-0",
+     "h": "Version 1.6.0",
+     "date_label": "27 November 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Battles finish at 4x speed.</strong> Clash of Clans now shows a speed button for the last minute of a battle; the bot taps it (1x &rarr; 4x) so the final minute takes about 15 seconds. Turn it off with <code>\"battle_speed_up\": false</code> in settings.json.</li><li><strong>A picture of your village when the farm is done.</strong> The \"target reached\" notification now carries a screenshot of the village, so you can see the full storages from your phone. ntfy keeps the image for 3 hours. Turn it off with <code>\"ntfy_send_screenshot\": false</code> in settings.json.</li><li><strong>Targets go up to the new storage sizes.</strong> The Farm tab sliders now reach 33,000,000 gold and elixir and 530,000 dark elixir (were 31,000,000 and 500,000).</li></ul><h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Phone buttons no longer fire on their own.</strong> Every time the connection to ntfy dropped and came back, old Stop / Start / Status taps from the last 12 hours were replayed &mdash; stopping a running farm or force-restarting the game hours later. Each tap now runs exactly once, and taps older than 10 minutes are ignored.</li><li><strong>Builder Base cards no longer show main village numbers.</strong> After a main village run the Builder Base tab showed that run's gold and elixir (for example 21,860,950 gold against a 6.5M storage). Each base now keeps its own readings.</li><li><strong>Status on your phone shows your resources.</strong> The Status button used to answer with a debug line whose gold and elixir always read 0. It now shows current gold / elixir / dark against your targets, how fresh the reading is, attacks and skips, and what the run has gained so far. Numbers start fresh each time you press Start.</li><li><strong>A crash now reaches your phone.</strong> If the bot stops unexpectedly you get a notification instead of silence.</li><li><strong>A slow emulator no longer kills the run.</strong> When BlueStacks stopped answering for ~30 seconds the bot crashed. It now reconnects and carries on, and only stops (with a notification) if the emulator stays dead.</li><li><strong>\"Connection lost\" dialogs are handled.</strong> The bot used to keep farming the frozen screen behind the dialog; it now taps Try Again / Reload and waits for the game to come back.</li><li><strong>Finished battles are noticed straight away.</strong> The Return Home button shrank slightly in a game update, so some battles sat on the results screen for 3 minutes before the bot moved on.</li><li><strong>Skipping a base works every time.</strong> The Next button was recognised by its gold cost, which changes; about one skip in four missed and the attack was abandoned.</li><li><strong>Star Bonus chests no longer trip the bot up.</strong> After a battle the game takes about 30 seconds to fill the star bar before the chest appears. The bot used to tap around the village while waiting, lose the next attack when the chest arrived mid-way, and could mistake the chest opening for a Builder Base battle. It now waits for the chest, claims it and carries on.</li><li><strong>Recovery no longer misfires.</strong> The \"stuck\" check tapped the screen before every attack after the first five minutes, and repeated failed attacks never led to a game restart.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
+  {
+   "slug": "goblins-farm-1-5",
+   "name": "Goblins Farm 1.5: Builder Base farming",
+   "head_title": "Goblins Farm 1.5 Dev Notes — Builder Base Farming and the New Game UI",
+   "description": "What changed across Goblins Farm 1.5.0 to 1.5.8: Builder Base farming, separate licences per base, support for the redesigned Clash of Clans interface, and Star Bonus chests.",
+   "summary": "1.5 added a second village. The bot learned to sail to the Builder Base, claim the elixir cart and fight both battle stages, then spent eight releases keeping up with a redesigned game interface.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.5.0 to 1.5.8",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.5",
+   "span": "1.5.0 to 1.5.8",
+   "date": "2026-11-22",
+   "date_label": "22 November 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-5-8",
+     "h": "Version 1.5.8",
+     "date_label": "22 November 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Star Bonus chests are opened and claimed (Clash of Clans 19.32).</strong> The November update pays the Star Bonus through a chest that pops up at 2 and 5 stars and waits to be tapped open. The bot used to mistake it for a Builder Base battle and sit idle for around 20 minutes per chest; it now taps the chest open, collects the reward and carries on farming.</li></ul>"
+    },
+    {
+     "id": "v1-5-7",
+     "h": "Version 1.5.7",
+     "date_label": "8 November 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>No more \"nothing detected\" on the first start.</strong> If the emulator's screen size differed from the one saved last time (e.g. a portrait 1080x1920 left over from an earlier session), the bot kept matching at the old size until the app was restarted. It now rescales immediately.</li><li><strong>Find a Match / Start Battle are more patient</strong> on slower emulators, and if a button still can't be found the bot saves a screenshot to <code>~/.cocbot/debug/</code> you can attach to a support request.</li></ul>"
+    },
+    {
+     "id": "v1-5-6",
+     "h": "Version 1.5.6",
+     "date_label": "17 October 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Works with the new Clash of Clans UI (18.647).</strong> The bot recognizes the renamed \"Battle\" button, the new Find a Match menu and the tighter HUD, so farming runs again on both the Home Village and the Builder Base.</li><li><strong>Resources read correctly again.</strong> Elixir and Dark Elixir (and Builder Elixir) are read from their new HUD rows; saved settings migrate automatically.</li><li><strong>New screens handled.</strong> The daily Star Bonus popup, the \"Pick a Reward!\" screen, event windows and the Buildings &amp; Heroes panel are dismissed instead of stalling the bot.</li><li><strong>Builder Base travel and elixir cart</strong> work with the new map art.</li><li><strong>No more accidental clan-chat taps</strong> during recovery.</li></ul>"
+    },
+    {
+     "id": "v1-5-5",
+     "h": "Version 1.5.5",
+     "date_label": "26 August 2026",
+     "body": "<h3 class=\"k-changed\">Improvements</h3><ul><li><strong>Builder Base: choose when to stop.</strong> A new toggle on the Farm tab lets you end the session as soon as <em>one</em> storage is full (or its target is reached), instead of waiting for both. The old behaviour &mdash; keep farming until both are full &mdash; stays the default.</li></ul>"
+    },
+    {
+     "id": "v1-5-4",
+     "h": "Version 1.5.4",
+     "date_label": "25 August 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>No more restart loops after slow matchmaking.</strong> The bot now waits up to 60s for a base (matchmaking regularly takes longer than the old 30s) and cleanly surrenders leftover scout screens instead of force-restarting.</li><li><strong>Scout and battle screens are no longer confused.</strong> A dedicated battle-timer cue tells them apart, and template auto-capture only runs on confirmed scout screens &mdash; so a mid-battle capture can no longer poison detection.</li><li><strong>Enemy loot amounts read correctly.</strong> Truncated OCR reads (e.g. 1,171 instead of 1,171,158) no longer win over the full number.</li></ul>"
+    },
+    {
+     "id": "v1-5-3",
+     "h": "Version 1.5.3",
+     "date_label": "23 August 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>No more \"Python quit unexpectedly\" on exit.</strong> Every exit path (Cmd+Q, Ctrl+C, window close, startup failure) now stops worker threads cleanly.</li><li>Update prompts work again &mdash; releases are published where the in-app updater actually looks.</li></ul>"
+    },
+    {
+     "id": "v1-5-2",
+     "h": "Version 1.5.2",
+     "date_label": "23 August 2026",
+     "body": "<h3 class=\"k-changed\">Improvements</h3><ul><li><strong>Base selector shows padlocks</strong> on modes your license doesn't include.</li><li>License enforcement moved into the farming engine itself, covering every start path (app, command line, phone remote-start).</li></ul>"
+    },
+    {
+     "id": "v1-5-1",
+     "h": "Version 1.5.1",
+     "date_label": "22 August 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>The camera now force-zooms out at start</strong> (real pinch gestures), so bases are fully visible for deployment and scouting no matter what zoom the game restored with.</li><li><strong>Elixir cart claiming is reliable</strong> &mdash; cart detection recalibrated at the standardized zoom and the claim tap targets the cart itself, not its loot bubble.</li><li>Builder Base boat navigation matches across zoom levels.</li></ul>"
+    },
+    {
+     "id": "v1-5-0",
+     "h": "Version 1.5.0",
+     "date_label": "22 August 2026",
+     "body": "<h3 class=\"k-new\">Builder Base farming</h3><ul><li><strong>New Builder Base mode.</strong> Pick Main Base or Builder Base on the Farm tab (sliding selector). The bot boats over, claims the elixir cart every loop, attacks every match (hero first, both battle stages, abilities triggered), and stops when your targets are reached or storages are full.</li><li><strong>Base-aware navigation.</strong> The bot detects which village it's on and sails to the right one &mdash; in both directions.</li><li><strong>One-time template capture.</strong> Builder screens ship pre-calibrated; a capture tool (<code>tools/capture_builder_templates.py</code>) re-captures per install if needed.</li></ul><h3 class=\"k-changed\">License tiers</h3><ul><li><strong>Main Base and Builder Base are separate licenses</strong> &mdash; €60 each, or the €100 bundle for both. Existing keys keep unlocking main-base farming.</li><li>The app now gates each mode by your key's entitlements, with an upgrade link when a mode isn't included.</li></ul><h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Activations can no longer be wiped by fingerprint drift.</strong> The device ID is computed once and persisted; previously it could vary between runs and invalidate a genuine activation.</li><li>macOS app icon is now the native rounded-corner (squircle) shape.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
+  {
+   "slug": "goblins-farm-1-4",
+   "name": "Goblins Farm 1.4: a new name, licences and guided setup",
+   "head_title": "Goblins Farm 1.4 Dev Notes — New Name, Licences and Guided Setup",
+   "description": "What changed across Goblins Farm 1.4.0 to 1.4.3: the Goblins Farm name and logo, one-time licence activation, a six-step setup wizard, and a signed and notarized macOS app.",
+   "summary": "1.4 is where the project became Goblins Farm: a name, a logo, a licence you buy once, a setup wizard that finds the emulator for you, and a macOS app that opens without security warnings.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.4.0 to 1.4.3",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.4",
+   "span": "1.4.0 to 1.4.3",
+   "date": "2026-08-22",
+   "date_label": "22 August 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-4-3",
+     "h": "Version 1.4.3",
+     "date_label": "22 August 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>License activation is resilient on flaky networks.</strong> Activation and validation now retry automatically and fall back to IPv4-only when a network advertises broken IPv6, which previously caused \"handshake timed out\" errors.</li></ul>"
+    },
+    {
+     "id": "v1-4-2",
+     "h": "Version 1.4.2",
+     "date_label": "21 August 2026",
+     "body": "<h3 class=\"k-changed\">Changes</h3><ul><li><strong>The app is now named Goblins Farm everywhere.</strong> The macOS app, DMG, Windows installer, window title, and About dialog no longer use the old ClashOfClansBot name.</li><li><strong>License keys are emailed on purchase</strong> in addition to being shown on the post-checkout page.</li></ul>"
+    },
+    {
+     "id": "v1-4-1",
+     "h": "Version 1.4.1",
+     "date_label": "21 August 2026",
+     "body": "<h3 class=\"k-changed\">Changes</h3><ul><li><strong>New payment and licensing backend.</strong> Licenses are now issued by our own license service at api.goblinsfarm.com after checkout, with per-device activation you can release yourself (no more third-party license portal). Keys look like GF-XXXX-XXXX-XXXX-XXXX.</li><li><strong>Signed and notarized macOS app.</strong> The app and installer are signed with a Developer ID certificate and notarized by Apple, so macOS opens them without security warnings.</li></ul>"
+    },
+    {
+     "id": "v1-4-0",
+     "h": "Version 1.4.0",
+     "date_label": "18 August 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Goblins Farm branding.</strong> New goblin logo and app icon across the app, installer, and website (goblinsfarm.com).</li><li><strong>License activation.</strong> One-time purchase, activated on a single device, with a 14-day offline grace window. The Buy button opens store.goblinsfarm.com.</li><li><strong>Redesigned onboarding.</strong> Six clear steps: welcome, emulator install, one-click ADB auto-detect and connect, phone notifications with QR code, license activation, and a first-run guide.</li><li><strong>ADB Auto-Detect button in Settings.</strong> One click scans the emulator's ADB ports, connects, and saves the address and resolution.</li><li><strong>Instant Start feedback.</strong> Clicking Start pushes a notification to your phone immediately, and clicking it again reports \"already running\" instead of doing nothing.</li></ul><h3 class=\"k-changed\">Changes</h3><ul><li><strong>Quitting is instant.</strong> Closing the window kills the capture subprocesses and exits immediately, even mid-attack (previously up to ~15s of waits).</li><li><strong>Update checks moved.</strong> The app now checks the public GoblinsFarm/goblinsfarm repository for new releases.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
+  {
+   "slug": "goblins-farm-1-3",
+   "name": "Goblins Farm 1.3: phone notifications and remote control",
+   "head_title": "Goblins Farm 1.3 Dev Notes — Phone Notifications and Remote Control",
+   "description": "What changed across Goblins Farm 1.3.0 to 1.3.2: phone notifications through ntfy, Stop / Start / Restart / Status from your phone, and fixes for restart loops on slow PCs.",
+   "summary": "1.3 put the bot on your phone. Updates arrive as notifications and the buttons on them stop, start or restart the farm, with no account and no server to run.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.3.0 to 1.3.2",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.3",
+   "span": "1.3.0 to 1.3.2",
+   "date": "2026-07-18",
+   "date_label": "18 July 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-3-2",
+     "h": "Version 1.3.2",
+     "date_label": "18 July 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Farming works again after the game's Attack! button art change.</strong> The star-bonus / loot-cart overlay on the Attack! button broke village detection, leaving the bot stuck at \"Cannot reach village\" with restart loops. Detection now keys on the stable button text and keeps the old artwork as a fallback.</li><li><strong>The \"disconnected due to inactivity\" dialog is now dismissed.</strong> The bot taps RELOAD GAME instead of force-restarting the app.</li><li><strong>Slow PCs no longer get stuck in a restart loop.</strong> After launching or restarting the game, the bot now waits up to 90s (configurable <code>game_load_timeout</code>) for the village to load &mdash; exiting early on fast machines &mdash; instead of restarting a game that was still loading.</li><li><strong>A game left in the background is brought to the front</strong> instead of being treated as stuck and restarted.</li></ul><h3 class=\"k-changed\">Improvements</h3><ul><li>When the screen can't be identified, the bot saves a diagnostic screenshot with template match scores (last 5 kept under <code>debug/</code>), making \"stuck at UNKNOWN\" reports much easier to fix.</li></ul>"
+    },
+    {
+     "id": "v1-3-1",
+     "h": "Version 1.3.1",
+     "date_label": "18 July 2026",
+     "body": "<h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>Remote commands no longer drop or disconnect every ~17s.</strong> The ntfy command listener timed out its stream faster than ntfy sends keepalives, which permanently broke the connection each cycle and silently lost any Stop / Start / Restart / Status sent from the phone during the gap. The listener now out-waits keepalives, reconnects cleanly, and resumes the stream with <code>since=</code> so commands sent while reconnecting are still delivered.</li></ul>"
+    },
+    {
+     "id": "v1-3-0",
+     "h": "Version 1.3.0",
+     "date_label": "18 June 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Phone notifications + remote control (ntfy.sh).</strong> Get bot updates on your phone and Stop / Start / Restart the bot right from the notification &mdash; no account, no server, no cost. Enable it under Settings &rarr; Notifications: the app generates a private topic, you subscribe once in the free ntfy app, and you're done.</li><li><strong>Remote commands.</strong> From your phone you can <code>stop</code>, <code>start</code>, <code>restart</code>, and ask for <code>status</code> (a live state + metrics summary pushed back to you). A remote <code>start</code>/<code>restart</code> first relaunches Clash of Clans fresh, so it recovers even if the game was left stuck or backgrounded (BlueStacks itself is left running).</li><li><strong>Easy phone setup.</strong> Settings shows App Store / Google Play links and your private topic with a one-tap <strong>Copy</strong> &mdash; paste it into ntfy to subscribe. On a Mac + iPhone, copy here and paste on the phone via Universal Clipboard (no typing). A QR of the topic is included as a scan-and-copy convenience.</li></ul><h3 class=\"k-changed\">Improvements</h3><ul><li>Notifications are now phone-first via ntfy. The old Discord webhook notifier has been removed &mdash; ntfy covers it with less setup and two-way control.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
+  {
+   "slug": "goblins-farm-1-2",
+   "name": "Goblins Farm 1.2: Dark Elixir farming and instant Stop",
+   "head_title": "Goblins Farm 1.2 Dev Notes — Dark Elixir Farming and Instant Stop",
+   "description": "What changed in Goblins Farm 1.2: Dark Elixir farming, target sliders on the Farm page, a stop-mode switch, a Stop button that acts within a second, and a rebuilt Logs tab.",
+   "summary": "1.2 made it a three-resource farmer. Dark Elixir joined gold and elixir, targets became sliders, and Stop started meaning stop now rather than after this attack.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.2.0",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.2",
+   "span": "1.2.0",
+   "date": "2026-06-17",
+   "date_label": "17 June 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-2-0",
+     "h": "Version 1.2.0",
+     "date_label": "17 June 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Dark Elixir farming.</strong> The bot now reads the Dark Elixir on your HUD, lets you set a Dark Elixir target, and will attack bases that offer it &mdash; full three-resource farming (Gold, Elixir, Dark) end to end.</li><li><strong>Resource targets are sliders now.</strong> Set your Gold / Elixir / Dark Elixir farm goals right on the Farm page with sliders (Gold &amp; Elixir range 0–31M) instead of typing numbers. Each slider is color-matched to its resource card.</li><li><strong>Stop-mode switch.</strong> Choose when farming stops: <em>when one resource is full</em> or <em>when all three are full</em> &mdash; a single toggle on the Farm page.</li><li><strong>Live \"Steps\" feed.</strong> The Farm page now shows plain-language steps of what the bot is doing right now. Raw logs stay in the Logs tab where they belong.</li></ul><h3 class=\"k-changed\">Improvements</h3><ul><li><strong>Instant Stop.</strong> Pressing <strong>Stop</strong> now halts the bot within about a second instead of finishing the whole attack first. Cancellation reaches all the way down to the tap/swipe layer, so no further in-game actions fire once you stop.</li><li><strong>Redesigned Settings.</strong> Cleaner card-based layout. <em>Check for Updates</em> is now a simple button in the top-right, and the attack thresholds are two clearly labeled inline sliders: <strong>Gold / Elixir</strong> and <strong>Dark Elixir</strong>.</li><li><strong>Trustworthy connection status.</strong> The Settings tab continuously re-verifies the emulator connection, so it can no longer show a stale \"Connected\" after the emulator has closed or gone offline.</li><li><strong>Overhauled Logs tab.</strong> Lines are color-coded by severity (errors red, warnings amber), with a level filter, search box, follow-tail auto-scroll that pauses when you scroll up, a Copy button, and a live line/error counter.</li><li><strong>Unified farm loop</strong> shared by the GUI and the command line, so behavior is identical no matter how you run the bot.</li></ul><h3 class=\"k-fixed\">Fixes</h3><ul><li>Connection no longer reports \"Connected\" when the device is actually gone.</li><li>Farm target changes now apply live &mdash; moving a slider takes effect on the next loop without restarting the run.</li></ul><h3 class=\"k-changed\">Maintenance</h3><ul><li>Removed the deprecated YOLO/training pipeline. The runtime stays on the stable template-based detection path.</li><li>Removed the redundant Pause control (Stop is now instant).</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
+  {
+   "slug": "goblins-farm-1-1",
+   "name": "Goblins Farm 1.0 and 1.1: the first builds",
+   "head_title": "Goblins Farm 1.0 and 1.1 Dev Notes — The First Builds",
+   "description": "The first Goblins Farm releases, from the first macOS build in March 2026 to the first Windows installer in June: what was tried, what was dropped, and what the app settled on.",
+   "summary": "The first three months, before there was a changelog. A macOS-only build, an experiment with a trained object detector that was dropped, and the first Windows installer.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.0.0 to 1.1.0",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.0",
+   "span": "1.0.0 to 1.1.0",
+   "date": "2026-06-17",
+   "date_label": "17 June 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-1-0",
+     "h": "Version 1.1.0",
+     "date_label": "17 June 2026",
+     "body": "<ul><li>Stable Windows + macOS builds on the template-based runtime.</li></ul>"
+    },
+    {
+     "id": "v1-0-4-to-1-0-10",
+     "h": "Version 1.0.4 to 1.0.10",
+     "date_label": "12 June 2026",
+     "body": "<ul><li><strong>Faster screen reading.</strong> The bot stopped taking one screenshot at a time and started reading a continuous video stream from the emulator.</li><li><strong>A trained object detector was tried and dropped.</strong> It was built between March and June and taken back out of the runtime in these builds. Screen detection went back to matching known buttons and screen regions, which is what every release since has used.</li><li><strong>The macOS app starts and stays up.</strong> Seven builds in one day: the bundled ffmpeg and its libraries are found, the app's own files resolve from inside the bundle, and the updater works for the farm-only app.</li><li>Dark mode, and a window that fits the screen.</li></ul>"
+    },
+    {
+     "id": "v1-0-1-to-1-0-3",
+     "h": "Version 1.0.1 to 1.0.3",
+     "date_label": "27 March 2026",
+     "body": "<ul><li><strong>Stability fixes.</strong> For settings, the update checker and the template cache when several parts of the app use them at once.</li><li>The packaged app can save its own screen templates.</li></ul>"
+    },
+    {
+     "id": "v1-0-0",
+     "h": "Version 1.0.0",
+     "date_label": "18 March 2026",
+     "body": "<ul><li><strong>The first build, macOS only.</strong> A farming loop that searches for a base, reads the loot on offer, attacks or skips, and stops when gold and elixir reach a target.</li><li>A setup wizard on first run.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  }
+ ]
+}
