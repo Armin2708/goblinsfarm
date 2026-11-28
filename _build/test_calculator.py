@@ -12,7 +12,8 @@ import calculator
 
 DATA = Path(__file__).resolve().parent / "data"
 FOLDERS = {"buildings": "wiki/buildings", "traps": "wiki/traps", "heroes": "wiki/heroes",
-           "troops": "wiki/troops", "spells": "wiki/spells", "townhalls": "wiki/town-hall"}
+           "troops": "wiki/troops", "spells": "wiki/spells", "townhalls": "wiki/town-hall",
+           "pets": "wiki/pets", "equipment": "wiki/equipment"}
 
 
 def load(name):
@@ -37,6 +38,15 @@ class Parsing(unittest.TestCase):
         self.assertIsNone(calculator.parse_cost("3,400,000"))
         self.assertIsNone(calculator.parse_cost("0 Gems"))
         self.assertIsNone(calculator.parse_cost("TODO"))
+
+    def test_ores(self):
+        self.assertEqual(calculator.parse_ores("240 Shiny Ore + 20 Glowy Ore"),
+                         {"Shiny Ore": 240, "Glowy Ore": 20})
+        self.assertEqual(calculator.parse_ores("3,600 Shiny Ore + 600 Glowy Ore + 150 Starry Ore"),
+                         {"Shiny Ore": 3600, "Glowy Ore": 600, "Starry Ore": 150})
+        self.assertEqual(calculator.parse_ores("—"), {})
+        self.assertIsNone(calculator.parse_ores("120 Gold"))
+        self.assertIsNone(calculator.parse_ores("TODO"))
 
     def test_seconds(self):
         self.assertEqual(calculator.parse_seconds("1 d 12 h"), 129600)
@@ -114,9 +124,88 @@ class AgainstThePublishedTables(unittest.TestCase):
         self.assertNotIn("Super Barbarian", self.items)
         self.assertFalse([s for s in self.payload["skipped"] if s.startswith("Super ")])
 
-    def test_unreadable_costs_are_reported_not_summed(self):
-        hut = [s for s in self.payload["skipped"] if s.startswith("Builder's Hut")]
-        self.assertTrue(hut, "Builder's Hut levels have no resource named and must be flagged")
+    def test_a_cost_with_no_resource_is_reported_not_summed(self):
+        nameless = {"name": "Thing", "slug": "thing", "tables": [{
+            "columns": ["Level", "Build cost", "Build time", "Town Hall"],
+            "rows": [["1", "1,000 Gold", "1 h", "1"], ["2", "3,400,000", "2 d", "2"]]}]}
+        skipped = []
+        item = calculator._item(nameless, "buildings", "x.html", 3, skipped)
+        self.assertEqual(item["c"][-1][0], 1000)
+        self.assertEqual(skipped, ["Thing: 1 level with no usable cost or Town Hall"])
+
+    def test_builders_hut_upgrades_are_gold_and_its_gem_price_is_left_alone(self):
+        hut = entry("buildings", "builders-hut")
+        rows = hut["tables"][0]["rows"]
+        self.assertEqual(rows[0][3], "0 Gems")
+        each = sum(number(r[3]) for r in rows[1:])
+        self.assertTrue(all(r[3].endswith(" Gold") for r in rows[1:]), "every upgrade names Gold")
+        placed = int(hut["tables"][1]["rows"][-1][1])
+        self.assertEqual(self.items["Builder's Hut"]["c"][-1][0], each * placed)
+        self.assertFalse([s for s in self.payload["skipped"] if s.startswith("Builder's Hut")])
+
+    def test_a_pet_level_is_billed_at_the_town_hall_its_pet_house_needs(self):
+        pet = next(e for e in load("pets")["entries"] if e["name"] == "L.A.S.S.I")
+        rows = pet["tables"][0]["rows"]
+        self.assertTrue(all(r[5].isdigit() for r in rows), "every pet level names a Town Hall")
+        first = min(int(r[5]) for r in rows)
+        at_first = sum(number(r[3]) for r in rows if r[3] != "—" and int(r[5]) == first)
+        item = self.items["L.A.S.S.I"]
+        self.assertEqual(item["g"], "pets")
+        self.assertEqual(item["c"][first - 1][2], at_first)
+        self.assertEqual(item["c"][first - 2][2], 0)
+        self.assertEqual(item["c"][-1][2], sum(number(r[3]) for r in rows if r[3] != "—"))
+
+    def test_pet_time_is_its_own_queue(self):
+        only = calculator.bill(self.payload, self.payload["max_th"], ["pets"], from_scratch=True)
+        self.assertGreater(only["pets"], 0)
+        self.assertEqual((only["builder"], only["lab"], only["Gold"]), (0, 0, 0))
+
+    def test_equipment_is_billed_in_ore_through_the_blacksmith(self):
+        smith = {int(r[0]): int(r[5]) for r in entry("buildings", "blacksmith")["tables"][0]["rows"]}
+        piece = entry("equipment", "action-figure")
+        want = {th: [0, 0, 0] for th in range(1, self.payload["max_th"] + 1)}
+        for row in piece["tables"][0]["rows"]:
+            for part in ([] if row[3] == "—" else row[3].split(" + ")):
+                amount, kind = part.split(" ", 1)
+                for th in want:
+                    if smith[int(row[4])] <= th:
+                        want[th][calculator.ORES.index(kind)] += int(amount.replace(",", ""))
+        item = self.items["Action Figure"]
+        self.assertEqual(item["g"], "equipment")
+        for th, ores in want.items():
+            self.assertEqual(item["c"][th - 1][4:], ores, th)
+            self.assertEqual(item["c"][th - 1][:4], [0, 0, 0, 0])
+
+    def test_equipment_costs_no_loot_and_no_time(self):
+        only = calculator.bill(self.payload, self.payload["max_th"], ["equipment"], from_scratch=True)
+        self.assertGreater(only["Shiny Ore"], only["Glowy Ore"])
+        self.assertGreater(only["Glowy Ore"], only["Starry Ore"])
+        self.assertEqual([only[k] for k in ("Gold", "Elixir", "Dark Elixir", "builder", "lab", "pets")],
+                         [0] * 6)
+
+    def test_levels_beyond_the_blacksmith_are_reported(self):
+        smith_top = len(entry("buildings", "blacksmith")["tables"][0]["rows"])
+        beyond = [e["name"] for e in load("equipment")["entries"]
+                  if any(r[4].isdigit() and int(r[4]) > smith_top for r in e["tables"][0]["rows"])]
+        for name in beyond:
+            self.assertTrue([s for s in self.payload["skipped"] if s.startswith(name + ":")], name)
+
+    def test_only_groups_with_something_in_them_are_offered(self):
+        keys = [g["key"] for g in self.payload["groups"]]
+        self.assertIn("pets", keys)
+        self.assertIn("equipment", keys)
+        self.assertNotIn("guardians", keys, "not published yet on this branch")
+
+    def test_guardians_and_squads_are_billed_once_they_are_published(self):
+        table = {"columns": ["Level", "Hitpoints", "DPS", "Upgrade cost", "Upgrade time", "Town Hall"],
+                 "rows": [["1", "7,000", "330", "—", "—", "18"],
+                          ["2", "8,000", "360", "18,000,000 Elixir", "7 d", "18"]]}
+        with_new = {name: {"data": load(name), "folder": folder} for name, folder in FOLDERS.items()}
+        with_new["guardians"] = {"folder": "wiki/guardians", "data": {"entries": [
+            {"name": "Longshot", "slug": "longshot", "tables": [table]}]}}
+        payload = calculator.build(with_new)
+        got = calculator.bill(payload, 18, ["guardians"])
+        self.assertEqual((got["Elixir"], got["builder"]), (18000000, 7 * 86400))
 
     def test_every_item_links_to_a_page_that_exists(self):
         root = DATA.parent.parent

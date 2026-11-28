@@ -499,6 +499,7 @@ tbody tr.here td:first-child{box-shadow:inset 3px 0 0 var(--t-line)}
 .calc-note{font-size:14.5px;color:var(--muted);margin:-8px 0 26px}
 #calc-table td:nth-child(n+3),#calc-table th:nth-child(n+3){text-align:right}
 .doc>.calc+.factbar{margin-top:0}
+.doc>.calc-out+.calc-more{margin-top:-22px}
 @media(max-width:640px){
   .botcta{padding:22px 18px}
   .calc-field{flex:1 1 100%;max-width:none}

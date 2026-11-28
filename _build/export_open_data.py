@@ -115,8 +115,10 @@ def main() -> int:
         "calculator": f"{BASE}/tools/upgrade-calculator/",
         "how_to_read": "cumulative_by_town_hall[n-1] is [gold, elixir, dark_elixir, seconds] "
                        "for everything a Town Hall n village may build of this item, every "
-                       "level times every copy. Subtract the previous Town Hall to get what "
-                       "is new at n.",
+                       "level times every copy. Hero equipment rows are seven long: the same "
+                       "four, then [shiny_ore, glowy_ore, starry_ore]. Subtract the previous "
+                       "Town Hall to get what is new at n. A group's queue says where its "
+                       "seconds are spent: builder, lab, pets (the Pet House) or none.",
         **calc,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
