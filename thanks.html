@@ -13,58 +13,37 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,900&display=swap" rel="stylesheet">
-<style>
-:root{
-  --parch:#d7c4ac;--brown:#4a3226;--brown-deep:#38251a;--ink:#2b1d12;
-  --outline:#1f150d;--gold:#ffb800;--green:#6cc94e;--card-edge:#2b1d12;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
-  background:
-    radial-gradient(1100px 480px at 50% 0%, rgba(255,214,150,.14), transparent 65%),
-    linear-gradient(180deg,#5d4232,var(--brown) 40%,var(--brown-deep));
-  font-family:"Nunito Sans",system-ui,sans-serif;color:#e8dcc9;text-align:center;
-}
-.card{
-  max-width:520px;width:100%;padding:44px 36px;
-  background:linear-gradient(180deg,#fffef9 0%,#faf3e4 70%,#f1e5cf 100%);
-  border:3px solid var(--card-edge);border-radius:20px;color:var(--ink);
-  box-shadow:0 9px 0 rgba(43,29,18,.9), 0 26px 46px rgba(20,12,6,.32);
-}
-h1{
-  font-family:"Lilita One",sans-serif;font-weight:400;font-size:32px;margin:14px 0 10px;
-  color:#fff;-webkit-text-stroke:2.5px var(--outline);paint-order:stroke fill;
-  text-shadow:0 3px 0 var(--outline);
-}
-.logo{width:84px;height:84px;border-radius:50%;border:3px solid var(--gold);
-  box-shadow:0 4px 10px rgba(0,0,0,.3);margin:0 auto}
-p{color:#5c4a38;font-size:15.5px;line-height:1.6}
-.key{
-  margin:24px 0 10px;padding:16px;border-radius:12px;
-  background:#241a10;border:3px solid var(--card-edge);
-  font-family:"Lilita One",sans-serif;font-size:clamp(17px,4.2vw,24px);letter-spacing:.06em;
-  color:var(--gold);user-select:all;
-}
-.btn{
-  display:inline-block;margin-top:14px;cursor:pointer;border:3px solid #14330a;border-radius:12px;
-  font-family:"Lilita One",sans-serif;font-size:17px;color:#fff;padding:12px 26px;
-  background:linear-gradient(180deg,#8ede6f,var(--green) 55%,#4da332);
-  box-shadow:0 5px 0 #14330a;text-shadow:0 2px 0 rgba(20,51,10,.5);
-}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #14330a}
-.steps{text-align:left;margin:22px 0 0;padding:0 0 0 20px;color:#5c4a38;font-size:15px}
-.steps li{margin:6px 0}
-.muted{font-size:13px;color:#9a8567;margin-top:18px}
-.spin{font-size:15px;color:#5c4a38}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
 <script defer src="/assets/ph.js"></script>
 </head>
-<body>
+<body class="pg pg-thanks">
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="/"><img src="assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="nav" aria-label="Site">
+      <a href="wiki/">Wiki</a>
+      <a href="tutorials/">Tutorials</a>
+      <a href="tools/upgrade-calculator/">Calculator</a>
+      <a href="blog/">Blog</a>
+      <a href="news/">News</a>
+      <a href="patch-notes/">Patch notes</a>
+      <a href="dev-notes/">Dev notes</a>
+      <a href="guides/clash-of-clans-bot.html">Guides</a>
+    </nav>
+    <a class="bar-cta" href="/#pricing">Get the bot</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+<div class="wrap">
+<h1>Payment complete!</h1>
+</div>
+</div>
+
+<div class="wrap">
 <div class="card">
-  <img class="logo" src="assets/logo.png" alt="">
-  <h1>Payment complete!</h1>
   <div id="wait">
     <p class="spin">Fetching your license key…</p>
   </div>
@@ -78,17 +57,45 @@ p{color:#5c4a38;font-size:15.5px;line-height:1.6}
       <li>Paste this key at the "Activate Your License" step</li>
     </ol>
   </div>
+  <div id="expired" hidden>
+    <p>This link has expired. Your license key is in the email from Goblins Farm. If you can't find it, write to
+      <a href="mailto:support@goblinsfarm.com">support@goblinsfarm.com</a> and we'll help.</p>
+  </div>
   <div id="fail" hidden>
     <p>Your payment went through, but the key isn't ready yet. Refresh this page in a minute, or email
       <a href="mailto:support@goblinsfarm.com">support@goblinsfarm.com</a> with your receipt and we'll send it right over.</p>
   </div>
-  <p class="muted">Keep this key safe — one device at a time, lifetime updates. <a href="terms.html" style="color:#9a8567">Terms</a> · <a href="refunds.html" style="color:#9a8567">Refunds</a></p>
+  <p class="muted">Keep this key safe — one device at a time, lifetime updates. <a href="terms.html">Terms</a> · <a href="refunds.html">Refunds</a></p>
 </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-brand">Goblins Farm</p>
+    <nav aria-label="Footer">
+      <a href="wiki/">Wiki</a>
+      <a href="tutorials/">Tutorials</a>
+      <a href="tools/upgrade-calculator/">Calculator</a>
+      <a href="blog/">Blog</a>
+      <a href="news/">News</a>
+      <a href="patch-notes/">Patch notes</a>
+      <a href="dev-notes/">Dev notes</a>
+      <a href="guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="terms.html">Terms</a>
+      <a href="refunds.html">Refunds</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:support@goblinsfarm.com">support@goblinsfarm.com</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, or associated with Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+    <p>© 2026 Goblins Farm</p>
+  </div>
+</footer>
 <script>
 (function(){
   var sid = new URLSearchParams(location.search).get("session_id") || "";
   var tries = 0;
-  function show(id){ ["wait","ready","fail"].forEach(function(x){
+  function show(id){ ["wait","ready","expired","fail"].forEach(function(x){
     document.getElementById(x).hidden = (x !== id); }); }
   function poll(){
     if (!sid) { show("fail"); return; }
@@ -100,7 +107,10 @@ p{color:#5c4a38;font-size:15.5px;line-height:1.6}
         // The sale itself is reported by the licence server (purchase_completed),
         // which sees every payment; this page only shows the key.
       })
-      .catch(function(){
+      .catch(function(status){
+        // 410: the link was already used or is too old. Asking again will not
+        // change that, and the key is in the buyer's email.
+        if (status === 410) { show("expired"); return; }
         tries++;
         if (tries < 10) setTimeout(poll, 2000); else show("fail");
       });

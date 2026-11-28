@@ -1,0 +1,162 @@
+/* Goblins Farm: the hand-written pages -- the bot guides, the legal pages and
+   the thank-you page. Same skin as the landing page, /dev-notes/ and the wiki:
+   a black bar, a black title band, white paper, condensed capitals, hairline
+   rules and no decorative pictures. Gold marks the pages that are about the
+   bot; the legal pages carry the neutral slate instead. */
+:root{
+  --ink:#141414;--body:#333;--mute:#676767;--line:#e3e3e3;--wash:#f4f4f4;--paper:#fff;
+  --gold:#f5a800;--gold-ink:#3d2800;--slate:#6b7686;--blue:#0a5fd1;
+  --mark:var(--gold);
+  --display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --text:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.pg-legal,.pg-thanks{--mark:var(--slate)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--body);font-family:var(--text);font-size:17.5px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+strong{color:var(--ink);font-weight:600}
+:focus-visible{outline:3px solid #0a84ff;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ---------- black bar ---------- */
+.bar{background:#000;color:#fff;position:sticky;top:0;z-index:20}
+.bar-in{max-width:1180px;margin:0 auto;padding:0 24px;min-height:64px;
+  display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;
+  font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.02em;text-transform:uppercase}
+.brand img{width:34px;height:34px;border-radius:8px}
+.nav{display:flex;gap:4px 22px;flex-wrap:wrap;margin-right:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:15.5px;color:#a9a9a9;padding:6px 0;
+  border-bottom:2px solid transparent}
+.nav a:hover{color:#fff}
+.nav a[aria-current]{color:#fff;border-bottom-color:var(--gold)}
+.bar-cta{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;
+  text-decoration:none;color:var(--gold-ink);background:var(--gold);padding:7px 16px;border-radius:6px}
+.bar-cta:hover{background:#ffbf2e}
+
+/* ---------- title band ---------- */
+.hero{background:#000;color:#fff;border-bottom:5px solid var(--mark)}
+.hero .wrap{padding-top:56px;padding-bottom:50px}
+.hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.01em;
+  font-size:clamp(36px,5vw,66px);line-height:1.02;max-width:940px}
+.kicker{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.updated{color:#9b9b9b;font-size:15px;margin-top:18px}
+
+/* ---------- reading column, with the related pages beside it ---------- */
+.shell{display:grid;grid-template-columns:minmax(0,720px) minmax(0,1fr);gap:0 72px;align-items:start;
+  padding-top:44px;padding-bottom:88px}
+.pg-legal .shell{grid-template-columns:minmax(0,720px)}
+.doc{min-width:0}
+.doc>p,.doc>ul,.doc>ol{max-width:68ch}
+.doc p,.doc ul,.doc ol{margin-bottom:16px}
+.doc ul,.doc ol{padding-left:24px}
+.doc li{margin-bottom:8px}
+.doc li::marker{color:var(--mute)}
+.doc>p:first-child{font-size:20.5px;line-height:1.5;color:#222}
+.doc a{color:var(--blue);text-underline-offset:3px}
+.doc h2{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.08;letter-spacing:.01em;
+  text-transform:uppercase;color:var(--ink);margin:48px 0 14px;padding-top:18px;
+  border-top:1px solid var(--line);position:relative}
+.doc h2::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:4px;background:var(--mark)}
+.doc>h2:first-child{margin-top:0}
+.doc h3{font-size:19px;line-height:1.35;font-weight:600;color:var(--ink);margin:28px 0 8px}
+.doc code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--wash);padding:1px 5px}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto;margin:20px 0 24px;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:16px}
+th,td{text-align:left;padding:11px 16px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th:last-child,td:last-child{padding-right:0}
+th{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--ink)}
+td:first-child{color:var(--ink);font-weight:600}
+
+/* ---------- the one button ---------- */
+.cta,.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.04em;
+  text-transform:uppercase;text-decoration:none;cursor:pointer;border-radius:8px;padding:12px 26px 13px;
+  background:var(--gold);color:var(--gold-ink);border:2px solid var(--gold);transition:background .15s,border-color .15s}
+.doc a.cta{color:var(--gold-ink);margin:10px 0 6px}
+.cta:hover,.btn:hover{background:#ffbf2e;border-color:#ffbf2e}
+
+/* ---------- related pages ---------- */
+.related{position:sticky;top:88px;max-height:calc(100vh - 108px);overflow-y:auto;scrollbar-width:thin;
+  border-top:2px solid var(--ink);padding-top:14px}
+.related h2{font-family:var(--display);font-weight:800;font-size:22px;line-height:1.1;letter-spacing:.02em;
+  text-transform:uppercase;color:var(--ink);margin-bottom:8px}
+.related ul{list-style:none}
+.related li{border-top:1px solid var(--line)}
+.related a{display:block;padding:9px 0;font-size:15.5px;line-height:1.35;font-weight:500;color:var(--ink);
+  text-decoration:none}
+.related a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- loot calculator ---------- */
+.calc{background:var(--wash);border-top:2px solid var(--ink);padding:26px 28px 28px;margin:26px 0 8px}
+.calc label{display:block;font-weight:600;font-size:17px;color:var(--ink);margin:22px 0 6px}
+.calc label:first-child{margin-top:0}
+.calc .hint{font-size:15px;line-height:1.5;color:var(--mute);margin:0 0 8px;max-width:62ch}
+.calc input[type=number]{width:100%;max-width:280px;background:#fff;border:1px solid var(--ink);border-radius:0;
+  padding:10px 12px;font-family:var(--text);font-size:18px;font-weight:600;color:var(--ink);
+  font-variant-numeric:tabular-nums}
+.calc input[type=number]:focus{outline:3px solid #0a84ff;outline-offset:2px}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.picks button{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;
+  background:#fff;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:3px 16px 4px;cursor:pointer}
+.picks button:hover{background:var(--ink);color:#fff}
+.picks button.on{background:var(--gold);border-color:var(--gold);color:var(--gold-ink)}
+.results{background:#000;color:#fff;border-left:6px solid var(--gold);padding:22px 24px 24px;margin-top:26px}
+.results .big{font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,48px);line-height:1;
+  text-transform:uppercase;font-variant-numeric:tabular-nums}
+.results .row{color:#c4c4c4;font-size:16.5px;margin-top:8px}
+.results .empty{color:#9b9b9b}
+
+/* ---------- thank-you page ---------- */
+.card{max-width:620px;padding:44px 0 88px}
+.card p{margin-bottom:14px}
+.card a{color:var(--blue);text-underline-offset:3px}
+.key{background:#000;color:var(--gold);font-family:var(--display);font-weight:700;
+  font-size:clamp(22px,5vw,34px);line-height:1.15;letter-spacing:.08em;padding:20px 22px;margin:22px 0 16px;
+  user-select:all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.steps{list-style-position:inside;margin:30px 0 0;border-top:2px solid var(--ink)}
+.steps li{padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li::marker{font-family:var(--display);font-weight:800;color:var(--ink)}
+.spin{color:var(--mute)}
+.muted{font-size:15px;color:var(--mute);margin-top:30px}
+.card .muted a{color:var(--mute)}
+
+/* ---------- footer ---------- */
+.foot{background:#000;color:#9b9b9b;font-size:14.5px}
+.foot-in{max-width:1180px;margin:0 auto;padding:44px 24px 56px}
+.foot-brand{font-family:var(--display);font-weight:800;font-size:24px;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 30px;padding-bottom:26px;margin-bottom:22px;border-bottom:1px solid #2c2c2c}
+.foot nav a{color:#fff;text-decoration:none;font-weight:500}
+.foot nav a:hover{text-decoration:underline}
+.foot p{max-width:86ch;margin-top:10px}
+
+/* ---------- narrow screens ---------- */
+@media(max-width:980px){
+  .shell{grid-template-columns:minmax(0,720px)}
+  .related{position:static;max-height:none;overflow:visible;margin-top:56px}
+}
+@media(max-width:860px){
+  .bar{position:static}
+  .bar-in{padding:0 18px}
+  .nav{order:3;flex:0 0 100%;margin-right:0;flex-wrap:nowrap;gap:20px;overflow-x:auto;white-space:nowrap;
+    padding-bottom:10px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .bar-cta{margin-left:auto}
+  .wrap{padding:0 18px}
+  .hero .wrap{padding-top:38px;padding-bottom:34px}
+  .shell{padding-top:32px;padding-bottom:64px}
+  body{font-size:17px}
+  .doc>p:first-child{font-size:19px}
+  .doc h2{font-size:27px;margin-top:40px}
+  .calc{padding:22px 18px 24px}
+  .cta,.btn{font-size:18px;padding:11px 20px 12px}
+  .card{padding:32px 0 64px}
+  .foot-in{padding:36px 18px 44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -13,29 +13,8 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,900&display=swap" rel="stylesheet">
-<style>
-:root{--parch:#d7c4ac;--brown:#4a3226;--ink:#2b1d12;--outline:#1f150d;--gold:#ffb800;--edge:#2b1d12}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:linear-gradient(180deg,#e6d6c0,var(--parch) 40%,#cbb59a);font-family:"Nunito Sans",system-ui,sans-serif;color:#4a3a28;font-size:15.5px;line-height:1.7;padding:40px 20px 80px}
-.doc{max-width:760px;margin:0 auto;background:linear-gradient(180deg,#fffef9,#faf3e4);border:3px solid var(--edge);border-radius:18px;box-shadow:0 8px 0 rgba(43,29,18,.9),0 24px 40px rgba(20,12,6,.25);padding:44px 46px}
-h1{font-family:"Lilita One",sans-serif;font-weight:400;font-size:32px;color:#fff;-webkit-text-stroke:2.5px var(--outline);paint-order:stroke fill;text-shadow:0 3px 0 var(--outline);margin-bottom:6px}
-h2{font-family:"Lilita One",sans-serif;font-weight:400;font-size:21px;color:var(--ink);margin:30px 0 8px}
-h3{font-size:16px;color:var(--ink);margin:20px 0 6px}
-p,li{color:#5c4a38;margin-bottom:10px}
-ul,ol{padding-left:22px;margin-bottom:12px}
-.updated{font-size:13px;color:#9a8567;margin-bottom:22px}
-a{color:#0068c9}
-strong{color:var(--ink)}
-.home{display:inline-block;margin-bottom:18px;font-weight:800;text-decoration:none;font-size:14px}
-.cta{display:inline-block;background:linear-gradient(180deg,#ffe9a8,#ffd351);border:2.5px solid #5c3d00;border-radius:12px;color:#5c3d00;font-weight:900;padding:12px 22px;text-decoration:none;margin:14px 0;box-shadow:0 3px 0 #5c3d00}
-.related{background:#f4ecdc;border:2px solid #eadfcb;border-radius:12px;padding:16px 20px;margin-top:30px}
-.related h2{margin-top:0;font-size:17px}
-table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px}
-th,td{border:2px solid #eadfcb;padding:8px 10px;text-align:left}
-th{background:#f4ecdc;color:var(--ink)}
-@media (max-width:600px){.doc{padding:28px 22px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/pages.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How do you run a Clash of Clans bot on Windows?","acceptedAnswer":{"@type":"Answer","text":"Install the free BlueStacks emulator, install Clash of Clans inside it and log in with your Supercell ID, then install a desktop bot like Goblins Farm. The bot reads the emulator screen and sends simulated taps through ADB, which Goblins Farm's setup wizard detects automatically."}},
@@ -44,11 +23,35 @@ th{background:#f4ecdc;color:var(--ink)}
 </script>
 <script defer src="/assets/ph.js"></script>
 </head>
-<body>
-<div class="doc">
-<a class="home" href="/">&larr; goblinsfarm.com</a>
+<body class="pg pg-guide">
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="/"><img src="../assets/logo.png" alt="" width="34" height="34">Goblins Farm</a>
+    <nav class="nav" aria-label="Site">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../tools/upgrade-calculator/">Calculator</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html" aria-current="page">Guides</a>
+    </nav>
+    <a class="bar-cta" href="/#pricing">Get the bot</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+<div class="wrap">
+<p class="kicker">Bot guides</p>
 <h1>Clash of Clans Bot for Windows, The PC Setup Guide</h1>
 <p class="updated">Updated: 24 August 2026</p>
+</div>
+</div>
+
+<div class="wrap shell">
+<article class="doc">
 
 <p>Windows is where Clash of Clans botting was born. Emulators ran best there, MyBot was Windows-only, and a PC that sits on a desk all night is the natural home for a farming loop. If you searched for a CoC bot for PC, this page walks through how the setup works in 2026, what to expect running it overnight, and one honest note about antivirus warnings that most bot sites skip.</p>
 
@@ -92,8 +95,9 @@ th{background:#f4ecdc;color:var(--ink)}
 <p>Windows remains the natural home for CoC botting: the best emulator support, always-on hardware, and now maintained tools to run on it. Goblins Farm gives you a modern, actively updated option there, screen reading only, main village farming with loot thresholds and targets, full <a href="../wiki/mechanics/builder-base.html">Builder Base</a> automation, phone remote control, and an auto-updater, for a one-time lifetime license from 60 EUR (Main Base 60 EUR, Builder Base 60 EUR, bundle 100 EUR), one device at a time and movable when you change machines. And if you ever switch platforms, the <a href="coc-bot-mac.html">same bot runs on macOS</a>.</p>
 
 <a class="cta" href="/#pricing">Get Goblins Farm for Windows, lifetime from 60 EUR</a>
+</article>
 
-<div class="related">
+<aside class="related">
 <h2>Keep reading</h2>
 <ul>
 <li><a href="../wiki/">The Clash of Clans wiki</a></li>
@@ -105,9 +109,30 @@ th{background:#f4ecdc;color:var(--ink)}
 <li><a href="coc-bot-mac.html">Clash of Clans bot for Mac</a></li>
 <li><a href="is-coc-botting-safe.html">Ban risk, honestly</a></li>
 </ul>
+</aside>
 </div>
+</main>
 
-<p style="margin-top:26px;font-size:13px;color:#9a8567">Goblins Farm is not affiliated with, endorsed by, or associated with Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
-</div>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-brand">Goblins Farm</p>
+    <nav aria-label="Footer">
+      <a href="../wiki/">Wiki</a>
+      <a href="../tutorials/">Tutorials</a>
+      <a href="../tools/upgrade-calculator/">Calculator</a>
+      <a href="../blog/">Blog</a>
+      <a href="../news/">News</a>
+      <a href="../patch-notes/">Patch notes</a>
+      <a href="../dev-notes/">Dev notes</a>
+      <a href="../guides/clash-of-clans-bot.html">Bot guides</a>
+      <a href="../terms.html">Terms</a>
+      <a href="../refunds.html">Refunds</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="mailto:support@goblinsfarm.com">support@goblinsfarm.com</a>
+    </nav>
+    <p>Goblins Farm is not affiliated with, endorsed by, or associated with Supercell. Clash of Clans is a trademark of Supercell Oy. Use of automation may violate the game's Terms of Service. Use at your own risk.</p>
+    <p>© 2026 Goblins Farm</p>
+  </div>
+</footer>
 </body>
 </html>
