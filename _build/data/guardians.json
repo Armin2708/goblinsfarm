@@ -1,0 +1,362 @@
+{
+  "source": {
+    "name": "Supercell game files (official asset CDN)",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
+    "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
+  },
+  "hub": {
+    "nav_label": "Guardians",
+    "h1": "Clash of Clans Guardians",
+    "head_title": "Clash of Clans Guardians, Every Level and Stat",
+    "description": "Every Guardian in Clash of Clans with per-level hitpoints, damage, upgrade cost and time, and what each one does when it is defeated.",
+    "summary": "The 3 Guardians that defend a Home Village from Town Hall 18, with the full level table for each one, read from the game files.",
+    "groups": [
+      {
+        "h": "Guardians",
+        "blurb": "One defends at a time; it cannot defend while it is upgrading.",
+        "style": "cards",
+        "members": [
+          "Longshot",
+          "Smasher",
+          "Logger"
+        ]
+      }
+    ],
+    "faq": [],
+    "related": [],
+    "priority": "0.7",
+    "sections": [
+      {
+        "id": "compared",
+        "h": "Guardians compared",
+        "body": "<p>A village keeps one Guardian on guard at a time and can switch between them freely, but a Guardian that is upgrading cannot defend, so the upgrade times below are also time spent relying on another one.</p><div class=\"tablewrap full\"><table><caption>Every Guardian</caption><thead><tr><th>Guardian</th><th>Levels</th><th>Hitpoints</th><th>DPS</th><th>Range</th><th>Damage</th><th>Cost of every level</th></tr></thead><tbody><tr><td><a href=\"longshot.html\">Longshot</a></td><td>5</td><td>7,000 to 11,000</td><td>330 to 450</td><td>11 tiles</td><td>Area splash</td><td>94,000,000 Elixir</td></tr><tr><td><a href=\"smasher.html\">Smasher</a></td><td>10</td><td>12,000 to 21,000</td><td>500 to 950</td><td>1.25 tiles</td><td>Area splash</td><td>199,500,000 Elixir</td></tr><tr><td><a href=\"logger.html\">Logger</a></td><td>5</td><td>8,000 to 12,000</td><td>230 to 350</td><td>7 tiles</td><td>Line</td><td>94,000,000 Elixir</td></tr></tbody></table></div>"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "slug": "longshot",
+      "name": "Longshot",
+      "description": "Longshot Guardian stats for every level in Clash of Clans: hitpoints, damage per second, upgrade cost, time and Town Hall.",
+      "blurb": "5 levels, 7,000 to 11,000 hitpoints",
+      "summary": "Longshot is a Guardian, one of the defenders a village chooses from to fight when it is attacked. It has 5 levels, from 7,000 to 11,000 hitpoints, and is available from Town Hall 18. Its ability is Final Blow: leaves an explosive surprise for enemies when defeated.",
+      "quick": {
+        "Role": "Defends the village when it is attacked",
+        "Levels": "5",
+        "Targets": "Ground and air",
+        "Damage type": "Area splash, 1-tile radius",
+        "Range": "11 tiles",
+        "Attack speed": "1.8s",
+        "Movement speed": "12",
+        "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+        "When defeated": "1,000 damage in a 3.5-tile radius",
+        "Ability": "Final Blow"
+      },
+      "tags": [
+        {
+          "label": "Guardian",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Longshot stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "7,000",
+              "330",
+              "—",
+              "—",
+              "18"
+            ],
+            [
+              "2",
+              "8,000",
+              "360",
+              "18,000,000 Elixir",
+              "7 d",
+              "18"
+            ],
+            [
+              "3",
+              "9,000",
+              "390",
+              "22,000,000 Elixir",
+              "9 d",
+              "18"
+            ],
+            [
+              "4",
+              "10,000",
+              "420",
+              "26,000,000 Elixir",
+              "11 d",
+              "18"
+            ],
+            [
+              "5",
+              "11,000",
+              "450",
+              "28,000,000 Elixir",
+              "13 d",
+              "18"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "guardians:smasher",
+        "guardians:logger",
+        "buildings:guardian-shrine",
+        "townhalls:town-hall-18"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "ui",
+        "export": "longshot_portrait"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "smasher",
+      "name": "Smasher",
+      "description": "Smasher Guardian stats for every level in Clash of Clans: hitpoints, damage per second, upgrade cost, time and Town Hall.",
+      "blurb": "10 levels, 12,000 to 21,000 hitpoints",
+      "summary": "Smasher is a Guardian, one of the defenders a village chooses from to fight when it is attacked. It has 10 levels, from 12,000 to 21,000 hitpoints, and is available from Town Hall 18. Its ability is Sore Loser: rages out when the Town Hall is destroyed and leaves a rage aura behind when defeated.",
+      "quick": {
+        "Role": "Defends the village when it is attacked",
+        "Levels": "10",
+        "Targets": "Ground and air",
+        "Damage type": "Area splash, 2.5-tile radius",
+        "Range": "1.25 tiles",
+        "Attack speed": "1.8s",
+        "Movement speed": "20",
+        "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+        "When defeated": "Rage aura, +60% damage, 5-tile radius; 6 tiles from level 10",
+        "When the Town Hall is destroyed": "+60% damage",
+        "Ability": "Sore Loser"
+      },
+      "tags": [
+        {
+          "label": "Guardian",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Smasher stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "12,000",
+              "500",
+              "—",
+              "—",
+              "18"
+            ],
+            [
+              "2",
+              "13,000",
+              "550",
+              "13,000,000 Elixir",
+              "5 d",
+              "18"
+            ],
+            [
+              "3",
+              "14,000",
+              "600",
+              "16,000,000 Elixir",
+              "7 d",
+              "18"
+            ],
+            [
+              "4",
+              "15,000",
+              "650",
+              "19,000,000 Elixir",
+              "9 d",
+              "18"
+            ],
+            [
+              "5",
+              "16,000",
+              "700",
+              "21,500,000 Elixir",
+              "11 d",
+              "18"
+            ],
+            [
+              "6",
+              "17,000",
+              "750",
+              "24,000,000 Elixir",
+              "12 d",
+              "19"
+            ],
+            [
+              "7",
+              "18,000",
+              "800",
+              "25,000,000 Elixir",
+              "12 d 12 h",
+              "19"
+            ],
+            [
+              "8",
+              "19,000",
+              "850",
+              "26,000,000 Elixir",
+              "13 d",
+              "19"
+            ],
+            [
+              "9",
+              "20,000",
+              "900",
+              "27,000,000 Elixir",
+              "13 d 12 h",
+              "19"
+            ],
+            [
+              "10",
+              "21,000",
+              "950",
+              "28,000,000 Elixir",
+              "14 d",
+              "19"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "guardians:longshot",
+        "guardians:logger",
+        "buildings:guardian-shrine",
+        "townhalls:town-hall-18"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "ui",
+        "export": "smasher_portrait"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "logger",
+      "name": "Logger",
+      "description": "Logger Guardian stats for every level in Clash of Clans: hitpoints, damage per second, upgrade cost, time and Town Hall.",
+      "blurb": "5 levels, 8,000 to 12,000 hitpoints",
+      "summary": "Logger is a Guardian, one of the defenders a village chooses from to fight when it is attacked. It has 5 levels, from 8,000 to 12,000 hitpoints, and is available from Town Hall 18. Its shots carry on 5 tiles past the target, damaging every troop in the way and pushing them back.",
+      "quick": {
+        "Role": "Defends the village when it is attacked",
+        "Levels": "5",
+        "Targets": "Ground and air",
+        "Damage type": "Line, hits everything in its path",
+        "Range": "7 tiles",
+        "Attack speed": "2.5s",
+        "Movement speed": "8",
+        "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+        "Pushes troops back": "Yes"
+      },
+      "tags": [
+        {
+          "label": "Guardian",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Logger stats by level",
+          "columns": [
+            "Level",
+            "Hitpoints",
+            "DPS",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "8,000",
+              "230",
+              "—",
+              "—",
+              "18"
+            ],
+            [
+              "2",
+              "9,000",
+              "260",
+              "18,000,000 Elixir",
+              "7 d",
+              "18"
+            ],
+            [
+              "3",
+              "10,000",
+              "290",
+              "22,000,000 Elixir",
+              "9 d",
+              "18"
+            ],
+            [
+              "4",
+              "11,000",
+              "320",
+              "26,000,000 Elixir",
+              "11 d",
+              "18"
+            ],
+            [
+              "5",
+              "12,000",
+              "350",
+              "28,000,000 Elixir",
+              "13 d",
+              "18"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "guardians:longshot",
+        "guardians:smasher",
+        "buildings:guardian-shrine",
+        "townhalls:town-hall-18"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "ui",
+        "export": "logger_portrait"
+      },
+      "has_prose": false
+    }
+  ]
+}

@@ -2000,6 +2000,10 @@
           "body": "<p>The headline numbers first. The upgrade is <strong>27,000,000 gold over thirteen days</strong> and the Town Hall itself has 11,200 hitpoints.</p><p>Two defences unlock, two of each. The <a href='../buildings/firecracker-tower.html'>Firecracker Tower</a> hits ground and air for 270 damage per second over a 10 tile range and costs 31,000,000 gold. The <a href='../buildings/spiky-tower.html'>Spiky Tower</a> is the unusual one: it is paid for in <strong>dark elixir, 500,000 of it</strong>, and the game files list no damage figure for it, so what it does is not something a stat table can tell you. A <a href='../buildings/guardian-shrine.html'>Guardian Shrine</a> also appears, placed free and instantly.</p><p>Every hero gains five levels: the Barbarian King and Archer Queen to 115, the Minion Prince to 100, the Grand Warden to 90, the Royal Champion to 60 and the Dragon Duke to 30. Thirty troops and seven spells gain a level in the Laboratory, which itself goes to level 17.</p><p>Storages grow too. A level 20 Gold or Elixir Storage holds 7,000,000, so four of them plus the Town Hall come to <strong>33,000,000</strong> of each, and a level 14 Dark Elixir Storage brings dark elixir to <strong>530,000</strong>. The attack search fee rises again, to 1,800 gold.</p>"
         },
         {
+          "h": "Squads and Guardians",
+          "body": "<p>Two systems that began earlier finish here, and both are paid for in elixir.</p><p><strong>Squad abilities.</strong> Squads themselves unlock from Town Hall 8, but each squad's two upgrades need Laboratory level 17, which is this Town Hall. Across all twelve <a href='../squads/'>squads</a> that is twenty-four pieces of research: 521,000,000 elixir and 2,650,000 dark elixir, and 329 days 12 hours of research time added together. The last squad, the <a href='../squads/baby-dragon-squad.html'>Baby Dragon Squad</a>, also unlocks here, at Squad Barracks level 12 (32,000,000 elixir, sixteen days).</p><p><strong>Guardians.</strong> At Town Hall 18 the <a href='../guardians/'>Guardians</a> live in the Town Hall. Here they move to the Guardian Shrine, which is free and instant to place. <a href='../guardians/smasher.html'>Smasher</a> is the one with anything new: levels 6 to 10 need Town Hall 19 and cost 130,000,000 elixir and 65 days between them. <a href='../guardians/longshot.html'>Longshot</a> and <a href='../guardians/logger.html'>Logger</a> stop at level 5, which Town Hall 18 already allows. A Guardian cannot defend while it upgrades, so keep one of the other two on guard for those 65 days.</p>"
+        },
+        {
           "h": "Upgrade order",
           "body": "<p>At most levels the order is a matter of judgement. Here the prices settle part of it, because several upgrades cost more than you can hold when you arrive.</p><ul><li><strong>Dark Elixir Storage first.</strong> You arrive able to hold 500,000 dark elixir. The first new hero level costs exactly that, and every level after it costs more: 505,000, 510,000, up to 520,000. Until the storage reaches level 14 (24,000,000 elixir, thirteen days) you can buy one hero level and nothing else.</li><li><strong>Gold and Elixir Storages next.</strong> You arrive able to hold 31,000,000. That covers the first Firecracker Tower and the Laboratory, and nothing dearer: the second Firecracker Tower level and the level 12 <a href='../buildings/squad-barracks.html'>Squad Barracks</a> are 32,000,000 each.</li><li><strong>Laboratory and Hero Hall</strong>, at 30,500,000 elixir each, because both gate everything else you will research or level here.</li><li><strong>One Spiky Tower or one hero, not both.</strong> They draw on the same dark elixir, at half a million a time.</li><li><strong>Existing defences and walls with what is left.</strong> Walls go to level 20.</li></ul><p>The general reasoning is in <a href='../mechanics/upgrade-priority.html'>upgrade priority</a>.</p>"
         },
@@ -2050,7 +2054,9 @@
         "buildings:firecracker-tower",
         "buildings:spiky-tower",
         "mechanics:dark-elixir",
-        "townhalls:town-hall-18"
+        "townhalls:town-hall-18",
+        "guardians:smasher",
+        "squads:baby-dragon-squad"
       ],
       "priority": "0.7",
       "unlocks": [

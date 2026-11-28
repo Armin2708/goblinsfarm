@@ -39,6 +39,7 @@ SKIP = {"site", "wiki", "news", "blog", "tutorials", "patchnotes", "mechanics"}
 LABEL = {
     "troops": ("Troops", "wiki/troops"), "spells": ("Spells", "wiki/spells"),
     "heroes": ("Heroes", "wiki/heroes"), "equipment": ("Equipment", "wiki/equipment"),
+    "squads": ("Squads", "wiki/squads"), "guardians": ("Guardians", "wiki/guardians"),
     "pets": ("Pets", "wiki/pets"), "buildings": ("Buildings", "wiki/buildings"),
     "traps": ("Traps", "wiki/traps"), "townhalls": ("Town Halls", "wiki/town-hall"),
     "bb_troops": ("Builder Base troops", "wiki/builder-base/troops"),

@@ -30,7 +30,7 @@ COLLECTIONS = ["troops", "spells", "heroes", "buildings", "townhalls",
                "pets", "equipment", "traps",
                "bb_troops", "bb_buildings",
                "capital_troops", "capital_spells", "capital_buildings",
-               "capital_districts"]
+               "capital_districts", "squads", "guardians"]
 
 # Limited-time event units. Real, but they are not part of the standard roster and
 # publishing them as stat-only pages adds thin content for no search value.
@@ -112,6 +112,16 @@ TOPIC_LINK = {
     "capital_spells": "mechanics:clan-capital-and-raid-weekends",
     "capital_buildings": "mechanics:clan-capital-and-raid-weekends",
     "capital_districts": "mechanics:clan-capital-and-raid-weekends",
+    "squads": "mechanics:troop-targeting-and-ai",
+    "guardians": "mechanics:defence-mechanics",
+}
+
+
+# Buildings whose whole purpose is another section. Sibling links alone leave
+# the Squad Barracks page with no way to reach the squads it trains.
+SECTION_LINK = {
+    ("buildings", "squad-barracks"): {"href": "/wiki/squads/", "label": "Squads"},
+    ("buildings", "guardian-shrine"): {"href": "/wiki/guardians/", "label": "Guardians"},
 }
 
 
@@ -296,6 +306,10 @@ def main() -> int:
                 data["hub"][field] = text.replace("{count}", str(len(kept)))
 
         linked = autolink(name, data)
+        for entry in kept:
+            extra = SECTION_LINK.get((name, entry["slug"]))
+            if extra and extra not in entry.get("related", []):
+                entry["related"] = [extra] + list(entry.get("related", []))
 
         # hub prose overlay lives under the reserved key "_hub"
         if "_hub" in overlay:

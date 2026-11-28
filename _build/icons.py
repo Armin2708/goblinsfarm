@@ -271,6 +271,8 @@ RULES: list[tuple[str, str]] = [
 # Which frame and colour family each collection uses.
 STYLE = {
     "troops":            ("tile", "elixir"),
+    "squads":            ("banner", "elixir"),
+    "guardians":         ("crest", "parch"),
     "spells":            ("disc", "elixir"),
     "heroes":            ("crest", "gold"),
     "equipment":         ("hex", "gold"),

@@ -1,0 +1,1218 @@
+{
+  "source": {
+    "name": "Supercell game files (official asset CDN)",
+    "url": "https://game-assets.clashofclans.com/0f8af5ebc59dc7b88f884643c1fb8b57928113d6/",
+    "snapshot_date": "19.32.5",
+    "game_version": "19.32.5",
+    "fingerprint": "0f8af5ebc59dc7b88f884643c1fb8b57928113d6",
+    "fetched": "2026-11-27",
+    "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+    "caption": "Read from Clash of Clans game files, version 19.32.5, verify in-game before committing an upgrade"
+  },
+  "hub": {
+    "nav_label": "Squads",
+    "h1": "Clash of Clans Squads",
+    "head_title": "Clash of Clans Squads, Every Squad, Ability and Cost",
+    "description": "Every Home Village squad in Clash of Clans: the troops in it, the housing space it saves, when it unlocks, and what each ability upgrade costs.",
+    "summary": "All 12 Home Village squads trained in the Squad Barracks, with the troops in each, the housing space it takes against the same troops trained singly, and the ability upgrades, read from the game files.",
+    "groups": [
+      {
+        "h": "Squads",
+        "blurb": "In the order the Squad Barracks unlocks them.",
+        "style": "cards",
+        "members": [
+          "Barch Squad",
+          "Giant Wizard Squad",
+          "Wall Breaker Squad",
+          "Minion Squad",
+          "Balloon Squad",
+          "Golem Witch Squad",
+          "Hog Rider Squad",
+          "Miner Squad",
+          "Healer Squad",
+          "P.E.K.K.A Titan Squad",
+          "Dragons Squad",
+          "Baby Dragon Squad"
+        ]
+      }
+    ],
+    "faq": [],
+    "related": [],
+    "priority": "0.7",
+    "sections": [
+      {
+        "id": "compared",
+        "h": "Squads compared",
+        "body": "<p>A squad is trained and deployed as one unit and takes less housing space than the same troops trained one by one. How much less varies a great deal: the Barch Squad saves 50% of its troops' housing space, the Dragons Squad 6%. Every squad's two upgrades need Town Hall 19.</p><div class=\"tablewrap full\"><table><caption>Every squad, in unlock order</caption><thead><tr><th>Squad</th><th>Troops</th><th>Housing space</th><th>Trained singly</th><th>Saved</th><th>Town Hall</th><th>Ability</th></tr></thead><tbody><tr><td><a href=\"barch-squad.html\">Barch Squad</a></td><td>15 x Barbarian, 15 x Archer</td><td>15</td><td>30</td><td>15 (50%)</td><td>8</td><td>Splash Resistance</td></tr><tr><td><a href=\"giant-wizard-squad.html\">Giant Wizard Squad</a></td><td>3 x Giant, 5 x Wizard</td><td>25</td><td>35</td><td>10 (29%)</td><td>9</td><td>Splash Resistance</td></tr><tr><td><a href=\"wall-breaker-squad.html\">Wall Breaker Squad</a></td><td>5 x Wall Breaker</td><td>8</td><td>10</td><td>2 (20%)</td><td>10</td><td>Stealthy Start</td></tr><tr><td><a href=\"minion-squad.html\">Minion Squad</a></td><td>8 x Minion</td><td>12</td><td>16</td><td>4 (25%)</td><td>11</td><td>Splash Resistance</td></tr><tr><td><a href=\"balloon-squad.html\">Balloon Squad</a></td><td>4 x Balloon</td><td>16</td><td>20</td><td>4 (20%)</td><td>12</td><td>Trap Sense</td></tr><tr><td><a href=\"golem-witch-squad.html\">Golem Witch Squad</a></td><td>1 x Golem, 4 x Witch</td><td>55</td><td>78</td><td>23 (29%)</td><td>13</td><td>Splash Resistance</td></tr><tr><td><a href=\"hog-rider-squad.html\">Hog Rider Squad</a></td><td>12 x Hog Rider</td><td>48</td><td>60</td><td>12 (20%)</td><td>14</td><td>Trap Sense</td></tr><tr><td><a href=\"miner-squad.html\">Miner Squad</a></td><td>10 x Miner</td><td>48</td><td>60</td><td>12 (20%)</td><td>15</td><td>Trap Sense</td></tr><tr><td><a href=\"healer-squad.html\">Healer Squad</a></td><td>5 x Healer, 1 x Balloon</td><td>70</td><td>75</td><td>5 (7%)</td><td>16</td><td>Shielded Start</td></tr><tr><td><a href=\"pekka-titan-squad.html\">P.E.K.K.A Titan Squad</a></td><td>1 x P.E.K.K.A, 1 x Electro Titan</td><td>46</td><td>57</td><td>11 (19%)</td><td>17</td><td>Focus Attack</td></tr><tr><td><a href=\"dragons-squad.html\">Dragons Squad</a></td><td>2 x Dragon, 2 x Dragon Rider</td><td>85</td><td>90</td><td>5 (6%)</td><td>18</td><td>Shielded Start</td></tr><tr><td><a href=\"baby-dragon-squad.html\">Baby Dragon Squad</a></td><td>3 x Baby Dragon</td><td>26</td><td>30</td><td>4 (13%)</td><td>19</td><td>Tantrum</td></tr></tbody></table></div>"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "slug": "baby-dragon-squad",
+      "name": "Baby Dragon Squad",
+      "description": "Baby Dragon Squad in Clash of Clans: 3 x Baby Dragon, 26 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "3 x Baby Dragon; 26 housing space",
+      "summary": "The Baby Dragon Squad is a Home Village squad: 3 x Baby Dragon trained and deployed as one unit for 26 housing space, where the same troops trained one by one take 30. It is trained in the Squad Barracks from level 12 (Town Hall 19) and has 3 levels; the upgrades add the Tantrum ability.",
+      "quick": {
+        "Troops": "3 x Baby Dragon",
+        "Housing space": "26",
+        "Same troops trained singly": "30",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 12 (Town Hall 19)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Tantrum"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Baby Dragon Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Housing space",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "26",
+              "—",
+              "—",
+              "19"
+            ],
+            [
+              "2",
+              "Tantrum 1",
+              "+100% damage and +50% attack speed with no other air unit within 4.5 tiles",
+              "26",
+              "27,500,000 Elixir",
+              "13 d",
+              "19"
+            ],
+            [
+              "3",
+              "Tantrum 1",
+              "+100% damage and +50% attack speed with no other air unit within 4.5 tiles",
+              "24",
+              "32,000,000 Elixir",
+              "15 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Baby Dragon Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Baby Dragon",
+              "3",
+              "10",
+              "30"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:baby-dragon",
+        "buildings:squad-barracks",
+        "squads:barch-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_baby_dragon",
+        "export": "info_squad_baby_dragon"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "balloon-squad",
+      "name": "Balloon Squad",
+      "description": "Balloon Squad in Clash of Clans: 4 x Balloon, 16 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "4 x Balloon; 16 housing space",
+      "summary": "The Balloon Squad is a Home Village squad: 4 x Balloon trained and deployed as one unit for 16 housing space, where the same troops trained one by one take 20. It is trained in the Squad Barracks from level 5 (Town Hall 12) and has 3 levels; the upgrades add the Trap Sense ability.",
+      "quick": {
+        "Troops": "4 x Balloon",
+        "Housing space": "16",
+        "Same troops trained singly": "20",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 5 (Town Hall 12)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Trap Sense"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Balloon Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "12"
+            ],
+            [
+              "2",
+              "Trap Sense 1",
+              "15% less trap damage",
+              "28,500,000 Elixir",
+              "13 d 12 h",
+              "19"
+            ],
+            [
+              "3",
+              "Trap Sense 2",
+              "20% less trap damage",
+              "32,000,000 Elixir",
+              "15 d 12 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Balloon Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Balloon",
+              "4",
+              "5",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:balloon",
+        "buildings:squad-barracks",
+        "squads:golem-witch-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_balloon",
+        "export": "info_squad_balloon"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "barch-squad",
+      "name": "Barch Squad",
+      "description": "Barch Squad in Clash of Clans: 15 x Barbarian and 15 x Archer, 15 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "15 x Barbarian, 15 x Archer; 15 housing space",
+      "summary": "The Barch Squad is a Home Village squad: 15 x Barbarian and 15 x Archer trained and deployed as one unit for 15 housing space, where the same troops trained one by one take 30. It is trained in the Squad Barracks from level 1 (Town Hall 8) and has 3 levels; the upgrades add the Splash Resistance ability.",
+      "quick": {
+        "Troops": "15 x Barbarian, 15 x Archer",
+        "Housing space": "15",
+        "Same troops trained singly": "30",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 1 (Town Hall 8)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Splash Resistance"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Barch Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "8"
+            ],
+            [
+              "2",
+              "Splash Resistance 1",
+              "Splash hits at most 6 of the squad",
+              "23,500,000 Elixir",
+              "11 d",
+              "19"
+            ],
+            [
+              "3",
+              "Splash Resistance 2",
+              "Splash hits at most 5 of the squad",
+              "32,500,000 Elixir",
+              "15 d 12 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Barch Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Barbarian",
+              "15",
+              "1",
+              "15"
+            ],
+            [
+              "Archer",
+              "15",
+              "1",
+              "15"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:barbarian",
+        "troops:archer",
+        "buildings:squad-barracks",
+        "squads:giant-wizard-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_barcher",
+        "export": "info_squad_barcher"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "dragons-squad",
+      "name": "Dragons Squad",
+      "description": "Dragons Squad in Clash of Clans: 2 x Dragon and 2 x Dragon Rider, 85 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "2 x Dragon, 2 x Dragon Rider; 85 housing space",
+      "summary": "The Dragons Squad is a Home Village squad: 2 x Dragon and 2 x Dragon Rider trained and deployed as one unit for 85 housing space, where the same troops trained one by one take 90. It is trained in the Squad Barracks from level 11 (Town Hall 18) and has 3 levels; the upgrades add the Shielded Start ability.",
+      "quick": {
+        "Troops": "2 x Dragon, 2 x Dragon Rider",
+        "Housing space": "85",
+        "Same troops trained singly": "90",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 11 (Town Hall 18)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Shielded Start"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Dragons Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "18"
+            ],
+            [
+              "2",
+              "Shielded Start 1",
+              "No damage for 2 s on deploy",
+              "29,500,000 Elixir",
+              "14 d",
+              "19"
+            ],
+            [
+              "3",
+              "Shielded Start 2",
+              "No damage for 3 s on deploy",
+              "32,000,000 Elixir",
+              "16 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Dragons Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Dragon",
+              "2",
+              "20",
+              "40"
+            ],
+            [
+              "Dragon Rider",
+              "2",
+              "25",
+              "50"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:dragon",
+        "troops:dragon-rider",
+        "buildings:squad-barracks",
+        "squads:baby-dragon-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_dragon",
+        "export": "info_squad_dragon"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "giant-wizard-squad",
+      "name": "Giant Wizard Squad",
+      "description": "Giant Wizard Squad in Clash of Clans: 3 x Giant and 5 x Wizard, 25 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "3 x Giant, 5 x Wizard; 25 housing space",
+      "summary": "The Giant Wizard Squad is a Home Village squad: 3 x Giant and 5 x Wizard trained and deployed as one unit for 25 housing space, where the same troops trained one by one take 35. It is trained in the Squad Barracks from level 2 (Town Hall 9) and has 3 levels; the upgrades add the Splash Resistance ability.",
+      "quick": {
+        "Troops": "3 x Giant, 5 x Wizard",
+        "Housing space": "25",
+        "Same troops trained singly": "35",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 2 (Town Hall 9)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Splash Resistance"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Giant Wizard Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "9"
+            ],
+            [
+              "2",
+              "Splash Resistance 1",
+              "Splash hits at most 5 of the squad",
+              "25,000,000 Elixir",
+              "12 d",
+              "19"
+            ],
+            [
+              "3",
+              "Splash Resistance 2",
+              "Splash hits at most 4 of the squad",
+              "32,500,000 Elixir",
+              "16 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Giant Wizard Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Giant",
+              "3",
+              "5",
+              "15"
+            ],
+            [
+              "Wizard",
+              "5",
+              "4",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:giant",
+        "troops:wizard",
+        "buildings:squad-barracks",
+        "squads:wall-breaker-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_giant_wizard",
+        "export": "info_squad_giant_wizard"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "golem-witch-squad",
+      "name": "Golem Witch Squad",
+      "description": "Golem Witch Squad in Clash of Clans: 1 x Golem and 4 x Witch, 55 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "1 x Golem, 4 x Witch; 55 housing space",
+      "summary": "The Golem Witch Squad is a Home Village squad: 1 x Golem and 4 x Witch trained and deployed as one unit for 55 housing space, where the same troops trained one by one take 78. It is trained in the Squad Barracks from level 6 (Town Hall 13) and has 3 levels; the upgrades add the Splash Resistance ability.",
+      "quick": {
+        "Troops": "1 x Golem, 4 x Witch",
+        "Housing space": "55",
+        "Same troops trained singly": "78",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 6 (Town Hall 13)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Splash Resistance"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "dark"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Golem Witch Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "13"
+            ],
+            [
+              "2",
+              "Splash Resistance 1",
+              "Splash hits at most 3 of the squad",
+              "420,000 Dark Elixir",
+              "13 d",
+              "19"
+            ],
+            [
+              "3",
+              "Splash Resistance 2",
+              "Splash hits at most 2 of the squad",
+              "500,000 Dark Elixir",
+              "16 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Golem Witch Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Golem",
+              "1",
+              "30",
+              "30"
+            ],
+            [
+              "Witch",
+              "4",
+              "12",
+              "48"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:golem",
+        "troops:witch",
+        "buildings:squad-barracks",
+        "squads:hog-rider-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_golem_witch",
+        "export": "info_squad_golem_witch"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "healer-squad",
+      "name": "Healer Squad",
+      "description": "Healer Squad in Clash of Clans: 5 x Healer and 1 x Balloon, 70 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "5 x Healer, 1 x Balloon; 70 housing space",
+      "summary": "The Healer Squad is a Home Village squad: 5 x Healer and 1 x Balloon trained and deployed as one unit for 70 housing space, where the same troops trained one by one take 75. It is trained in the Squad Barracks from level 9 (Town Hall 16) and has 3 levels; the upgrades add the Shielded Start ability.",
+      "quick": {
+        "Troops": "5 x Healer, 1 x Balloon",
+        "Housing space": "70",
+        "Same troops trained singly": "75",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 9 (Town Hall 16)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Shielded Start"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Healer Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "16"
+            ],
+            [
+              "2",
+              "Shielded Start 1",
+              "No damage for 2 s on deploy",
+              "29,000,000 Elixir",
+              "13 d 18 h",
+              "19"
+            ],
+            [
+              "3",
+              "Shielded Start 2",
+              "No damage for 3 s on deploy",
+              "32,000,000 Elixir",
+              "15 d 18 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Healer Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Healer",
+              "5",
+              "14",
+              "70"
+            ],
+            [
+              "Balloon",
+              "1",
+              "5",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:healer",
+        "troops:balloon",
+        "buildings:squad-barracks",
+        "squads:pekka-titan-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_healer",
+        "export": "info_squad_healer"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "hog-rider-squad",
+      "name": "Hog Rider Squad",
+      "description": "Hog Rider Squad in Clash of Clans: 12 x Hog Rider, 48 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "12 x Hog Rider; 48 housing space",
+      "summary": "The Hog Rider Squad is a Home Village squad: 12 x Hog Rider trained and deployed as one unit for 48 housing space, where the same troops trained one by one take 60. It is trained in the Squad Barracks from level 7 (Town Hall 14) and has 3 levels; the upgrades add the Trap Sense ability.",
+      "quick": {
+        "Troops": "12 x Hog Rider",
+        "Housing space": "48",
+        "Same troops trained singly": "60",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 7 (Town Hall 14)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Trap Sense"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "dark"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Hog Rider Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "14"
+            ],
+            [
+              "2",
+              "Trap Sense 1",
+              "30% less trap damage",
+              "415,000 Dark Elixir",
+              "12 d 12 h",
+              "19"
+            ],
+            [
+              "3",
+              "Trap Sense 2",
+              "40% less trap damage",
+              "480,000 Dark Elixir",
+              "15 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Hog Rider Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Hog Rider",
+              "12",
+              "5",
+              "60"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:hog-rider",
+        "buildings:squad-barracks",
+        "squads:miner-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_hog_rider",
+        "export": "info_squad_hog_rider"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "miner-squad",
+      "name": "Miner Squad",
+      "description": "Miner Squad in Clash of Clans: 10 x Miner, 48 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "10 x Miner; 48 housing space",
+      "summary": "The Miner Squad is a Home Village squad: 10 x Miner trained and deployed as one unit for 48 housing space, where the same troops trained one by one take 60. It is trained in the Squad Barracks from level 8 (Town Hall 15) and has 3 levels; the upgrades add the Trap Sense ability.",
+      "quick": {
+        "Troops": "10 x Miner",
+        "Housing space": "48",
+        "Same troops trained singly": "60",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 8 (Town Hall 15)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Trap Sense"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Miner Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "15"
+            ],
+            [
+              "2",
+              "Trap Sense 1",
+              "30% less trap damage",
+              "21,000,000 Elixir",
+              "10 d",
+              "19"
+            ],
+            [
+              "3",
+              "Trap Sense 2",
+              "40% less trap damage",
+              "30,500,000 Elixir",
+              "13 d 12 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Miner Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Miner",
+              "10",
+              "6",
+              "60"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:miner",
+        "buildings:squad-barracks",
+        "squads:healer-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_miner",
+        "export": "info_squad_miner"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "minion-squad",
+      "name": "Minion Squad",
+      "description": "Minion Squad in Clash of Clans: 8 x Minion, 12 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "8 x Minion; 12 housing space",
+      "summary": "The Minion Squad is a Home Village squad: 8 x Minion trained and deployed as one unit for 12 housing space, where the same troops trained one by one take 16. It is trained in the Squad Barracks from level 4 (Town Hall 11) and has 3 levels; the upgrades add the Splash Resistance ability.",
+      "quick": {
+        "Troops": "8 x Minion",
+        "Housing space": "12",
+        "Same troops trained singly": "16",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 4 (Town Hall 11)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Splash Resistance"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "dark"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Minion Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "11"
+            ],
+            [
+              "2",
+              "Splash Resistance 1",
+              "Splash hits at most 3 of the squad",
+              "370,000 Dark Elixir",
+              "11 d 12 h",
+              "19"
+            ],
+            [
+              "3",
+              "Splash Resistance 2",
+              "Splash hits at most 2 of the squad",
+              "465,000 Dark Elixir",
+              "14 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Minion Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Minion",
+              "8",
+              "2",
+              "16"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:minion",
+        "buildings:squad-barracks",
+        "squads:balloon-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_minion",
+        "export": "info_squad_minion"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "pekka-titan-squad",
+      "name": "P.E.K.K.A Titan Squad",
+      "description": "P.E.K.K.A Titan Squad in Clash of Clans: 1 x P.E.K.K.A and 1 x Electro Titan, 46 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "1 x P.E.K.K.A, 1 x Electro Titan; 46 housing space",
+      "summary": "The P.E.K.K.A Titan Squad is a Home Village squad: 1 x P.E.K.K.A and 1 x Electro Titan trained and deployed as one unit for 46 housing space, where the same troops trained one by one take 57. It is trained in the Squad Barracks from level 10 (Town Hall 17) and has 3 levels; the upgrades add the Focus Attack ability.",
+      "quick": {
+        "Troops": "1 x P.E.K.K.A, 1 x Electro Titan",
+        "Housing space": "46",
+        "Same troops trained singly": "57",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 10 (Town Hall 17)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Focus Attack"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "P.E.K.K.A Titan Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Housing space",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "46",
+              "—",
+              "—",
+              "17"
+            ],
+            [
+              "2",
+              "Focus Attack 1",
+              "All attack one target",
+              "46",
+              "28,000,000 Elixir",
+              "13 d 6 h",
+              "19"
+            ],
+            [
+              "3",
+              "Focus Attack 1",
+              "All attack one target",
+              "44",
+              "32,000,000 Elixir",
+              "15 d 6 h",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the P.E.K.K.A Titan Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "P.E.K.K.A",
+              "1",
+              "25",
+              "25"
+            ],
+            [
+              "Electro Titan",
+              "1",
+              "32",
+              "32"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:pekka",
+        "troops:electro-titan",
+        "buildings:squad-barracks",
+        "squads:dragons-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_pekka_etitan",
+        "export": "info_squad_pekka_etitan"
+      },
+      "has_prose": false
+    },
+    {
+      "slug": "wall-breaker-squad",
+      "name": "Wall Breaker Squad",
+      "description": "Wall Breaker Squad in Clash of Clans: 5 x Wall Breaker, 8 housing space, unlock level, ability and upgrade cost.",
+      "blurb": "5 x Wall Breaker; 8 housing space",
+      "summary": "The Wall Breaker Squad is a Home Village squad: 5 x Wall Breaker trained and deployed as one unit for 8 housing space, where the same troops trained one by one take 10. It is trained in the Squad Barracks from level 3 (Town Hall 10) and has 3 levels; the upgrades add the Stealthy Start ability.",
+      "quick": {
+        "Troops": "5 x Wall Breaker",
+        "Housing space": "8",
+        "Same troops trained singly": "10",
+        "Levels": "3",
+        "Trained in": "Squad Barracks",
+        "Unlocks at": "Squad Barracks level 3 (Town Hall 10)",
+        "Troop levels": "Each member uses its own researched level",
+        "Can be donated": "No",
+        "Ability": "Stealthy Start"
+      },
+      "tags": [
+        {
+          "label": "Squad",
+          "kind": "elixir"
+        }
+      ],
+      "sections": [],
+      "tables": [
+        {
+          "caption": "Wall Breaker Squad levels",
+          "columns": [
+            "Level",
+            "Ability",
+            "Effect",
+            "Upgrade cost",
+            "Upgrade time",
+            "Town Hall"
+          ],
+          "rows": [
+            [
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "10"
+            ],
+            [
+              "2",
+              "Stealthy Start 1",
+              "Invisible for 3 s on deploy",
+              "23,000,000 Elixir",
+              "10 d 12 h",
+              "19"
+            ],
+            [
+              "3",
+              "Stealthy Start 2",
+              "Invisible for 4 s on deploy",
+              "30,500,000 Elixir",
+              "14 d",
+              "19"
+            ]
+          ]
+        },
+        {
+          "caption": "Troops in the Wall Breaker Squad",
+          "columns": [
+            "Troop",
+            "Count",
+            "Housing each",
+            "Housing singly"
+          ],
+          "rows": [
+            [
+              "Wall Breaker",
+              "5",
+              "2",
+              "10"
+            ]
+          ]
+        }
+      ],
+      "related": [
+        "troops:wall-breaker",
+        "buildings:squad-barracks",
+        "squads:minion-squad",
+        "mechanics:troop-targeting-and-ai"
+      ],
+      "priority": "0.6",
+      "art": {
+        "sheet": "info_squad_wall_breaker",
+        "export": "info_squad_wall_breaker"
+      },
+      "has_prose": false
+    }
+  ]
+}

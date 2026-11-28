@@ -51,12 +51,14 @@ TPL_DIR = BUILD_DIR / "templates"
 # Collections rendered as wiki sub-sections: (json file, url folder)
 WIKI_COLLECTIONS = [
     ("troops", "wiki/troops"),
+    ("squads", "wiki/squads"),
     ("spells", "wiki/spells"),
     ("heroes", "wiki/heroes"),
     ("equipment", "wiki/equipment"),
     ("pets", "wiki/pets"),
     ("buildings", "wiki/buildings"),
     ("traps", "wiki/traps"),
+    ("guardians", "wiki/guardians"),
     ("townhalls", "wiki/town-hall"),
     ("mechanics", "wiki/mechanics"),
     # The two side villages are nested a level deeper so their sections read as one
@@ -108,9 +110,9 @@ MECHANIC_BANNERS = {
 # it has been read. Derived from the collection rather than from an entry's
 # tags because the tags are prose and vary; this has to be exhaustive.
 TONES = {
-    "troops": "elixir", "spells": "elixir",
+    "troops": "elixir", "squads": "elixir", "spells": "elixir",
     "heroes": "dark", "pets": "dark", "equipment": "ore",
-    "buildings": "gold", "traps": "gold", "townhalls": "gold",
+    "buildings": "gold", "traps": "gold", "guardians": "gold", "townhalls": "gold",
     "mechanics": "slate",
     "bb_troops": "builder", "bb_buildings": "builder",
     "capital_troops": "capital", "capital_spells": "capital",
@@ -123,8 +125,8 @@ TONES = {
 # a player meets it, then the two side villages, then the pages that explain
 # rules rather than describe things.
 NAV_ORDER = [
-    "townhalls", "troops", "spells", "heroes", "equipment", "pets",
-    "buildings", "traps", "bb_troops", "bb_buildings",
+    "townhalls", "troops", "squads", "spells", "heroes", "equipment", "pets",
+    "buildings", "traps", "guardians", "bb_troops", "bb_buildings",
     "capital_troops", "capital_spells", "capital_buildings", "capital_districts",
     "mechanics",
 ]
@@ -471,6 +473,7 @@ _PLACE = {
 }
 _KIND = {
     "troops": "troop", "spells": "spell", "pets": "hero pet",
+    "squads": "squad", "guardians": "Guardian",
     "buildings": "building", "traps": "trap",
     "bb_troops": "troop", "bb_buildings": "building",
     "capital_troops": "troop", "capital_spells": "spell",
@@ -549,8 +552,102 @@ def _ordinal(n: int) -> str:
     return words[n - 1] if 1 <= n <= len(words) else f"{n}th"
 
 
+def squad_facts(entry: dict) -> list[dict] | None:
+    """A squad's opening section: what it saves, when it unlocks, what each upgrade buys.
+
+    A squad has no hitpoints or damage of its own, so the general paragraph has
+    nothing to say about it except a price. What its numbers do say is the trade
+    it offers -- the same troops for less housing space -- and that is the reason
+    anyone opens the page.
+    """
+    quick = entry.get("quick") or {}
+    tables = [t for t in (entry.get("tables") or []) if t.get("rows")]
+    if not tables:
+        return None
+    name, rows, cols = entry["name"], tables[0]["rows"], tables[0]["columns"]
+    at = {c: i for i, c in enumerate(cols)}
+    paras = []
+    together, singly = _num(quick.get("Housing space")), _num(quick.get("Same troops trained singly"))
+    troops = _join(str(quick.get("Troops") or "").split(", "))
+    if together and singly and singly > together:
+        saved = int(singly - together)
+        paras.append(
+            f"<strong>{name}</strong> puts {troops} into {int(together)} housing space. "
+            f"Trained one by one the same troops take {int(singly)}, so the squad saves "
+            f"{saved} housing space, {round(saved / singly * 100)}% of what they would cost.")
+    unlock = quick.get("Unlocks at")
+    if unlock:
+        paras.append(
+            f"It unlocks at {unlock}. The troops in it fight at the level you have "
+            f"researched each of them to, so the squad has no hitpoints or damage of "
+            f"its own to upgrade.")
+    steps = []
+    for prev, row in zip(rows, rows[1:]):
+        bits = [f"Level {row[at['Level']]} costs {row[at['Upgrade cost']]} and takes "
+                f"{row[at['Upgrade time']]}"]
+        gains = []
+        if row[at["Ability"]] != prev[at["Ability"]]:
+            effect = row[at["Effect"]]
+            gains.append(f"gives {row[at['Ability']]}: {effect[0].lower()}{effect[1:]}")
+        space = at.get("Housing space")
+        if space is not None and row[space] != prev[space]:
+            gains.append(f"lowers its housing space from {prev[space]} to {row[space]}")
+        steps.append(bits[0] + (", and " + _join(gains) if gains else "") + ".")
+    if steps:
+        halls = {row[at["Town Hall"]] for row in rows[1:]}
+        need = (f" {'Both upgrades need' if len(rows) == 3 else 'Every upgrade needs'} "
+                f"Town Hall {halls.pop()}." if len(halls) == 1 else "")
+        paras.append(" ".join(steps) + need)
+    if not paras:
+        return None
+    return [{"id": "at-a-glance", "h": "What the numbers say",
+             "body": "".join(f"<p>{p}</p>" for p in paras)}]
+
+
+def guardian_facts(entry: dict) -> list[dict] | None:
+    """A Guardian's opening section: how far it grows, what that costs, and when."""
+    quick = entry.get("quick") or {}
+    tables = [t for t in (entry.get("tables") or []) if t.get("rows")]
+    if not tables:
+        return None
+    name, table = entry["name"], tables[0]
+    rows, at = table["rows"], {c: i for i, c in enumerate(table["columns"])}
+    first, last = rows[0], rows[-1]
+    paras = [
+        f"<strong>{name}</strong> goes from {first[at['Hitpoints']]} hitpoints and "
+        f"{first[at['DPS']]} damage per second at level 1 to {last[at['Hitpoints']]} and "
+        f"{last[at['DPS']]} at level {last[at['Level']]}. It targets "
+        f"{str(quick.get('Targets') or '').lower()}, reaches {singular(quick.get('Range') or '')} "
+        f"and attacks every {str(quick.get('Attack speed') or '').rstrip('s')} seconds."]
+    money, seconds = _totals(table)
+    money = {k: v for k, v in money.items() if v > 0}
+    if money:
+        bill = _join([f"{_fmt(v)} {k}" for k, v in money.items()])
+        clock = _fmt_duration(seconds)
+        # Which Town Hall each stretch of levels needs, as runs: "2 to 5", "6 to 10".
+        runs = []
+        for row in rows[1:]:
+            hall, level = row[at["Town Hall"]], row[at["Level"]]
+            if runs and runs[-1][0] == hall:
+                runs[-1][2] = level
+            else:
+                runs.append([hall, level, level])
+        gates = _join([f"level{'' if a == b else 's'} {a if a == b else f'{a} to {b}'} "
+                       f"need{'s' if a == b else ''} Town Hall {hall}" for hall, a, b in runs])
+        paras.append(
+            f"Taking it from level 1 to {last[at['Level']]} costs {bill} in total and "
+            f"{clock} of upgrade time: {gates}. A Guardian cannot defend while it is "
+            f"upgrading, so for those {clock} the village needs a different one on guard.")
+    return [{"id": "at-a-glance", "h": "What the numbers say",
+             "body": "".join(f"<p>{p}</p>" for p in paras)}]
+
+
 def derived_facts(collection: str, entry: dict) -> list[dict] | None:
     """An opening section written from one entry's own stat block and tables."""
+    if collection == "squads":
+        return squad_facts(entry)
+    if collection == "guardians":
+        return guardian_facts(entry)
     quick = entry.get("quick") or {}
     tables = [t for t in (entry.get("tables") or []) if t.get("rows")]
     name = entry["name"]
