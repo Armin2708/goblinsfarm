@@ -34,6 +34,16 @@ OUT = Path(__file__).resolve().parent / "data" / "devnotes.json"
 KNOWN_DATES = {"1.1.0": "2026-06-17"}
 
 SERIES = {
+    "1.7": {
+        "sign": "Free 3-day trial",
+        "name": "Goblins Farm 1.7: a free 3-day trial",
+        "head_title": "Goblins Farm 1.7 Dev Notes — Free 3-Day Trial",
+        "description": "What changed in Goblins Farm 1.7: a new install can farm free for "
+                       "3 days with both bases unlocked, no email or payment details.",
+        "summary": "The 1.7 line lets you see the bot farm your own village before you "
+                   "pay for it. One trial per computer, both bases unlocked, and the app "
+                   "shows how long is left.",
+    },
     "1.6": {
         "sign": "4x battle speed and phone status",
         "name": "Goblins Farm 1.6: 4x battle speed, phone status and village screenshots",

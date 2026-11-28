@@ -84,6 +84,7 @@ The wiki and tutorial sections are reference material about the game itself and 
 ## Dev notes
 - [Every release of the Goblins Farm app and what it changed](https://goblinsfarm.com/dev-notes/)
 - [RSS feed](https://goblinsfarm.com/dev-notes/feed.xml)
+- [Goblins Farm 1.7: a free 3-day trial](https://goblinsfarm.com/dev-notes/goblins-farm-1-7.html)
 - [Goblins Farm 1.6: 4x battle speed, phone status and village screenshots](https://goblinsfarm.com/dev-notes/goblins-farm-1-6.html)
 - [Goblins Farm 1.5: Builder Base farming](https://goblinsfarm.com/dev-notes/goblins-farm-1-5.html)
 - [Goblins Farm 1.4: a new name, licences and guided setup](https://goblinsfarm.com/dev-notes/goblins-farm-1-4.html)

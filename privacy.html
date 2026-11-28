@@ -38,7 +38,7 @@
 <div class="hero">
 <div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 22 August 2026</p>
+<p class="updated">Last updated: 27 November 2026</p>
 </div>
 </div>
 
@@ -49,6 +49,7 @@
 <ul>
 <li><strong>When you buy:</strong> your email address and payment details. Payments are handled entirely by Stripe; we never see or store your card number.</li>
 <li><strong>When you activate:</strong> your license key and an anonymous device fingerprint (a one-way hash derived from your computer's name and network hardware) used solely to enforce the one-device license limit, plus activation timestamps.</li>
+<li><strong>When you start a free trial:</strong> the same device fingerprint, a second one-way hash of an identifier your operating system keeps for the computer, and a one-way hash of the network the trial was started from. They are used solely to give each computer one trial. No email address or payment details are collected for a trial.</li>
 <li><strong>Website analytics.</strong> The website uses <a href="https://posthog.com" rel="noopener">PostHog</a> to measure traffic: pages viewed, referring site, country, browser and device, clicks, and session replays with all form input masked. It stores a random visitor id in your browser's local storage (no cookies) and does not sell or share this data. When you buy a licence, our licence server records the sale there too (which product and the amount, linked to that random visitor id) so we can tell which pages lead to purchases; it never sends your name, email or payment details. No ad trackers. The app does not collect gameplay data, screenshots, or personal files.</li>
 </ul>
 
@@ -64,7 +65,7 @@
 </ul>
 
 <h2>Retention</h2>
-<p>License records (email, key, device hash) are kept for as long as the license exists, since they are required to provide the lifetime service. Payment records are retained by Stripe per their legal obligations.</p>
+<p>License records (email, key, device hash) are kept for as long as the license exists, since they are required to provide the lifetime service. Free-trial records (key and the hashes above, no email) are kept so that a computer cannot start a second trial. Payment records are retained by Stripe per their legal obligations.</p>
 
 <h2>Your rights (GDPR)</h2>
 <p>You may request access to, correction of, or deletion of your personal data, subject to our need to keep minimal records for active licenses and legal obligations. Contact <a href="mailto:support@goblinsfarm.com">support@goblinsfarm.com</a>. You may also lodge a complaint with your local data-protection authority.</p>

@@ -24,14 +24,48 @@
   "updated": "27 November 2026",
   "timeline": {
    "first": "18 March 2026",
-   "latest": "1.6.0",
-   "releases": 30,
+   "latest": "1.7.0",
+   "releases": 31,
    "totals": {
-    "new": 22,
+    "new": 23,
     "changed": 22,
-    "fixed": 39
+    "fixed": 40
    },
    "eras": [
+    {
+     "series": "1.7",
+     "sign": "Free 3-day trial",
+     "href": "goblins-farm-1-7.html",
+     "from": "27 Nov 2026",
+     "to": "27 Nov 2026",
+     "releases": [
+      {
+       "label": "1.7.0",
+       "date": "2026-11-27",
+       "date_label": "27 Nov 2026",
+       "href": "goblins-farm-1-7.html#v1-7-0",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 1,
+        "changed": 0,
+        "fixed": 1
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Try it free for 3 days"
+        },
+        {
+         "kind": "fixed",
+         "text": "The license key box shows the real key format"
+        }
+       ],
+       "more": 0
+      }
+     ]
+    },
     {
      "series": "1.6",
      "sign": "4x battle speed and phone status",
@@ -699,6 +733,36 @@
   ]
  },
  "entries": [
+  {
+   "slug": "goblins-farm-1-7",
+   "name": "Goblins Farm 1.7: a free 3-day trial",
+   "head_title": "Goblins Farm 1.7 Dev Notes — Free 3-Day Trial",
+   "description": "What changed in Goblins Farm 1.7: a new install can farm free for 3 days with both bases unlocked, no email or payment details.",
+   "summary": "The 1.7 line lets you see the bot farm your own village before you pay for it. One trial per computer, both bases unlocked, and the app shows how long is left.",
+   "byline": "Goblins Farm",
+   "tags": [
+    {
+     "label": "1.7.0",
+     "kind": "gold"
+    }
+   ],
+   "series": "1.7",
+   "span": "1.7.0",
+   "date": "2026-11-27",
+   "date_label": "27 November 2026",
+   "priority": "0.5",
+   "sections": [
+    {
+     "id": "v1-7-0",
+     "h": "Version 1.7.0",
+     "date_label": "27 November 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Try it free for 3 days.</strong> A new install can press \"Start 3-day free trial\" on the license step instead of entering a key: both bases are unlocked, no payment details are asked for, and there is one trial per computer. The time left is shown at the top of the app, next to buttons to buy a license or enter a key you already have. When the trial ends the bot stops between attacks and the app returns to the license step. Existing license holders see no change.</li></ul><h3 class=\"k-fixed\">Fixes</h3><ul><li><strong>The license key box shows the real key format.</strong> Its placeholder was the shape of an older kind of key; it now reads GF-XXXX-XXXX-XXXX-XXXX.</li></ul>"
+    }
+   ],
+   "related": [
+    "devnotes:index"
+   ]
+  },
   {
    "slug": "goblins-farm-1-6",
    "name": "Goblins Farm 1.6: 4x battle speed, phone status and village screenshots",

@@ -47,8 +47,10 @@ header nav{min-height:64px;display:flex;align-items:center;gap:8px 28px;flex-wra
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:800;
   font-size:24px;letter-spacing:.02em;text-transform:uppercase}
 .logo img{width:34px;height:34px;border-radius:8px}
-.links{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap;flex:1}
-.links a{text-decoration:none;font-weight:500;font-size:15.5px;color:#a9a9a9;padding:6px 0}
+.links{display:flex;align-items:center;gap:4px 17px;flex-wrap:nowrap;white-space:nowrap;flex:1;min-width:0}
+.links a{text-decoration:none;font-weight:500;font-size:15px;color:#a9a9a9;padding:6px 0}
+@media (max-width:1240px) and (min-width:921px){.links a[href="#how"],.links a[href="#features"],.links a[href="#faq"]{display:none}}
+@media (max-width:1020px) and (min-width:921px){.links a[href="#download"],.links a[href="guides/clash-of-clans-bot.html"]{display:none}}
 .links a:hover{color:#fff}
 .links .btn{margin-left:auto}
 
@@ -242,10 +244,10 @@ footer a{color:#fff;text-underline-offset:3px}
       <p class="loot-caption">Looted tonight, while you slept</p>
 
       <div class="cta-row">
-        <a class="btn" href="#pricing">Get Goblins Farm from €60</a>
-        <a class="btn ghost" href="#how">See how it works</a>
+        <a class="btn" href="#download">Try it free for 3 days</a>
+        <a class="btn ghost" href="#pricing">Buy from €60</a>
       </div>
-      <p class="trust">One payment. One device. Windows and macOS.</p>
+      <p class="trust">Free for 3 days, then one payment. Windows and macOS.</p>
     </div>
     <img class="hero-shot" src="assets/app-farm.png" alt="The Goblins Farm app on its Farm tab, with gold, elixir and dark elixir counters and target sliders" width="1000" height="679">
   </div>
@@ -354,7 +356,7 @@ footer a{color:#fff;text-underline-offset:3px}
   <div class="wrap">
     <div class="sec-head">
       <h2>One night pays for itself</h2>
-      <p>No subscription. One payment, and every later version is included.</p>
+      <p>No subscription. One payment, and every later version is included. Not sure yet? <a href="#download">The app runs free for 3 days</a> with both bases unlocked.</p>
     </div>
     <div class="price-grid">
           <div class="price-card">
@@ -404,7 +406,7 @@ footer a{color:#fff;text-underline-offset:3px}
   <div class="wrap">
     <div class="sec-head">
       <h2>Grab the app</h2>
-      <p>Free to download and set up. A license key unlocks farming.</p>
+      <p>Free to download. Start the 3-day trial inside the app, with no payment details, or enter a license key.</p>
     </div>
     <div class="cta-row">
       <a class="btn" id="dl-mac" href="https://github.com/GoblinsFarm/goblinsfarm/releases/latest">Download for macOS</a>
@@ -424,6 +426,10 @@ footer a{color:#fff;text-underline-offset:3px}
         <details>
           <summary>Do I need anything besides the bot?</summary>
           <p>Yes, the free BlueStacks emulator with Clash of Clans installed. The setup wizard walks you through it and auto-detects everything.</p>
+        </details>
+        <details>
+          <summary>Can I try it before I buy?</summary>
+          <p>Yes. Download the app and press "Start 3-day free trial" on the license step. Both bases are unlocked and it asks for no email or payment details. There is one trial per computer; when it ends the bot stops and the app asks for a license key.</p>
         </details>
         <details>
           <summary>Can my account get banned?</summary>
