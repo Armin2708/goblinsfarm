@@ -41,23 +41,35 @@
   <div><dt id="o-crew-label">With 5 builders, at least</dt><dd id="o-crew">{{ page.default.crew }}</dd></div>
   <div><dt>Laboratory time</dt><dd id="o-lab">{{ page.default.lab }}</dd></div>
 </dl>
+{%- if 'pets' in page.has or 'equipment' in page.has %}
+<dl class="factbar calc-out calc-more" aria-live="polite">
+  {%- if 'pets' in page.has %}
+  <div><dt>Pet House time</dt><dd id="o-pets">{{ page.default.pets }}</dd></div>
+  {%- endif %}
+  {%- if 'equipment' in page.has %}
+  <div><dt>Shiny Ore</dt><dd id="o-shiny">{{ page.default.shiny }}</dd></div>
+  <div><dt>Glowy Ore</dt><dd id="o-glowy">{{ page.default.glowy }}</dd></div>
+  <div><dt>Starry Ore</dt><dd id="o-starry">{{ page.default.starry }}</dd></div>
+  {%- endif %}
+</dl>
+{%- endif %}
 <p class="calc-note" id="calc-scope">{{ page.default.scope }}</p>
 
 <h2 id="breakdown">Where it goes</h2>
 <div class="tablewrap">
 <table id="calc-table">
 <caption id="calc-caption">{{ page.default.caption }}</caption>
-<thead><tr><th>Upgrade</th><th>Group</th><th>Gold</th><th>Elixir</th><th>Dark Elixir</th><th>Time</th></tr></thead>
+<thead><tr><th>Upgrade</th><th>Group</th><th>Gold</th><th>Elixir</th><th>Dark Elixir</th><th>Ore</th><th>Time</th></tr></thead>
 <tbody>
 {%- for row in page.default.rows %}
-<tr><td><a href="{{ rel }}{{ row.href }}">{{ row.name }}</a></td><td>{{ row.group }}</td><td>{{ row.gold }}</td><td>{{ row.elixir }}</td><td>{{ row.dark }}</td><td>{{ row.time }}</td></tr>
+<tr><td><a href="{{ rel }}{{ row.href }}">{{ row.name }}</a></td><td>{{ row.group }}</td><td>{{ row.gold }}</td><td>{{ row.elixir }}</td><td>{{ row.dark }}</td><td>{{ row.ore }}</td><td>{{ row.time }}</td></tr>
 {%- endfor %}
 </tbody>
 </table>
 </div>
 
 <h2 id="every-town-hall">The bill for every Town Hall</h2>
-<p>What each Town Hall adds, counting everything on the list above: the upgrade to the Town Hall itself, every new building and trap, every new level of the ones you already have, heroes and laboratory research. Read from game build {{ page.build }}.</p>
+<p>What each Town Hall adds, counting everything on the list above: the upgrade to the Town Hall itself, every new building and trap, every new level of the ones you already have, heroes, pets and laboratory research. Read from game build {{ page.build }}.</p>
 <div class="tablewrap full">
 <table>
 <caption>Cost of everything new at each Town Hall, Home Village</caption>
@@ -70,16 +82,42 @@
 </table>
 </div>
 
+{%- if page.extras %}
+<h2 id="pets-and-equipment">Pets and hero equipment at each Town Hall</h2>
+<p>Pets are paid for in Dark Elixir, which is already inside the totals above; this is that share on its own, with the time the Pet House spends on it. Hero equipment is paid for in ore and has no timer. The ore columns count every piece for every hero.</p>
+<div class="tablewrap full">
+<table>
+<caption>Dark Elixir and time for pets, and ore for hero equipment, new at each Town Hall</caption>
+<thead><tr><th>Town Hall</th><th>Dark Elixir on pets</th><th>Pet House time</th><th>Shiny Ore</th><th>Glowy Ore</th><th>Starry Ore</th></tr></thead>
+<tbody>
+{%- for row in page.extras %}
+<tr><td><a href="{{ rel }}{{ row.href }}">Town Hall {{ row.th }}</a></td><td>{{ row.pet_dark }}</td><td>{{ row.pet_time }}</td><td>{{ row.shiny }}</td><td>{{ row.glowy }}</td><td>{{ row.starry }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+</div>
+{%- endif %}
+
 <h2 id="method">How it is counted</h2>
 <ul>
   <li><b>Every level, times every copy.</b> A Town Hall's bill is each level that Town Hall allows, multiplied by how many of that building or trap it lets you place. Both numbers come from the same level tables the wiki pages show, so every row here can be checked against its own page.</li>
   <li><b>Builder time is work, not waiting.</b> It is the sum of every upgrade timer. The figure for your number of builders divides that evenly, which is the best case: real queues leave builders idle while you save up.</li>
   <li><b>Laboratory time runs separately.</b> Research does not use a builder, so it is shown on its own and not added to builder time.</li>
+  {%- if 'pets' in page.has %}
+  <li><b>Pets are pinned to the Pet House.</b> Each pet level names the Pet House level it needs, and that Pet House level names its Town Hall. Pet upgrades run in the Pet House, one at a time, so their time is shown on its own.</li>
+  {%- endif %}
+  {%- if 'equipment' in page.has %}
+  <li><b>Equipment is every piece, in ore.</b> Each equipment level names the Blacksmith level it needs, which fixes its Town Hall. The ore totals take all {{ page.pieces }} pieces to the top; buying an Epic piece in the first place is not counted.</li>
+  {%- endif %}
+  {%- if 'guardians' in page.has %}
+  <li><b>Guardians sit in the builder queue.</b> The game files class a Guardian upgrade with building work, so its timer is added to builder time. They do not say whether it holds a builder while it runs.</li>
+  {%- endif %}
+  <li><b>Gems are not counted.</b> The Builder's Huts themselves are bought with Gems; only their Gold upgrades are in the bill.</li>
   <li><b>Walls are priced in Gold.</b> The game also accepts Elixir for higher wall levels; the total is the same either way.</li>
   <li><b>The data is open.</b> The level tables and these per-Town-Hall totals are published as JSON at <a href="https://github.com/GoblinsFarm/clash-of-clans-data" rel="noopener">github.com/GoblinsFarm/clash-of-clans-data</a>, free to use with credit.</li>
   <li><b>Nothing is discounted.</b> No Gold Pass, no event reductions, no Hammers or Books. This is the full price.</li>
   {%- if page.calc.skipped %}
-  <li><b>Left out because the game files do not price them cleanly:</b> {{ page.calc.skipped|join('; ') }}. Pets and hero equipment are also not counted: pets are gated by the Pet House rather than the Town Hall, and equipment is paid for in ore.</li>
+  <li><b>Left out because the game files do not price them cleanly:</b> {{ page.calc.skipped|join('; ') }}.</li>
   {%- endif %}
 </ul>
 

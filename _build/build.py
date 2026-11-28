@@ -1092,24 +1092,32 @@ def bot_cta(page: dict) -> dict:
 
 def calculator_page(site: dict, calc: dict, build: str) -> dict:
     """Everything /tools/upgrade-calculator/ shows before its script runs: the
-    newest Town Hall's bill, its breakdown, and the table of every Town Hall."""
+    newest Town Hall's bill, its breakdown, and the tables of every Town Hall."""
     top = calc["max_th"]
     labels = {g["key"]: g["label"] for g in calc["groups"]}
+    has = set(labels)
 
     def money(value) -> str:
         return f"{value:,}" if value else "\u2014"
 
+    def ore(d) -> str:
+        """Shiny, Glowy and Starry in one cell, the way the page's script writes it."""
+        parts = [f"{d[4 + i]:,} {name.split()[0]}" for i, name in enumerate(calculator.ORES)
+                 if d[4 + i]]
+        return " \u00b7 ".join(parts) if parts else "\u2014"
+
     newest = calculator.bill(calc, top)
     newest_walls = calculator.bill(calc, top, ["walls"])
+    whole = calculator.bill(calc, top, from_scratch=True)
     rows = []
     for item in calc["items"]:
-        delta = [a - b for a, b in zip(item["c"][top - 1], item["c"][top - 2])]
+        delta = calculator.delta(item, top)
         if any(delta):
             rows.append((delta, item))
     # Same order the page's script uses, so nothing jumps when it takes over.
-    rows.sort(key=lambda r: (-(r[0][0] + r[0][1] + r[0][2] * 100), -r[0][3]))
+    rows.sort(key=lambda r: (-calculator.weight(r[0]), -r[0][3]))
 
-    ladder = []
+    ladder, extras = [], []
     for th in range(2, top + 1):
         b = calculator.bill(calc, th)
         ladder.append({
@@ -1118,6 +1126,15 @@ def calculator_page(site: dict, calc: dict, build: str) -> dict:
             "elixir": money(b["Elixir"]), "dark": money(b["Dark Elixir"]),
             "builder": calculator.fmt_days(b["builder"]), "lab": calculator.fmt_days(b["lab"]),
         })
+        pets = calculator.bill(calc, th, ["pets"])
+        if pets["Dark Elixir"] or any(b[o] for o in calculator.ORES) or extras:
+            extras.append({
+                "th": th, "href": f"wiki/town-hall/town-hall-{th}.html",
+                "pet_dark": money(pets["Dark Elixir"]),
+                "pet_time": calculator.fmt_days(pets["pets"]),
+                "shiny": money(b["Shiny Ore"]), "glowy": money(b["Glowy Ore"]),
+                "starry": money(b["Starry Ore"]),
+            })
 
     scope = f"Everything new at Town Hall {top}, starting from a maxed Town Hall {top - 1}"
     crew = calculator.fmt_days(-(-newest["builder"] // 5))
@@ -1133,14 +1150,34 @@ def calculator_page(site: dict, calc: dict, build: str) -> dict:
               f"time and {calculator.fmt_days(newest['lab'])} in the Laboratory. Five builders "
               f"working without a gap would need at least {crew}; in practice it takes longer, "
               f"because builders wait while you gather the loot."},
+    ]
+    if "equipment" in has:
+        faq.append(
+            {"q": "How much ore does it take to max every piece of hero equipment?",
+             "a": f"Taking every piece of equipment for every hero to its top level costs "
+                  f"{money(whole['Shiny Ore'])} Shiny Ore, {money(whole['Glowy Ore'])} Glowy Ore "
+                  f"and {money(whole['Starry Ore'])} Starry Ore on game build {build}. Nobody "
+                  f"needs all of it: untick Hero equipment, or read the per-piece rows and add "
+                  f"up only the ones you use."})
+    if "pets" in has:
+        pets_whole = calculator.bill(calc, top, ["pets"], from_scratch=True)
+        faq.append(
+            {"q": "How much Dark Elixir do the hero pets cost?",
+             "a": f"All the pets, from level 1 to their top level, come to "
+                  f"{money(pets_whole['Dark Elixir'])} Dark Elixir and "
+                  f"{calculator.fmt_days(pets_whole['pets'])} of Pet House time. The Pet House "
+                  f"upgrades one pet at a time, so that time cannot be shared out."})
+    faq.append(
         {"q": "Where do the numbers come from?",
          "a": "From Supercell's own game files, the same level tables every page of this wiki "
               "shows. Each row of the calculator links to the page it was read from, so any "
-              "figure can be checked."},
-    ]
+              "figure can be checked."})
+    also = [name for key, name in (("pets", "pets"), ("equipment", "the ore for hero equipment"))
+            if key in has]
     summary = (f"Pick a Town Hall and see what maxing it costs in Gold, Elixir and Dark Elixir, "
-               f"and how much builder and Laboratory time it takes. Every number is read from "
-               f"game build {build} and links to the wiki page it came from.")
+               f"and how much builder and Laboratory time it takes"
+               f"{', with ' + ' and '.join(also) + ' counted too' if also else ''}. Every number "
+               f"is read from game build {build} and links to the wiki page it came from.")
     page = {
         "url": CALCULATOR_URL,
         "section": "tools",
@@ -1151,8 +1188,8 @@ def calculator_page(site: dict, calc: dict, build: str) -> dict:
         "h1": "Clash of Clans Upgrade Cost Calculator",
         "head_title": f"Clash of Clans Upgrade Cost Calculator | {site['name']}",
         "description": f"What it costs to max every Town Hall in Clash of Clans, up to Town Hall "
-                       f"{top}: Gold, Elixir, Dark Elixir, builder time and Laboratory time, "
-                       f"read from the game files.",
+                       f"{top}: Gold, Elixir, Dark Elixir, ore, builder time and Laboratory "
+                       f"time, read from the game files.",
         "summary": summary,
         "crumbs": crumbs,
         "faq": faq,
@@ -1160,16 +1197,22 @@ def calculator_page(site: dict, calc: dict, build: str) -> dict:
         "calc": calc,
         "calc_json": compact_json(calc).replace("</", "<\\/"),
         "ladder": ladder,
+        "extras": extras,
+        "has": sorted(has),
+        "pieces": sum(1 for i in calc["items"] if i["g"] == "equipment"),
         "default": {
             "gold": money(newest["Gold"]), "elixir": money(newest["Elixir"]),
             "dark": money(newest["Dark Elixir"]),
             "builder": calculator.fmt_days(newest["builder"]),
             "lab": calculator.fmt_days(newest["lab"]), "crew": crew,
+            "pets": calculator.fmt_days(newest["pets"]),
+            "shiny": money(newest["Shiny Ore"]), "glowy": money(newest["Glowy Ore"]),
+            "starry": money(newest["Starry Ore"]),
             "scope": f"{scope}. {len(rows)} upgrades counted.",
             "caption": f"{scope}, largest first",
             "rows": [{"name": item["n"], "href": item["u"], "group": labels[item["g"]],
                       "gold": money(d[0]), "elixir": money(d[1]), "dark": money(d[2]),
-                      "time": calculator.fmt_days(d[3])} for d, item in rows],
+                      "ore": ore(d), "time": calculator.fmt_days(d[3])} for d, item in rows],
         },
         "cta": {
             "headline": f"{money(newest['Gold'])} Gold is a lot of raids.",
