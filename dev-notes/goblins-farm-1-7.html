@@ -52,7 +52,7 @@
 
 <div class="dn-title dn-title-post">
   <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
-  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0</span><time datetime="2026-11-27">27 November 2026</time></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0 to 1.7.1</span><time datetime="2026-11-27">27 November 2026</time></p>
   <h1>Goblins Farm 1.7: a free 3-day trial</h1>
   <p>The 1.7 line lets you see the bot farm your own village before you pay for it. One trial per computer, both bases unlocked, and the app shows how long is left.</p>
 </div>
@@ -61,6 +61,10 @@
 <main class="dn-main">
 
 <article class="dn-prose dn-post">
+<section class="dn-version" id="v1-7-1">
+<h2>Version 1.7.1<time>27 November 2026</time></h2>
+<h3 class="k-changed">Security</h3><ul><li><strong>The app's code now ships as compiled machine code.</strong> Release builds no longer contain Python bytecode for the bot or the interface.</li><li><strong>Screen recognition is unlocked by your license.</strong> The images the bot uses to read the game ship encrypted, and the key comes from the license server with a working license or trial, so a copy of the app on its own cannot farm. After updating, the app needs to reach the license server once (it does this on its own at launch); after that it works offline as before.</li></ul>
+</section>
 <section class="dn-version" id="v1-7-0">
 <h2>Version 1.7.0<time>27 November 2026</time></h2>
 <h3 class="k-new">New</h3><ul><li><strong>Try it free for 3 days.</strong> A new install can press "Start 3-day free trial" on the license step instead of entering a key: both bases are unlocked, no payment details are asked for, and there is one trial per computer. The time left is shown at the top of the app, next to buttons to buy a license or enter a key you already have. When the trial ends the bot stops between attacks and the app returns to the license step. Existing license holders see no change.</li></ul><h3 class="k-fixed">Fixes</h3><ul><li><strong>The license key box shows the real key format.</strong> Its placeholder was the shape of an older kind of key; it now reads GF-XXXX-XXXX-XXXX-XXXX.</li></ul>

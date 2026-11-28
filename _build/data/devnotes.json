@@ -24,11 +24,11 @@
   "updated": "27 November 2026",
   "timeline": {
    "first": "18 March 2026",
-   "latest": "1.7.0",
-   "releases": 31,
+   "latest": "1.7.1",
+   "releases": 32,
    "totals": {
     "new": 23,
-    "changed": 22,
+    "changed": 24,
     "fixed": 40
    },
    "eras": [
@@ -39,6 +39,31 @@
      "from": "27 Nov 2026",
      "to": "27 Nov 2026",
      "releases": [
+      {
+       "label": "1.7.1",
+       "date": "2026-11-27",
+       "date_label": "27 Nov 2026",
+       "href": "goblins-farm-1-7.html#v1-7-1",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 2,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "The app's code now ships as compiled machine code"
+        },
+        {
+         "kind": "changed",
+         "text": "Screen recognition is unlocked by your license"
+        }
+       ],
+       "more": 0
+      },
       {
        "label": "1.7.0",
        "date": "2026-11-27",
@@ -742,16 +767,22 @@
    "byline": "Goblins Farm",
    "tags": [
     {
-     "label": "1.7.0",
+     "label": "1.7.0 to 1.7.1",
      "kind": "gold"
     }
    ],
    "series": "1.7",
-   "span": "1.7.0",
+   "span": "1.7.0 to 1.7.1",
    "date": "2026-11-27",
    "date_label": "27 November 2026",
    "priority": "0.5",
    "sections": [
+    {
+     "id": "v1-7-1",
+     "h": "Version 1.7.1",
+     "date_label": "27 November 2026",
+     "body": "<h3 class=\"k-changed\">Security</h3><ul><li><strong>The app's code now ships as compiled machine code.</strong> Release builds no longer contain Python bytecode for the bot or the interface.</li><li><strong>Screen recognition is unlocked by your license.</strong> The images the bot uses to read the game ship encrypted, and the key comes from the license server with a working license or trial, so a copy of the app on its own cannot farm. After updating, the app needs to reach the license server once (it does this on its own at launch); after that it works offline as before.</li></ul>"
+    },
     {
      "id": "v1-7-0",
      "h": "Version 1.7.0",
