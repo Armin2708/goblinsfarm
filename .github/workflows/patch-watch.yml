@@ -1,0 +1,47 @@
+name: Watch for a new game build
+
+# Once a day, ask the published Clash of Clans client which build it is and
+# compare that with the build the wiki's numbers were read from. If the game
+# has moved on, open one issue saying so. It never touches the site: a new
+# build has to be read by a person before it is published (_build/patch_day.sh).
+
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: patch-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: build
+        name: Read the published client's build
+        run: python3 _build/patch_watch.py --github-output
+      - name: Open an issue if the wiki is behind
+        if: steps.build.outputs.stale == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.build.outputs.version }}
+          SHA: ${{ steps.build.outputs.sha }}
+          OURS: ${{ steps.build.outputs.ours }}
+        run: |
+          title="New game build ${SHA:0:12}: the wiki is behind"
+          if [ -n "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "${SHA:0:12} in:title" --json number --jq '.[0].number')" ]; then
+            echo "already reported"; exit 0
+          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "The published Clash of Clans client is on asset build \`$SHA\` (client $VERSION). The wiki, the calculator and the open data were read from $OURS.
+
+          To catch up, on the machine that holds the game files:
+
+              _build/patch_day.sh
+
+          It fetches the new files, rebuilds the tables, writes the patch notes and regenerates the site and the data repository, then stops for a read-through before anything is committed. Close this issue when the new build is live."
