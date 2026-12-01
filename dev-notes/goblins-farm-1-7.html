@@ -52,7 +52,7 @@
 
 <div class="dn-title dn-title-post">
   <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
-  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0 to 1.7.2</span><time datetime="2026-12-01">1 December 2026</time></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0 to 1.7.3</span><time datetime="2026-12-01">1 December 2026</time></p>
   <h1>Goblins Farm 1.7: a free 3-day trial</h1>
   <p>The 1.7 line lets you see the bot farm your own village before you pay for it. One trial per computer, both bases unlocked, and the app shows how long is left.</p>
 </div>
@@ -61,6 +61,10 @@
 <main class="dn-main">
 
 <article class="dn-prose dn-post">
+<section class="dn-version" id="v1-7-3">
+<h2>Version 1.7.3<time>1 December 2026</time></h2>
+<h3 class="k-changed">Fixed</h3><ul><li><strong>BlueStacks 5.21: the camera zooms out again.</strong> The newest BlueStacks changed how it takes touch input, and the two-finger pinch the bot uses to zoom the camera out was silently ignored. The camera stayed zoomed in, so the bot could not find the boat back from Builder Base ("Return boat not found") and placed troops for a view it did not have. The pinch now works on both the new and the older BlueStacks.</li><li><strong>Builder Base: "Defensive Layout obstructed" no longer stops attacks.</strong> When obstacles have grown on your saved layout, the game asks you to confirm before each attack. The bot never answered, waited for a battle that could not start, and restarted the game after three tries. It now taps Attack and carries on.</li></ul>
+</section>
 <section class="dn-version" id="v1-7-2">
 <h2>Version 1.7.2<time>1 December 2026</time></h2>
 <h3 class="k-changed">Fixed</h3><ul><li><strong>BlueStacks Air: the bot no longer reads the screen sideways.</strong> On BlueStacks Air the emulator reports a portrait screen (1440×2560) while the game is drawn in landscape (2560×1440). The bot believed the report, stretched everything it looks for to the wrong shape, and sat on "Recovery: dismiss" without ever finding the village &mdash; or, on Builder Base, waited for a battle that was not there. The bot now measures the picture it actually receives and uses that size.</li></ul>
