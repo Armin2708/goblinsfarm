@@ -21,15 +21,15 @@
     "a": "The bot reads the game's screen, so when Clash of Clans moves a button or adds a screen, something stops working until the bot is taught the new layout. Most fix releases here follow a game update by a few days."
    }
   ],
-  "updated": "2 December 2026",
+  "updated": "3 December 2026",
   "timeline": {
    "first": "18 March 2026",
-   "latest": "1.7.5",
-   "releases": 36,
+   "latest": "1.7.6",
+   "releases": 37,
    "totals": {
     "new": 25,
-    "changed": 32,
-    "fixed": 40
+    "changed": 27,
+    "fixed": 49
    },
    "eras": [
     {
@@ -37,8 +37,41 @@
      "sign": "Free 3-day trial",
      "href": "goblins-farm-1-7.html",
      "from": "27 Nov 2026",
-     "to": "2 Dec 2026",
+     "to": "3 Dec 2026",
      "releases": [
+      {
+       "label": "1.7.6",
+       "date": "2026-12-03",
+       "date_label": "3 Dec 2026",
+       "href": "goblins-farm-1-7.html#v1-7-6",
+       "kind": "changed",
+       "tag": "Improvements",
+       "builds": 1,
+       "counts": {
+        "new": 0,
+        "changed": 2,
+        "fixed": 2
+       },
+       "items": [
+        {
+         "kind": "changed",
+         "text": "Armies tab, tidied up"
+        },
+        {
+         "kind": "changed",
+         "text": "The on/off switch slides"
+        },
+        {
+         "kind": "fixed",
+         "text": "Farm tab: no more boxes around the labels"
+        },
+        {
+         "kind": "fixed",
+         "text": "The checkbox shows a tick when it is on"
+        }
+       ],
+       "more": 0
+      },
       {
        "label": "1.7.5",
        "date": "2026-12-02",
@@ -49,8 +82,8 @@
        "builds": 1,
        "counts": {
         "new": 2,
-        "changed": 3,
-        "fixed": 0
+        "changed": 1,
+        "fixed": 2
        },
        "items": [
         {
@@ -62,11 +95,11 @@
          "text": "Spells land on your army, not on the grass"
         },
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "The siege machine is no longer opened early, and hero abilities no longer fire at random"
         },
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "Big stacks are deployed completely"
         }
        ],
@@ -77,21 +110,21 @@
        "date": "2026-12-02",
        "date_label": "2 Dec 2026",
        "href": "goblins-farm-1-7.html#v1-7-4",
-       "kind": "changed",
-       "tag": "Improvements",
+       "kind": "fixed",
+       "tag": "Fixes",
        "builds": 1,
        "counts": {
         "new": 0,
-        "changed": 2,
-        "fixed": 0
+        "changed": 0,
+        "fixed": 2
        },
        "items": [
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "Builder Base: the elixir cart is collected again"
         },
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "The boat to Builder Base is found at full zoom-out"
         }
        ],
@@ -102,21 +135,21 @@
        "date": "2026-12-01",
        "date_label": "1 Dec 2026",
        "href": "goblins-farm-1-7.html#v1-7-3",
-       "kind": "changed",
-       "tag": "Improvements",
+       "kind": "fixed",
+       "tag": "Fixes",
        "builds": 1,
        "counts": {
         "new": 0,
-        "changed": 2,
-        "fixed": 0
+        "changed": 0,
+        "fixed": 2
        },
        "items": [
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "BlueStacks 5.21: the camera zooms out again"
         },
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "Builder Base: \"Defensive Layout obstructed\" no longer stops attacks"
         }
        ],
@@ -127,17 +160,17 @@
        "date": "2026-12-01",
        "date_label": "1 Dec 2026",
        "href": "goblins-farm-1-7.html#v1-7-2",
-       "kind": "changed",
-       "tag": "Improvements",
+       "kind": "fixed",
+       "tag": "Fixes",
        "builds": 1,
        "counts": {
         "new": 0,
-        "changed": 1,
-        "fixed": 0
+        "changed": 0,
+        "fixed": 1
        },
        "items": [
         {
-         "kind": "changed",
+         "kind": "fixed",
          "text": "BlueStacks Air: the bot no longer reads the screen sideways"
         }
        ],
@@ -871,39 +904,45 @@
    "byline": "Goblins Farm",
    "tags": [
     {
-     "label": "1.7.0 to 1.7.5",
+     "label": "1.7.0 to 1.7.6",
      "kind": "gold"
     }
    ],
    "series": "1.7",
-   "span": "1.7.0 to 1.7.5",
-   "date": "2026-12-02",
-   "date_label": "2 December 2026",
+   "span": "1.7.0 to 1.7.6",
+   "date": "2026-12-03",
+   "date_label": "3 December 2026",
    "priority": "0.5",
    "sections": [
+    {
+     "id": "v1-7-6",
+     "h": "Version 1.7.6",
+     "date_label": "3 December 2026",
+     "body": "<h3 class=\"k-changed\">Changed</h3><ul><li><strong>Armies tab, tidied up.</strong> The Town Hall picker is one bar whose highlight slides to the level you pick. Each unit shows its count under its picture instead of on top of it, and \"Meet the troops\" opens and closes smoothly.</li><li><strong>The on/off switch slides</strong> instead of jumping.</li></ul><h3 class=\"k-fixed\">Fixed</h3><ul><li><strong>Farm tab: no more boxes around the labels.</strong> \"Ready to farm\", the resource names and the amounts each sat in their own faint box.</li><li><strong>The checkbox shows a tick when it is on</strong>, and the filter on the Logs tab has a proper arrow.</li></ul>"
+    },
     {
      "id": "v1-7-5",
      "h": "Version 1.7.5",
      "date_label": "2 December 2026",
-     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Armies tab: recommended armies for your Town Hall.</strong> Pick your Town Hall (3 to 19) and the app shows the armies that suit the way the bot attacks, with pictures and exact counts for every troop and spell. <strong>Load in game</strong> opens the army straight in Clash of Clans on your emulator &mdash; tap Save Army, then Use, then add your heroes. <strong>Copy link</strong> gives you the same army as a link. <strong>Meet the troops</strong> explains what each unit does and why it is in the army. The bot pours everything in from one edge, so these are armies that win that way: Giants and Archers early on, Dragons from Town Hall 7, Electro Dragons from Town Hall 11, Root Riders as the ground option from Town Hall 15 and Meteor Golems from Town Hall 17.</li><li><strong>Spells land on your army, not on the grass.</strong> Spells used to be dropped on the same edge as the troops, where they did nothing once the army had walked off. They now go last and inside the base: the first on the middle of the push, the next ones beside and ahead of it.</li></ul><h3 class=\"k-changed\">Fixed</h3><ul><li><strong>The siege machine is no longer opened early, and hero abilities no longer fire at random.</strong> After scrolling the troop bar the bot tapped every card it could see, including the ones already used. A second tap on a deployed siege machine opens it and on a hero fires the ability. The bot now measures how far the bar scrolled and only touches cards it has not used yet.</li><li><strong>Big stacks are deployed completely.</strong> One round of taps puts down about ten units of a card, so an army with 50 or 150 of one troop went into battle mostly still in the bar. Each card is now tapped until it is empty.</li></ul><h3 class=\"k-changed\">Faster</h3><ul><li><strong>Deploying takes about half as long.</strong> A card's taps are sent in one burst instead of one by one, and cards that are already used are skipped: 101 seconds down to 24 to 51 on our test armies.</li></ul>"
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Armies tab: recommended armies for your Town Hall.</strong> Pick your Town Hall (3 to 19) and the app shows the armies that suit the way the bot attacks, with pictures and exact counts for every troop and spell. <strong>Load in game</strong> opens the army straight in Clash of Clans on your emulator &mdash; tap Save Army, then Use, then add your heroes. <strong>Copy link</strong> gives you the same army as a link. <strong>Meet the troops</strong> explains what each unit does and why it is in the army. The bot pours everything in from one edge, so these are armies that win that way: Giants and Archers early on, Dragons from Town Hall 7, Electro Dragons from Town Hall 11, Root Riders as the ground option from Town Hall 15 and Meteor Golems from Town Hall 17.</li><li><strong>Spells land on your army, not on the grass.</strong> Spells used to be dropped on the same edge as the troops, where they did nothing once the army had walked off. They now go last and inside the base: the first on the middle of the push, the next ones beside and ahead of it.</li></ul><h3 class=\"k-fixed\">Fixed</h3><ul><li><strong>The siege machine is no longer opened early, and hero abilities no longer fire at random.</strong> After scrolling the troop bar the bot tapped every card it could see, including the ones already used. A second tap on a deployed siege machine opens it and on a hero fires the ability. The bot now measures how far the bar scrolled and only touches cards it has not used yet.</li><li><strong>Big stacks are deployed completely.</strong> One round of taps puts down about ten units of a card, so an army with 50 or 150 of one troop went into battle mostly still in the bar. Each card is now tapped until it is empty.</li></ul><h3 class=\"k-changed\">Faster</h3><ul><li><strong>Deploying takes about half as long.</strong> A card's taps are sent in one burst instead of one by one, and cards that are already used are skipped: 101 seconds down to 24 to 51 on our test armies.</li></ul>"
     },
     {
      "id": "v1-7-4",
      "h": "Version 1.7.4",
      "date_label": "2 December 2026",
-     "body": "<h3 class=\"k-changed\">Fixed</h3><ul><li><strong>Builder Base: the elixir cart is collected again.</strong> Since 1.7.3 the camera zooms all the way out, and at that zoom the bot no longer recognised the cart: the purple loot bubble stays the same size while the cart under it shrinks, so the picture the bot was looking for fitted neither. The cart also did not always end up in view &mdash; sometimes it sat hidden beside the Shop button. The bot now recognises the cart and its bubble separately, taps the cart itself, and takes a second look from a shifted view when the first one finds nothing.</li><li><strong>The boat to Builder Base is found at full zoom-out.</strong> The same search could miss the boat on the home village (\"Boat not found\"), leaving the bot unable to sail over. It now checks many more zoom levels.</li></ul>"
+     "body": "<h3 class=\"k-fixed\">Fixed</h3><ul><li><strong>Builder Base: the elixir cart is collected again.</strong> Since 1.7.3 the camera zooms all the way out, and at that zoom the bot no longer recognised the cart: the purple loot bubble stays the same size while the cart under it shrinks, so the picture the bot was looking for fitted neither. The cart also did not always end up in view &mdash; sometimes it sat hidden beside the Shop button. The bot now recognises the cart and its bubble separately, taps the cart itself, and takes a second look from a shifted view when the first one finds nothing.</li><li><strong>The boat to Builder Base is found at full zoom-out.</strong> The same search could miss the boat on the home village (\"Boat not found\"), leaving the bot unable to sail over. It now checks many more zoom levels.</li></ul>"
     },
     {
      "id": "v1-7-3",
      "h": "Version 1.7.3",
      "date_label": "1 December 2026",
-     "body": "<h3 class=\"k-changed\">Fixed</h3><ul><li><strong>BlueStacks 5.21: the camera zooms out again.</strong> The newest BlueStacks changed how it takes touch input, and the two-finger pinch the bot uses to zoom the camera out was silently ignored. The camera stayed zoomed in, so the bot could not find the boat back from Builder Base (\"Return boat not found\") and placed troops for a view it did not have. The pinch now works on both the new and the older BlueStacks.</li><li><strong>Builder Base: \"Defensive Layout obstructed\" no longer stops attacks.</strong> When obstacles have grown on your saved layout, the game asks you to confirm before each attack. The bot never answered, waited for a battle that could not start, and restarted the game after three tries. It now taps Attack and carries on.</li></ul>"
+     "body": "<h3 class=\"k-fixed\">Fixed</h3><ul><li><strong>BlueStacks 5.21: the camera zooms out again.</strong> The newest BlueStacks changed how it takes touch input, and the two-finger pinch the bot uses to zoom the camera out was silently ignored. The camera stayed zoomed in, so the bot could not find the boat back from Builder Base (\"Return boat not found\") and placed troops for a view it did not have. The pinch now works on both the new and the older BlueStacks.</li><li><strong>Builder Base: \"Defensive Layout obstructed\" no longer stops attacks.</strong> When obstacles have grown on your saved layout, the game asks you to confirm before each attack. The bot never answered, waited for a battle that could not start, and restarted the game after three tries. It now taps Attack and carries on.</li></ul>"
     },
     {
      "id": "v1-7-2",
      "h": "Version 1.7.2",
      "date_label": "1 December 2026",
-     "body": "<h3 class=\"k-changed\">Fixed</h3><ul><li><strong>BlueStacks Air: the bot no longer reads the screen sideways.</strong> On BlueStacks Air the emulator reports a portrait screen (1440×2560) while the game is drawn in landscape (2560×1440). The bot believed the report, stretched everything it looks for to the wrong shape, and sat on \"Recovery: dismiss\" without ever finding the village &mdash; or, on Builder Base, waited for a battle that was not there. The bot now measures the picture it actually receives and uses that size.</li></ul>"
+     "body": "<h3 class=\"k-fixed\">Fixed</h3><ul><li><strong>BlueStacks Air: the bot no longer reads the screen sideways.</strong> On BlueStacks Air the emulator reports a portrait screen (1440×2560) while the game is drawn in landscape (2560×1440). The bot believed the report, stretched everything it looks for to the wrong shape, and sat on \"Recovery: dismiss\" without ever finding the village &mdash; or, on Builder Base, waited for a battle that was not there. The bot now measures the picture it actually receives and uses that size.</li></ul>"
     },
     {
      "id": "v1-7-1",

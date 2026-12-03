@@ -147,7 +147,7 @@ EARLY = [
 # Which of the three colours a changelog heading belongs to. Anything not
 # listed is a change: licence tiers, maintenance, renames.
 KINDS = {"new": "new", "builder base farming": "new",
-         "fixes": "fixed"}
+         "fixes": "fixed", "fixed": "fixed"}
 
 HUB = {
     "h1": "Goblins Farm Dev Notes",
