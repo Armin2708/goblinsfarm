@@ -24,11 +24,11 @@
   "updated": "2 December 2026",
   "timeline": {
    "first": "18 March 2026",
-   "latest": "1.7.4",
-   "releases": 35,
+   "latest": "1.7.5",
+   "releases": 36,
    "totals": {
-    "new": 23,
-    "changed": 29,
+    "new": 25,
+    "changed": 32,
     "fixed": 40
    },
    "eras": [
@@ -39,6 +39,39 @@
      "from": "27 Nov 2026",
      "to": "2 Dec 2026",
      "releases": [
+      {
+       "label": "1.7.5",
+       "date": "2026-12-02",
+       "date_label": "2 Dec 2026",
+       "href": "goblins-farm-1-7.html#v1-7-5",
+       "kind": "new",
+       "tag": "New features",
+       "builds": 1,
+       "counts": {
+        "new": 2,
+        "changed": 3,
+        "fixed": 0
+       },
+       "items": [
+        {
+         "kind": "new",
+         "text": "Armies tab: recommended armies for your Town Hall"
+        },
+        {
+         "kind": "new",
+         "text": "Spells land on your army, not on the grass"
+        },
+        {
+         "kind": "changed",
+         "text": "The siege machine is no longer opened early, and hero abilities no longer fire at random"
+        },
+        {
+         "kind": "changed",
+         "text": "Big stacks are deployed completely"
+        }
+       ],
+       "more": 1
+      },
       {
        "label": "1.7.4",
        "date": "2026-12-02",
@@ -838,16 +871,22 @@
    "byline": "Goblins Farm",
    "tags": [
     {
-     "label": "1.7.0 to 1.7.4",
+     "label": "1.7.0 to 1.7.5",
      "kind": "gold"
     }
    ],
    "series": "1.7",
-   "span": "1.7.0 to 1.7.4",
+   "span": "1.7.0 to 1.7.5",
    "date": "2026-12-02",
    "date_label": "2 December 2026",
    "priority": "0.5",
    "sections": [
+    {
+     "id": "v1-7-5",
+     "h": "Version 1.7.5",
+     "date_label": "2 December 2026",
+     "body": "<h3 class=\"k-new\">New</h3><ul><li><strong>Armies tab: recommended armies for your Town Hall.</strong> Pick your Town Hall (3 to 19) and the app shows the armies that suit the way the bot attacks, with pictures and exact counts for every troop and spell. <strong>Load in game</strong> opens the army straight in Clash of Clans on your emulator &mdash; tap Save Army, then Use, then add your heroes. <strong>Copy link</strong> gives you the same army as a link. <strong>Meet the troops</strong> explains what each unit does and why it is in the army. The bot pours everything in from one edge, so these are armies that win that way: Giants and Archers early on, Dragons from Town Hall 7, Electro Dragons from Town Hall 11, Root Riders as the ground option from Town Hall 15 and Meteor Golems from Town Hall 17.</li><li><strong>Spells land on your army, not on the grass.</strong> Spells used to be dropped on the same edge as the troops, where they did nothing once the army had walked off. They now go last and inside the base: the first on the middle of the push, the next ones beside and ahead of it.</li></ul><h3 class=\"k-changed\">Fixed</h3><ul><li><strong>The siege machine is no longer opened early, and hero abilities no longer fire at random.</strong> After scrolling the troop bar the bot tapped every card it could see, including the ones already used. A second tap on a deployed siege machine opens it and on a hero fires the ability. The bot now measures how far the bar scrolled and only touches cards it has not used yet.</li><li><strong>Big stacks are deployed completely.</strong> One round of taps puts down about ten units of a card, so an army with 50 or 150 of one troop went into battle mostly still in the bar. Each card is now tapped until it is empty.</li></ul><h3 class=\"k-changed\">Faster</h3><ul><li><strong>Deploying takes about half as long.</strong> A card's taps are sent in one burst instead of one by one, and cards that are already used are skipped: 101 seconds down to 24 to 51 on our test armies.</li></ul>"
+    },
     {
      "id": "v1-7-4",
      "h": "Version 1.7.4",

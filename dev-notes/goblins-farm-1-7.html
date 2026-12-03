@@ -52,7 +52,7 @@
 
 <div class="dn-title dn-title-post">
   <p class="dn-crumb"><a href="../dev-notes/">Dev notes</a></p>
-  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0 to 1.7.4</span><time datetime="2026-12-02">2 December 2026</time></p>
+  <p class="dn-meta"><span class="dn-pill">Versions 1.7.0 to 1.7.5</span><time datetime="2026-12-02">2 December 2026</time></p>
   <h1>Goblins Farm 1.7: a free 3-day trial</h1>
   <p>The 1.7 line lets you see the bot farm your own village before you pay for it. One trial per computer, both bases unlocked, and the app shows how long is left.</p>
 </div>
@@ -61,6 +61,10 @@
 <main class="dn-main">
 
 <article class="dn-prose dn-post">
+<section class="dn-version" id="v1-7-5">
+<h2>Version 1.7.5<time>2 December 2026</time></h2>
+<h3 class="k-new">New</h3><ul><li><strong>Armies tab: recommended armies for your Town Hall.</strong> Pick your Town Hall (3 to 19) and the app shows the armies that suit the way the bot attacks, with pictures and exact counts for every troop and spell. <strong>Load in game</strong> opens the army straight in Clash of Clans on your emulator &mdash; tap Save Army, then Use, then add your heroes. <strong>Copy link</strong> gives you the same army as a link. <strong>Meet the troops</strong> explains what each unit does and why it is in the army. The bot pours everything in from one edge, so these are armies that win that way: Giants and Archers early on, Dragons from Town Hall 7, Electro Dragons from Town Hall 11, Root Riders as the ground option from Town Hall 15 and Meteor Golems from Town Hall 17.</li><li><strong>Spells land on your army, not on the grass.</strong> Spells used to be dropped on the same edge as the troops, where they did nothing once the army had walked off. They now go last and inside the base: the first on the middle of the push, the next ones beside and ahead of it.</li></ul><h3 class="k-changed">Fixed</h3><ul><li><strong>The siege machine is no longer opened early, and hero abilities no longer fire at random.</strong> After scrolling the troop bar the bot tapped every card it could see, including the ones already used. A second tap on a deployed siege machine opens it and on a hero fires the ability. The bot now measures how far the bar scrolled and only touches cards it has not used yet.</li><li><strong>Big stacks are deployed completely.</strong> One round of taps puts down about ten units of a card, so an army with 50 or 150 of one troop went into battle mostly still in the bar. Each card is now tapped until it is empty.</li></ul><h3 class="k-changed">Faster</h3><ul><li><strong>Deploying takes about half as long.</strong> A card's taps are sent in one burst instead of one by one, and cards that are already used are skipped: 101 seconds down to 24 to 51 on our test armies.</li></ul>
+</section>
 <section class="dn-version" id="v1-7-4">
 <h2>Version 1.7.4<time>2 December 2026</time></h2>
 <h3 class="k-changed">Fixed</h3><ul><li><strong>Builder Base: the elixir cart is collected again.</strong> Since 1.7.3 the camera zooms all the way out, and at that zoom the bot no longer recognised the cart: the purple loot bubble stays the same size while the cart under it shrinks, so the picture the bot was looking for fitted neither. The cart also did not always end up in view &mdash; sometimes it sat hidden beside the Shop button. The bot now recognises the cart and its bubble separately, taps the cart itself, and takes a second look from a shifted view when the first one finds nothing.</li><li><strong>The boat to Builder Base is found at full zoom-out.</strong> The same search could miss the boat on the home village ("Boat not found"), leaving the bot unable to sail over. It now checks many more zoom levels.</li></ul>
